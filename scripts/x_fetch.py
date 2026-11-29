@@ -190,15 +190,52 @@ def extract_tweets_from_page(page, source_type: str, source_target: str, max_n: 
         last_count = len(seen_ids)
 
 
+def _goto_resilient(page, url: str, attempts: int = 3) -> bool:
+    """page.goto を堅牢化する。
+
+    X へのナビゲーションが Playwright に
+    "Download is starting" と誤検知される事象（Chrome 更新などで
+    発生）に対し、wait_until="commit" でリトライする。
+    成功で True。"""
+    last_err = None
+    for i in range(attempts):
+        try:
+            # commit: ナビゲーションがコミットした時点で解決されるため、
+            # domcontentloaded/load 待ちに伴う "Download is starting" 誤検知を回避しやすい
+            page.goto(url, wait_until="commit", timeout=30000)
+            return True
+        except Exception as e:
+            last_err = e
+            msg = str(e)
+            if "Download is starting" in msg or "ERR_ABORTED" in msg:
+                # about:blank を挟んで状態をリセットして少し待って再試行
+                try:
+                    page.goto("about:blank", wait_until="commit", timeout=10000)
+                except Exception:
+                    pass
+                time.sleep(2 + i * 2)
+                continue
+            # それ以外のエラーは即時中断
+            break
+    print(f"    [error] goto 失敗: {last_err}")
+    return False
+
+
 def fetch_target(page, source_type: str, source_target: str, url: str, max_n: int):
     """指定URLにアクセスして、ツイートを抽出する。"""
     print(f"  → {source_target}  ({url})")
-    page.goto(url, wait_until="domcontentloaded")
+    if not _goto_resilient(page, url):
+        return []
     # ツイート要素が出るまで待機
     try:
         page.wait_for_selector('article[data-testid="tweet"]', timeout=15000)
     except Exception:
-        print(f"    [warn] ツイート要素が見つかりません")
+        # ログイン切れ等の切り分けのため、現在 URL / タイトルを出す
+        try:
+            cur, title = page.url, page.title()
+        except Exception:
+            cur, title = "?", "?"
+        print(f"    [warn] ツイート要素が見つかりません (url={cur} title={title})")
         return []
     time.sleep(2)
     return list(extract_tweets_from_page(page, source_type, source_target, max_n))
