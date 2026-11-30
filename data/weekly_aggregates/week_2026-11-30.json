@@ -1,0 +1,2051 @@
+{
+  "meta": {
+    "since": "2026-11-24",
+    "until": "2026-11-30",
+    "generated_at": "2026-11-30T11:27:11.554530+00:00",
+    "n_videos": 34,
+    "n_channels": 11,
+    "n_positive_points": 89,
+    "n_negative_points": 65
+  },
+  "channels": [
+    {
+      "channel": "タマゴローRS",
+      "n_videos": 6,
+      "videos": [
+        {
+          "video_id": "a0TgCYqAXNE",
+          "title": "【ロマサガRS】引くべきエロール「万能の神」サイヴァ超えで圧倒的環境覇者…これを引かねば周年が始まらない!!　#ロマサガRS",
+          "published_at": "2026-11-27T21:15:02Z",
+          "url": "https://www.youtube.com/watch?v=a0TgCYqAXNE",
+          "summary_3lines": "8周年エロールのガチャ性能評価。汎用SSS・総合SS。\n万能エクストラ・火力バフ・防御・デバフが一通り揃う。\nダメブロ2回でサイヴァ超えの軸スタイル、引き推奨。",
+          "key_topics": [
+            "エロール",
+            "ガチャ評価",
+            "万能エクストラ",
+            "ダメブロ2回",
+            "軸スタイル"
+          ],
+          "positive_points": [
+            "攻撃せず火力サポートでき高難度も周回も隙がない",
+            "ダメブロ2回という久々の回数更新",
+            "裁判を超える数値で引いておくべき神性能"
+          ],
+          "negative_points": [
+            "復刻の裁判(サイヴァ)は罠で優先度が下がる",
+            "技＆術エクストラ被りで裁判が1.5倍にパワーダウン",
+            "爆発的に強い箇所はなく平均値型の強さ"
+          ]
+        },
+        {
+          "video_id": "G0n4m7o2iSY",
+          "title": "【ロマサガRS】速報サラ厄レイド「最新ガチャ無し」1000億!?エロール無しでもやれる→アタッカーを厳選!!　#ロマサガRS",
+          "published_at": "2026-11-27T16:39:06Z",
+          "url": "https://www.youtube.com/watch?v=G0n4m7o2iSY",
+          "summary_3lines": "サラ[厄]レイド速報。関節無効で直接攻撃アタッカーが必須。\nエロール有りなら世界記録は2分前半の見込み。\nエロール無しでも3分切り編成で満額1000億達成可能。",
+          "key_topics": [
+            "サラ厄レイド",
+            "関節無効",
+            "エロール",
+            "アタッカー厳選",
+            "3分切り編成"
+          ],
+          "positive_points": [
+            "エロール無しでも3分切りで満額1000億に到達可能",
+            "エロールが裁定を更新した編成のキー存在"
+          ],
+          "negative_points": [
+            "新アタッカーの性能は未検証で具合が不明"
+          ]
+        },
+        {
+          "video_id": "NrLMtwvmeOY",
+          "title": "【ロマサガRS】関門速報「自由枠を取れ」冷雷超絶アタッカー+新置物で穢れし聖獣→世界記録解説!!12月闘者の関門　#ロマサガRS",
+          "published_at": "2026-11-27T15:10:29Z",
+          "url": "https://www.youtube.com/watch?v=NrLMtwvmeOY",
+          "summary_3lines": "12月闘者の関門「穢れし聖獣」の速報解説。\nエロール＆フォルネウスがキーで自由枠を2枠作成可能。\n冷雷アタッカーと新置物で3パターンの編成を紹介。",
+          "key_topics": [
+            "闘者の関門",
+            "穢れし聖獣",
+            "自由枠",
+            "エロール/フォルネウス",
+            "バッサール/ブーケ"
+          ],
+          "positive_points": [
+            "エロール＋フォルネウスで自由枠を2枠作れる",
+            "バッサールは挙動が早く最速向き",
+            "ブーケは20連打でワンパンしやすく楽"
+          ],
+          "negative_points": [
+            "手持ちが少ないと編成に工夫が必要になる"
+          ]
+        },
+        {
+          "video_id": "H6XLRgO7sqY",
+          "title": "【ロマサガRS】8周年前比較→激戦ハーフアニバ「こよみの真価」5月MVPは!?真の活躍スタイルと大ハズレ…月刊ワースト&MVPランキング!!2026年5月振り返り　#ロマサガRS",
+          "published_at": "2026-11-26T23:43:40Z",
+          "url": "https://www.youtube.com/watch?v=H6XLRgO7sqY",
+          "summary_3lines": "2026年5月のスタイルを振り返るワースト＆MVP企画。\nサイバ・セイオー・コヨミが今も続く強スタイル筆頭。\n周年前は我慢、第1弾は配布席で確保が安心と結論。",
+          "key_topics": [
+            "5月振り返り",
+            "ワースト＆MVP",
+            "サイバ最評価",
+            "コヨミ短期環境",
+            "周年前確保"
+          ],
+          "positive_points": [
+            "サイバ：編成頻度が圧倒的で今も現役",
+            "セイオー：高難度で替えが効かない",
+            "コヨミ：短期決戦環境を作った永久デバフ",
+            "ビクトール：高火力ばらまきで廃れにくい",
+            "サライ：全てハイスペックの接待スタイル"
+          ],
+          "negative_points": [
+            "シレイ：超低スペックの周年大外れ枠",
+            "ミルザ：見た目より火力が低い",
+            "ヴァンパイアレディ：回避継承が生かせず",
+            "アルドラ：舞姫の劣化版で浮上せず",
+            "ドロレス：最初の1度だけ接待で以降ダメ"
+          ]
+        },
+        {
+          "video_id": "BkltP7ACgzY",
+          "title": "【ロマサガRS】8周年直前Tier「退場多数」のランキングは!?1月〜11月最新Tier発表!!七英雄以後の上位スタイルと環境変化を調査　#ロマサガRS",
+          "published_at": "2026-11-25T22:30:28Z",
+          "url": "https://www.youtube.com/watch?v=BkltP7ACgzY",
+          "summary_3lines": "1月〜11月の最強スタイルをTier形式でランキング\nインフレでS・SSスタイルが多数退場しランクダウン\n4Sの聖王・コッぺパン・ターミンが環境最高峰と評価",
+          "key_topics": [
+            "Tierランキング",
+            "年間インフレ",
+            "退場スタイル",
+            "4S最高峰",
+            "8周年前"
+          ],
+          "positive_points": [
+            "聖王は欲しいスペースを埋める万能枠",
+            "コッぺパンの瀕死火力は出た時から完成",
+            "ターミンは無人島でも無双感でよく使った",
+            "ワグナスははまり方で頻度よく活躍"
+          ],
+          "negative_points": [
+            "インフレでS・SSスタイルが多数退場・ランクダウン",
+            "旧型ターミン・サが使用頻度で下落",
+            "ギュスターブは使い勝手が悪く出番なし",
+            "サルーインは次環境で確実に下がる"
+          ]
+        },
+        {
+          "video_id": "ciCqmKSvj7s",
+          "title": "【ロマサガRS】8周年ガチャ「確定2枠以外を予想する!!〇〇の〇〇が〇〇で…!?消去法が捗る第1弾!!　#ロマサガRS",
+          "published_at": "2026-11-25T09:32:46Z",
+          "url": "https://www.youtube.com/watch?v=ciCqmKSvj7s",
+          "summary_3lines": "8周年第1弾ガチャの確定2枠以外を消去法で予想\n千秋（イゴマール暦）はアイコンからほぼ確定\n暦編の発展途上キャラ＋渋いキャラでスルー推奨予想",
+          "key_topics": [
+            "8周年第1弾",
+            "ガチャ予想",
+            "千秋実装",
+            "消去法",
+            "スルー推奨"
+          ],
+          "positive_points": [
+            "千秋いよいよ実装で蓋を開ける楽しみ",
+            "四魔貴族は相応のパワーがある組み合わせ"
+          ],
+          "negative_points": [
+            "第1弾は発展途上キャラ中心でスルー推奨",
+            "大物キャラで立てられず渋い組み合わせ",
+            "周年前はネタがなく待つだけ"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "明星ch",
+      "n_videos": 6,
+      "videos": [
+        {
+          "video_id": "6DZpuEKF9zk",
+          "title": "【GジェネET】SR ガンダムジェミナス02(アサルトブースター装備) 武装アニメ ＃Shorts ＃ジージェネエターナル",
+          "published_at": "2026-11-27T22:00:07Z",
+          "url": "https://www.youtube.com/watch?v=6DZpuEKF9zk",
+          "summary_3lines": "ジージェネエターナルのSRガンダムジェミナス02紹介。\nアサルトブースター装備の武装アニメを収録したショート。\nBXシステム起動のボイス演出を見せる短尺動画。",
+          "key_topics": [
+            "ジージェネエターナル",
+            "ガンダムジェミナス02",
+            "武装アニメ",
+            "Shorts"
+          ],
+          "positive_points": [],
+          "negative_points": []
+        },
+        {
+          "video_id": "zQfZbaeYoow",
+          "title": "【ロマサガRS】祝8周年！とりま無償ジュエルで合計160連！～前編～『8周年記念 Romancing祭 こよみ編＆エロール編』【ロマンシング サガ リ・ユニバース】",
+          "published_at": "2026-11-27T14:59:04Z",
+          "url": "https://www.youtube.com/watch?v=zQfZbaeYoow",
+          "summary_3lines": "8周年記念フェス暦編・エロール編を無償ジュエルで回す前編。\n暦編80連はヴィンセントのみでピックが伸び悩む。\nエロール編も1体ずつと渋く、後編の優勝ガチャへ続く。",
+          "key_topics": [
+            "8周年ガチャ",
+            "暦(こよみ)編",
+            "エロール編",
+            "無償160連",
+            "すり抜け"
+          ],
+          "positive_points": [
+            "エロールは置き物サポーターとして引きダッシュ級に強そう",
+            "無償ジュエルが大量に配られお得"
+          ],
+          "negative_points": [
+            "すり抜けが多くピックが全然出ない",
+            "終盤で引きが止まり爆死気味"
+          ]
+        },
+        {
+          "video_id": "1oczFH7vRZ8",
+          "title": "【GジェネET】SR ガンダムジェミナス01(アサルトブースター装備) 武装アニメ ＃Shorts ＃ジージェネエターナル",
+          "published_at": "2026-11-26T22:00:08Z",
+          "url": "https://www.youtube.com/watch?v=1oczFH7vRZ8",
+          "summary_3lines": "ジージェネエターナルのSRガンダムジェミナス01紹介。\nアサルトブースター装備の武装アニメを収録したショート。\nEXシステム発動のボイス演出を見せる短尺動画。",
+          "key_topics": [
+            "ジージェネエターナル",
+            "ガンダムジェミナス01",
+            "武装アニメ",
+            "Shorts"
+          ],
+          "positive_points": [],
+          "negative_points": []
+        },
+        {
+          "video_id": "a0dA_rIJ71s",
+          "title": "【GジェネET】SSR ガンダムバーンレプオス 武装アニメ ＃Shorts ＃ジージェネエターナル",
+          "published_at": "2026-11-25T22:00:16Z",
+          "url": "https://www.youtube.com/watch?v=a0dA_rIJ71s",
+          "summary_3lines": "SSRガンダムバーンレプオスの武装アニメ紹介Short\nユニットの武装演出を映したショート動画\n解説コメントはなく演出のみ",
+          "key_topics": [
+            "ガンダムバーンレプオス",
+            "武装アニメ",
+            "Shorts",
+            "SSR",
+            "演出紹介"
+          ],
+          "positive_points": [],
+          "negative_points": []
+        },
+        {
+          "video_id": "1dp36X8VR6E",
+          "title": "【GジェネET】11月末から更新過多！？12月のアップデート情報！ 『SDガンダムGジェネレーションエターナル』",
+          "published_at": "2026-11-25T05:03:42Z",
+          "url": "https://www.youtube.com/watch?v=1dp36X8VR6E",
+          "summary_3lines": "GジェネET12月のアップデート情報を詳しく解説\n新コンテンツ制圧戦や大規模攻略戦vol3が登場\n11月30日の更新が過多でガチャ予想が難しい",
+          "key_topics": [
+            "12月アプデ",
+            "制圧戦",
+            "大規模攻略戦vol3",
+            "マスターリーグS19",
+            "ミッシングリンク後編"
+          ],
+          "positive_points": [
+            "ミッシングリンク後編は報酬が一気に豪華に",
+            "大規模攻略戦でゼータ系が一気に強化",
+            "マスターリーグのサブブースト70%は強力",
+            "年末年始キャンペーンが豪華で楽しみ"
+          ],
+          "negative_points": [
+            "制圧戦のタグ制限次第で使える幅が狭まりそう",
+            "11月30日の更新が多すぎてガチャ予想不可"
+          ]
+        },
+        {
+          "video_id": "mVp_qXdnT9A",
+          "title": "【GジェネET】イベントは前後編！ミッシングリンク開催予告  『SDガンダムGジェネレーションエターナル』",
+          "published_at": "2026-11-24T05:28:53Z",
+          "url": "https://www.youtube.com/watch?v=mVp_qXdnT9A",
+          "summary_3lines": "Gジェネ新イベ「ミッシングリンク」11/30前編・12/7後編で開催\n報酬はペイルライダー空間戦仕様と黒エクローチェ、ダイヤ計3000個\n前後編分割で他イベントがずれ込む可能性も指摘",
+          "key_topics": [
+            "ミッシングリンク開催",
+            "ダイヤ計3000個",
+            "ペイルライダー空間戦仕様",
+            "黒エクローチェ",
+            "強化人間の不穏",
+            "イベント日程"
+          ],
+          "positive_points": [
+            "ダイヤ合計3000個(10連分)もらえてお得",
+            "ペイルライダーの支援回数増加アビリティが良い",
+            "タグ条件支援攻撃・支援反撃で活躍しそう"
+          ],
+          "negative_points": [
+            "報酬SSRキャラが黒エクローチェ1体のみで寂しい",
+            "強化人間付きでストーリーが不穏",
+            "前後編分割で他イベントがずれ込む懸念"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "つむつむちゃんねる●ゲーム考察専門",
+      "n_videos": 6,
+      "videos": [
+        {
+          "video_id": "E3Vi7bH9cr0",
+          "title": "【ロマサガRS】Wガチャ祝福の200連！届けこの想い！！【ロマンシングサガリユニバース】",
+          "published_at": "2026-11-28T00:14:47Z",
+          "url": "https://www.youtube.com/watch?v=E3Vi7bH9cr0",
+          "summary_3lines": "8周年優勝ガチャとエロール編をW合計200連引く配信。\nエロールを最優先で確保、ジニー等すり抜けも多数。\n優勝セールが値下げで超お得、暦読みも強化され必引き。",
+          "key_topics": [
+            "Wガチャ200連",
+            "エロール優先",
+            "暦読み",
+            "優勝ガチャセール",
+            "すり抜け"
+          ],
+          "positive_points": [
+            "エロールは置き物性能が良くレイドで使えそうで最優先",
+            "優勝ガチャセールが値下げで非常にお得",
+            "熱属性強化ターンでボルカノも欲しい性能"
+          ],
+          "negative_points": [
+            "ジニー等のすり抜けが多発",
+            "暦読みは天井1でも出ず引きが渋い"
+          ]
+        },
+        {
+          "video_id": "G4mJCxTBh0A",
+          "title": "【ロマサガRS】サラレイド900億～満額★2：24～3：09付近実況【ロマンシングサガリユニバース】",
+          "published_at": "2026-11-27T16:19:07Z",
+          "url": "https://www.youtube.com/watch?v=G4mJCxTBh0A",
+          "summary_3lines": "サラ厄レイドで900億～満額の3分前後編成を実況。\n関節無効の豪体でモドのデバフ後に直接攻撃で削る。\n追撃事故で3分超過も、編成改良で最速2分24秒達成。",
+          "key_topics": [
+            "サラレイド",
+            "満額1000億",
+            "関節無効豪体",
+            "モドデバフ",
+            "2分台編成"
+          ],
+          "positive_points": [
+            "モドのデバフで火力が伸ばしやすくなる",
+            "キハ編成やコッペパン採用で2分24秒まで短縮",
+            "語りのカタリナは火力が出て優秀"
+          ],
+          "negative_points": [
+            "モドやキャッシュの追撃発生でタイムをロス",
+            "接石(継承)失敗で火力が足りない場面あり"
+          ]
+        },
+        {
+          "video_id": "TAiGacMpLBk",
+          "title": "【ロマサガRS】神速６人性能確認！エロール流石にぶっ壊れすぎてっ神々しい【ロマンシングサガリユニバース】",
+          "published_at": "2026-11-27T13:44:24Z",
+          "url": "https://www.youtube.com/watch?v=TAiGacMpLBk",
+          "summary_3lines": "8周年新スタイル6人の性能をテキストで確認する配信。\nこよみ編は約5億アタッカー、暦読みは約7億級の火力。\nエロールはダメブロ2回級でぶっ壊れ、最優先で引き推奨。",
+          "key_topics": [
+            "新キャラ6人性能",
+            "こよみ編",
+            "暦読み",
+            "エロール",
+            "ダメブロ2回"
+          ],
+          "positive_points": [
+            "エロールは明らかに盛られ事実上ダメブロ2回でぶっ壊れ",
+            "暦読みはこのガチャ分だけで約7億に届く火力",
+            "こよみ編は約5億アタッカーで防御性能もあり勧めやすい"
+          ],
+          "negative_points": [
+            "こよみ系は20回行動以下に抑える制約がある",
+            "ビーバーは大打のため様子見評価",
+            "新ビンセントは構成が尖りすぎで様子見"
+          ]
+        },
+        {
+          "video_id": "qCs1c6RrUJM",
+          "title": "【ロマサガRS】超速報63連ガチャが過去一狂った超性能！！とるべき優先順位確認【ロマンシングサガリユニバース】",
+          "published_at": "2026-11-27T12:33:27Z",
+          "url": "https://www.youtube.com/watch?v=qCs1c6RrUJM",
+          "summary_3lines": "無料63連ガチャ(7月末までのロマフェス闇鍋)の優先度解説。\n最優先はサイヴァ、次いで西王アビス・ビクトール・暦読み。\n過去の使用回数ランキングと一致する神ガチャとの評価。",
+          "key_topics": [
+            "63連ガチャ",
+            "闇鍋ガチャ",
+            "サイヴァ最優先",
+            "西王アビス",
+            "天井交換優先度"
+          ],
+          "positive_points": [
+            "サイヴァ・西王アビス・暦読みが大当たりで最優先",
+            "AJ・ビクトール・ターミンも継承や特攻で有用",
+            "過去一狂った神ガチャ級のラインナップ"
+          ],
+          "negative_points": [
+            "サイはゴリ押しに向かず人を選ぶ評価"
+          ]
+        },
+        {
+          "video_id": "dqlnVAJgM9Q",
+          "title": "【ロマサガRS】環境を支配した最強キャラ達！2026年使用率ランキングTOP10【ロマンシングサガリユニバース】",
+          "published_at": "2026-11-26T12:35:40Z",
+          "url": "https://www.youtube.com/watch?v=dqlnVAJgM9Q",
+          "summary_3lines": "つもつもが自身の使用回数で選ぶ2026年キャラランキング。\n1位サイバ、2位暦、3位ヒースパーが環境を支配。\nギュスターヴなど推しキャラも交えて振り返る。",
+          "key_topics": [
+            "使用率ランキング",
+            "1位サイバ",
+            "暦の相性",
+            "ヒースパー",
+            "推しギュスターヴ"
+          ],
+          "positive_points": [
+            "サイバ：ダントツ1位、編成を壊してでも入れる性能",
+            "暦：行動回数で防御軽減、サイバと相性最強",
+            "コッペパン／銀パ：銀属性が今年猛威を振るう",
+            "ビクトール：2回行動の超早モーション",
+            "ギュスターヴ：破壊力が高く使って楽しい推し"
+          ],
+          "negative_points": [
+            "セオ：ゴリ押しスタイルに合わず使用回数8位",
+            "アルティメットミド：EF倍率上昇で使う人が減った"
+          ]
+        },
+        {
+          "video_id": "Tz7NyimPPKk",
+          "title": "【ロマサガRS】8周年実装キャラはこれだ”！去年のTier表みながら予想【ロマンシングサガリユニバース】",
+          "published_at": "2026-11-25T13:58:13Z",
+          "url": "https://www.youtube.com/watch?v=Tz7NyimPPKk",
+          "summary_3lines": "8周年実装キャラを去年のTier表を見ながら予想\n暦み編の八火線は全員実装されると推測\n今年もRSオリジナル中心のラインナップと予想",
+          "key_topics": [
+            "8周年実装予想",
+            "暦み編八火線",
+            "リアム編",
+            "RSオリジナル",
+            "Tier振り返り"
+          ],
+          "positive_points": [
+            "去年のリラは半年間環境トップでぶっ壊れ",
+            "クリスマスのメロは2.75倍電撃で強かった",
+            "正月ナイトは個人的に強く使えた"
+          ],
+          "negative_points": [
+            "正月キャラは環境支配はいなかった",
+            "アイスは実装時強いが全部威力で微妙"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "あんずもん",
+      "n_videos": 4,
+      "videos": [
+        {
+          "video_id": "b0IpVkvvKA0",
+          "title": "【ロマサガRS】最強バフサポーターはどのきゃらとなるか？　エロールVSサイヴァVSコッペパン　レイドサラ（厄）徹底比較検証！",
+          "published_at": "2026-11-27T19:12:53Z",
+          "url": "https://www.youtube.com/watch?v=b0IpVkvvKA0",
+          "summary_3lines": "サラ厄レイドでエロール・サイヴァ・コッペパンを比較検証。\n補助技のみでもエロール編成が火力・回復ともに優秀。\nエロールは時短とバフ量が大きく裁判超えの新神候補。",
+          "key_topics": [
+            "バフサポーター比較",
+            "エロール",
+            "サイヴァ",
+            "コッペパン",
+            "レイドサラ厄"
+          ],
+          "positive_points": [
+            "エロールは攻撃せず時短とバフ量を両立できる",
+            "回復量が大きくダメブロ付きで高難度も活躍",
+            "補助技だけで火力が約5億も伸びる"
+          ],
+          "negative_points": [
+            "コッペパンは瀕死維持できず火力が落ちる",
+            "コッペパンは冷属性と回復で相性が悪い"
+          ]
+        },
+        {
+          "video_id": "NS5OEAYfVmo",
+          "title": "【ロマサガRS】　2026年　個人的に入手して良かった　キャラTOP10",
+          "published_at": "2026-11-26T02:52:54Z",
+          "url": "https://www.youtube.com/watch?v=NS5OEAYfVmo",
+          "summary_3lines": "あんずもんが2026年に取って良かったキャラTOP10を発表。\n1位サイバ、2位イズナ暦、3位西王アビスがトップ3。\nコッペパンやワグナスなど汎用性の高いキャラを高評価。",
+          "key_topics": [
+            "取って良かったTOP10",
+            "1位サイバ",
+            "2位暦",
+            "コッペパン評価",
+            "将来性重視"
+          ],
+          "positive_points": [
+            "サイバ：バフ量が圧倒的で入れる入れないで激変",
+            "イズナ暦：技が強く回復も便利で2位",
+            "コッペパン：瀕死編成でダメブロ＋回避が優秀",
+            "ワグナス：EF干渉が少なく長期的に使える",
+            "アセルスアビス：高火力期待値で将来性あり"
+          ],
+          "negative_points": [
+            "アセルスアビス：回復できないのが懸念",
+            "コッペパン：瀕死にする手間がある",
+            "ヴィンセント：バフ運用で使うのが難しい"
+          ]
+        },
+        {
+          "video_id": "iKFJeue8svE",
+          "title": "【信長の野望出陣】プレイ開始419日目記録　　完全制圧　人生初の1拠点！",
+          "published_at": "2026-11-25T14:01:56Z",
+          "url": "https://www.youtube.com/watch?v=iKFJeue8svE",
+          "summary_3lines": "プレイ開始419日目の進捗と今後の目標を報告\n沖縄を完全制圧し全国制圧率7.6%に到達\n新SSR部将2体を追加、最大石高102万に到達",
+          "key_topics": [
+            "419日目進捗",
+            "沖縄完全制圧",
+            "全国制圧率7.6%",
+            "新SSR部将",
+            "北陸攻略"
+          ],
+          "positive_points": [
+            "里見正俊は攻撃速度＋防御上昇で期待",
+            "新SSR部将は覚醒3で80%まで上がり活躍期待",
+            "沖縄制圧で特別金貨が取れる"
+          ],
+          "negative_points": [
+            "沖縄はゲリラライブで行けず250拠点残った"
+          ]
+        },
+        {
+          "video_id": "otX6KZYevrc",
+          "title": "【信長の野望出陣】ありがとう！　手持ち将星　TOP11　2026年11月24日現在",
+          "published_at": "2026-11-24T11:25:30Z",
+          "url": "https://www.youtube.com/watch?v=otX6KZYevrc",
+          "summary_3lines": "2026年11月時点の手持ち将星TOP11を発表\n明智光秀・豊臣秀長・柴田勝家などが上位に\n各キャラの戦法と活躍場面を感謝を込めて紹介",
+          "key_topics": [
+            "将星TOP11",
+            "豊臣秀長",
+            "柴田勝家",
+            "真田幸村",
+            "立花道雪"
+          ],
+          "positive_points": [
+            "豊臣秀長は連携率に関わらず戦法連携でき汎用性高い",
+            "柴田勝家は凸5でダメージ無効・個室付与も優秀",
+            "真田幸村は再起からの火力で抗争戦・PvP活躍",
+            "立花道雪は武勇・智略両対応で火力十分"
+          ],
+          "negative_points": [
+            "明智光秀は戦国ラブ以外で使う場面が少ない",
+            "立花道雪は間隔時間が長いのが難点"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "サンゾーGAMES",
+      "n_videos": 4,
+      "videos": [
+        {
+          "video_id": "qQZ-KmBrlN8",
+          "title": "【ロマサガRS】祝8周年ガチャライブ！公式生放送直後にみんなで突撃だ！【ロマンシングサガリユニバース】",
+          "published_at": "2026-11-27T09:07:33Z",
+          "url": "https://www.youtube.com/watch?v=qQZ-KmBrlN8",
+          "summary_3lines": "8周年公式生放送直後の大盛り上がりガチャライブ配信。\n錬成1000個化や記憶再戦の支援アイテム解禁を高評価。\nエロール・こよみの2枚看板と新ビンセントの性能を解説。",
+          "key_topics": [
+            "8周年ガチャライブ",
+            "公式生放送振り返り",
+            "錬成1000個",
+            "記憶再戦改善",
+            "エロール/こよみ"
+          ],
+          "positive_points": [
+            "錬成が5個から1000個まで一括可能になり大好評",
+            "記憶再戦中に支援アイテムが使えるアプデが便利",
+            "エロール＆こよみの2枚看板で環境を作りそう"
+          ],
+          "negative_points": [
+            "公式生放送が長くメンテ待ちが長かった"
+          ]
+        },
+        {
+          "video_id": "3WNm4pyKICw",
+          "title": "【ロマサガRS】8周年アニバーサリー！遂に1年で最も熱いイベントが始まります！",
+          "published_at": "2026-11-26T13:10:17Z",
+          "url": "https://www.youtube.com/watch?v=3WNm4pyKICw",
+          "summary_3lines": "三蔵ゲームズが8周年イベント前夜に期待を語る回。\n配布ジュエル・制圧戦・復刻ガチャ・新ガチャを予想。\n第1弾は発火戦SS8体ダブルガチャと大胆予想。",
+          "key_topics": [
+            "8周年前夜祭",
+            "公式生放送",
+            "ジュエル配布予想",
+            "新ガチャ予想",
+            "予想答え合わせ"
+          ],
+          "positive_points": [
+            "7.5周年ガチャ：暦・サイバが半年環境を引っ張る良設計",
+            "周年の配布・制圧戦・新コンテンツに期待"
+          ],
+          "negative_points": [
+            "手持ちジュエルが9600と心許ない",
+            "セレチケがアニバでは配られない傾向"
+          ]
+        },
+        {
+          "video_id": "kgAtTnPSW1U",
+          "title": "【ロマサガRS】天井突破のままでは終われない！因縁のアセルス【厄】編ガチャに最後の勝負を挑みます",
+          "published_at": "2026-11-25T13:18:29Z",
+          "url": "https://www.youtube.com/watch?v=kgAtTnPSW1U",
+          "summary_3lines": "天井突破中のアセルス厄編ガチャにリベンジ挑戦\n大爆死続きで200連かけてようやくコンプ達成\n最後にレッドが出て8周年前に思い残しを解消",
+          "key_topics": [
+            "アセルス厄編ガチャ",
+            "天井突破",
+            "リベンジ",
+            "200連",
+            "コンプ達成"
+          ],
+          "positive_points": [
+            "他ガチャは絶好調でいい結果が続いていた",
+            "最後にレッドもメサルティムも引けてコンプ達成"
+          ],
+          "negative_points": [
+            "アセルス厄編ガチャだけ爆死が止まらない",
+            "170連でレッドメサルティムが出ず天井突破",
+            "コンプまで1万5000円分ほど課金した"
+          ]
+        },
+        {
+          "video_id": "N0Tpq8TwGFM",
+          "title": "【ロマサガRS】こんなことがあるのか...！？追い詰められた状態で追い金してガチャを回した結果...",
+          "published_at": "2026-11-24T07:51:48Z",
+          "url": "https://www.youtube.com/watch?v=N0Tpq8TwGFM",
+          "summary_3lines": "追い詰められ追い金してガチャに挑戦\nウルピナ編80連・人間男アビス編60連で両方コンプ達成\nアポロ等SS神引き連発で「爆死の後にチャンスあり」を実証",
+          "key_topics": [
+            "追い金ガチャ",
+            "ウルピナアビス編",
+            "人間男アビス編",
+            "コンプ達成",
+            "神引き",
+            "すり抜け"
+          ],
+          "positive_points": [
+            "両ガチャともコンプ達成の神引き",
+            "アポロ・ファイアブリンガー等SSが出まくり",
+            "「爆死の後にチャンスあり」を体現した結果"
+          ],
+          "negative_points": [
+            "コンプに追い金(課金)が必要だった",
+            "すり抜けが多くロマサガRSの天敵と実感",
+            "愛紗・呂布ハなど同じキャラが出すぎる不満"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "tyamu",
+      "n_videos": 3,
+      "videos": [
+        {
+          "video_id": "anGO-wQutWI",
+          "title": "【ロマサガrs】〜レッド能力値早見表〜ダントツの超極大＋火力爆誕💣1T火力は破壊的！！これは見過ごせねー∑(ﾟДﾟ)",
+          "published_at": "2026-11-26T23:41:18Z",
+          "url": "https://www.youtube.com/watch?v=anGO-wQutWI",
+          "summary_3lines": "レッドの能力値を早見表でまとめた解説動画。\n単発10億超え、49ヒットで約500億ダメージのぶっ壊れ火力。\n持っていて未使用なら育てる価値ありと推奨。",
+          "key_topics": [
+            "レッド能力値",
+            "単発10億",
+            "49ヒット",
+            "超火力アタッカー",
+            "育成推奨"
+          ],
+          "positive_points": [
+            "レッド：単発10億超・49ヒットで約500億ダメージ可能な超火力"
+          ],
+          "negative_points": [
+            "性能はシンプルなアタッカーのみでサポート要素はない"
+          ]
+        },
+        {
+          "video_id": "_qB0NNiFzCA",
+          "title": "【ロマサガrs】第147回トゥ・クアイの井戸✨最新12手~100位編成✨👊リユニのノウハウを駆使👊",
+          "published_at": "2026-11-24T23:57:21Z",
+          "url": "https://www.youtube.com/watch?v=_qB0NNiFzCA",
+          "summary_3lines": "トゥクアイの井戸で100位以内を狙う12手編成を紹介\n魂アビリティの解除で能力アップ解除キャラを排除\n25日朝時点で92位相当の立ち回りを解説",
+          "key_topics": [
+            "トゥクアイの井戸",
+            "100位編成",
+            "12手立ち回り",
+            "魂アビリティ",
+            "能力アップ解除"
+          ],
+          "positive_points": [
+            "魂アビリティ解除で解除役を編成から外せる",
+            "25日朝時点で92位相当の得点が出る"
+          ],
+          "negative_points": []
+        },
+        {
+          "video_id": "0fHW5F_RfMY",
+          "title": "【ロマサガrs】螺旋回廊~620階【ジョーカー】✨２ターンクリア✨",
+          "published_at": "2026-11-24T07:43:34Z",
+          "url": "https://www.youtube.com/watch?v=0fHW5F_RfMY",
+          "summary_3lines": "螺旋回廊620階【ジョーカー】の攻略動画\n2ターンクリアの編成・立ち回りを紹介\n※字幕情報がほぼ無く詳細はタイトルベース",
+          "key_topics": [
+            "螺旋回廊620階",
+            "ジョーカー",
+            "2ターンクリア"
+          ],
+          "positive_points": [
+            "620階を2ターンで高速クリア"
+          ],
+          "negative_points": []
+        }
+      ]
+    },
+    {
+      "channel": "あっきゃんGAMES",
+      "n_videos": 1,
+      "videos": [
+        {
+          "video_id": "tDCrHTWweHo",
+          "title": "【ロマサガRS】8周年で後悔しないために！2026年に確保して良かったキャラの共通点",
+          "published_at": "2026-11-26T10:00:10Z",
+          "url": "https://www.youtube.com/watch?v=tDCrHTWweHo",
+          "summary_3lines": "微課金視点で2026年に引いて良かったキャラの共通点を分析。\n唯一性と汎用性の高いキャラが長く活躍すると結論。\n8周年は火力だけでなく自分に必要か見極めて引くべきと助言。",
+          "key_topics": [
+            "確保して良かったキャラ",
+            "唯一性重視",
+            "汎用性",
+            "活躍限定的キャラ",
+            "8周年判断基準"
+          ],
+          "positive_points": [
+            "オタマ：2ターンダメブロが唯一性高く現役",
+            "コッペパン：瀕死＋自給力で幅広く活躍",
+            "サイバ・暦：汎用性が高く幅広いコンテンツで使える",
+            "ターミン：5属性サポートで選択肢が広い"
+          ],
+          "negative_points": [
+            "ヴァンパイアレディ：インキャラ増加で代用され出番減",
+            "ストライフ：アタッカーインフレに飲まれ引退",
+            "ジニー：現登場限定で汎用性が低い"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "ジュラのサガちゃんねる",
+      "n_videos": 1,
+      "videos": [
+        {
+          "video_id": "S_JihLMN6So",
+          "title": "【ロマサガRS】8周年SS3体確定！63連ガチャで当たり＆天井交換でのオススメスタイル紹介【ロマンシング サガ リユニバース】",
+          "published_at": "2026-11-27T16:15:51Z",
+          "url": "https://www.youtube.com/watch?v=S_JihLMN6So",
+          "summary_3lines": "8周年SS3体確定63連ガチャの当たり＆天井交換おすすめ解説。\n西王アビス・暦み・サイヴァ・ビクトール等を実践視点で評価。\n幻影迷宮向けにエリス・大決戦アイス・水着ヒューズ等も紹介。",
+          "key_topics": [
+            "63連ガチャ",
+            "天井交換",
+            "西王アビス",
+            "暦み(万能型)",
+            "幻影迷宮向け"
+          ],
+          "positive_points": [
+            "西王アビスは2スタイル分の性能で狙い目",
+            "7.5周年暦みは弱点がなく新規に特におすすめ",
+            "水着お玉やエジは周回・置き物で現役"
+          ],
+          "negative_points": [
+            "サイヴァはエロール実装で取得優先度が下がった",
+            "DQタクトコラボスタイルは対象外で入手不可",
+            "旧ビンセントは新スタイル実装で優先度を落としてよい"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "くんちゃんねる",
+      "n_videos": 1,
+      "videos": [
+        {
+          "video_id": "J8JQwXT9ack",
+          "title": "【ロマサガRS】【ガチャ動画】本人不在！？大本命がちゃで悲劇【No.655】",
+          "published_at": "2026-11-27T07:44:05Z",
+          "url": "https://www.youtube.com/watch?v=J8JQwXT9ack",
+          "summary_3lines": "くんチャンネルが人間男ガチャを本人不在で引く実況動画。\nすり抜け連発で本命が出ず悲劇的なスタートに。\n天井近くまで回しアポロンや体験バルドなどを入手。",
+          "key_topics": [
+            "人間男ガチャ",
+            "本人不在実況",
+            "すり抜け連発",
+            "天井近く",
+            "ガチャ実況"
+          ],
+          "positive_points": [],
+          "negative_points": []
+        }
+      ]
+    },
+    {
+      "channel": "RS 周回チャンネル",
+      "n_videos": 1,
+      "videos": [
+        {
+          "video_id": "pC_1BcEJbeI",
+          "title": "【ロマサガRS】8周年制圧戦 サラ[厄] レイド 満額2分台編成を2種類紹介!! 最速は2分3秒!?【ロマンシング サガ リ・ユニバース】",
+          "published_at": "2026-11-28T01:04:35Z",
+          "url": "https://www.youtube.com/watch?v=pC_1BcEJbeI",
+          "summary_3lines": "8周年制圧戦サラ[厄]レイドの満額2分台編成を2種紹介。\n関節99%カットの豪体のため直接攻撃アタッカーが必須。\n最速はファイター編成2分3秒、レッド編成は2分28秒。",
+          "key_topics": [
+            "制圧戦サラ厄",
+            "満額1000億",
+            "関節99%カット",
+            "2分3秒編成",
+            "カタリナ/レッド"
+          ],
+          "positive_points": [
+            "ファイターシフト編成で最速2分3秒の満額達成",
+            "レッド活用編成でも2分28秒で満額可能"
+          ],
+          "negative_points": [
+            "原流・バッサール・暦みは関節主体でダメージを稼げない",
+            "全制圧後はリキャスト・スタンバイ無効で編成が変わりそう"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "もんでる",
+      "n_videos": 1,
+      "videos": [
+        {
+          "video_id": "eUUUG9bPpIM",
+          "title": "【ロマサガRS】祝！「8周年記念 厄淵 第1弾」ガチャ！★",
+          "published_at": "2026-11-27T18:24:51Z",
+          "url": "https://www.youtube.com/watch?v=eUUUG9bPpIM",
+          "summary_3lines": "8周年「厄淵第1弾」ガチャを視聴者と雑談しつつ性能確認。\nエロールは持ち技＋追撃で火力十分、暦読みは控えめな印象。\nビンセントは火力低めだがクリティカル台は悪くない評価。",
+          "key_topics": [
+            "厄淵第1弾ガチャ",
+            "エロール",
+            "暦読み",
+            "ビンセント",
+            "ボルカノ"
+          ],
+          "positive_points": [
+            "エロールは持ち技と追撃で結構な火力がある",
+            "ビンセントのクリティカルエクストラ台は悪くない",
+            "ボルカノは元が強く良い調整"
+          ],
+          "negative_points": [
+            "暦読みは控えめで別格な強さは感じない",
+            "ビンセント自身の火力はなさそう",
+            "呪爆20個超過で強力デバフが付き扱いが難しい"
+          ]
+        }
+      ]
+    }
+  ],
+  "top_topics": [
+    {
+      "topic": "エロール",
+      "count": 5,
+      "video_ids": [
+        "a0TgCYqAXNE",
+        "eUUUG9bPpIM",
+        "TAiGacMpLBk",
+        "G0n4m7o2iSY",
+        "b0IpVkvvKA0"
+      ]
+    },
+    {
+      "topic": "すり抜け",
+      "count": 3,
+      "video_ids": [
+        "zQfZbaeYoow",
+        "E3Vi7bH9cr0",
+        "N0Tpq8TwGFM"
+      ]
+    },
+    {
+      "topic": "武装アニメ",
+      "count": 3,
+      "video_ids": [
+        "6DZpuEKF9zk",
+        "a0dA_rIJ71s",
+        "1oczFH7vRZ8"
+      ]
+    },
+    {
+      "topic": "Shorts",
+      "count": 3,
+      "video_ids": [
+        "6DZpuEKF9zk",
+        "a0dA_rIJ71s",
+        "1oczFH7vRZ8"
+      ]
+    },
+    {
+      "topic": "暦読み",
+      "count": 3,
+      "video_ids": [
+        "E3Vi7bH9cr0",
+        "eUUUG9bPpIM",
+        "TAiGacMpLBk"
+      ]
+    },
+    {
+      "topic": "63連ガチャ",
+      "count": 2,
+      "video_ids": [
+        "S_JihLMN6So",
+        "qCs1c6RrUJM"
+      ]
+    },
+    {
+      "topic": "西王アビス",
+      "count": 2,
+      "video_ids": [
+        "S_JihLMN6So",
+        "qCs1c6RrUJM"
+      ]
+    },
+    {
+      "topic": "1位サイバ",
+      "count": 2,
+      "video_ids": [
+        "NS5OEAYfVmo",
+        "dqlnVAJgM9Q"
+      ]
+    },
+    {
+      "topic": "コンプ達成",
+      "count": 2,
+      "video_ids": [
+        "kgAtTnPSW1U",
+        "N0Tpq8TwGFM"
+      ]
+    },
+    {
+      "topic": "満額1000億",
+      "count": 2,
+      "video_ids": [
+        "pC_1BcEJbeI",
+        "G4mJCxTBh0A"
+      ]
+    },
+    {
+      "topic": "ジージェネエターナル",
+      "count": 2,
+      "video_ids": [
+        "6DZpuEKF9zk",
+        "1oczFH7vRZ8"
+      ]
+    },
+    {
+      "topic": "ダメブロ2回",
+      "count": 2,
+      "video_ids": [
+        "a0TgCYqAXNE",
+        "TAiGacMpLBk"
+      ]
+    },
+    {
+      "topic": "Tierランキング",
+      "count": 1,
+      "video_ids": [
+        "BkltP7ACgzY"
+      ]
+    },
+    {
+      "topic": "年間インフレ",
+      "count": 1,
+      "video_ids": [
+        "BkltP7ACgzY"
+      ]
+    },
+    {
+      "topic": "退場スタイル",
+      "count": 1,
+      "video_ids": [
+        "BkltP7ACgzY"
+      ]
+    },
+    {
+      "topic": "4S最高峰",
+      "count": 1,
+      "video_ids": [
+        "BkltP7ACgzY"
+      ]
+    },
+    {
+      "topic": "8周年前",
+      "count": 1,
+      "video_ids": [
+        "BkltP7ACgzY"
+      ]
+    },
+    {
+      "topic": "レッド能力値",
+      "count": 1,
+      "video_ids": [
+        "anGO-wQutWI"
+      ]
+    },
+    {
+      "topic": "単発10億",
+      "count": 1,
+      "video_ids": [
+        "anGO-wQutWI"
+      ]
+    },
+    {
+      "topic": "49ヒット",
+      "count": 1,
+      "video_ids": [
+        "anGO-wQutWI"
+      ]
+    }
+  ],
+  "positive_points": [
+    {
+      "point": "聖王は欲しいスペースを埋める万能枠",
+      "video_id": "BkltP7ACgzY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "コッぺパンの瀕死火力は出た時から完成",
+      "video_id": "BkltP7ACgzY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ターミンは無人島でも無双感でよく使った",
+      "video_id": "BkltP7ACgzY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ワグナスははまり方で頻度よく活躍",
+      "video_id": "BkltP7ACgzY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "レッド：単発10億超・49ヒットで約500億ダメージ可能な超火力",
+      "video_id": "anGO-wQutWI",
+      "channel": "tyamu"
+    },
+    {
+      "point": "里見正俊は攻撃速度＋防御上昇で期待",
+      "video_id": "iKFJeue8svE",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "新SSR部将は覚醒3で80%まで上がり活躍期待",
+      "video_id": "iKFJeue8svE",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "沖縄制圧で特別金貨が取れる",
+      "video_id": "iKFJeue8svE",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "オタマ：2ターンダメブロが唯一性高く現役",
+      "video_id": "tDCrHTWweHo",
+      "channel": "あっきゃんGAMES"
+    },
+    {
+      "point": "コッペパン：瀕死＋自給力で幅広く活躍",
+      "video_id": "tDCrHTWweHo",
+      "channel": "あっきゃんGAMES"
+    },
+    {
+      "point": "サイバ・暦：汎用性が高く幅広いコンテンツで使える",
+      "video_id": "tDCrHTWweHo",
+      "channel": "あっきゃんGAMES"
+    },
+    {
+      "point": "ターミン：5属性サポートで選択肢が広い",
+      "video_id": "tDCrHTWweHo",
+      "channel": "あっきゃんGAMES"
+    },
+    {
+      "point": "西王アビスは2スタイル分の性能で狙い目",
+      "video_id": "S_JihLMN6So",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "7.5周年暦みは弱点がなく新規に特におすすめ",
+      "video_id": "S_JihLMN6So",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "水着お玉やエジは周回・置き物で現役",
+      "video_id": "S_JihLMN6So",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "サイバ：バフ量が圧倒的で入れる入れないで激変",
+      "video_id": "NS5OEAYfVmo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "イズナ暦：技が強く回復も便利で2位",
+      "video_id": "NS5OEAYfVmo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "コッペパン：瀕死編成でダメブロ＋回避が優秀",
+      "video_id": "NS5OEAYfVmo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "ワグナス：EF干渉が少なく長期的に使える",
+      "video_id": "NS5OEAYfVmo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "アセルスアビス：高火力期待値で将来性あり",
+      "video_id": "NS5OEAYfVmo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "エロールは置き物サポーターとして引きダッシュ級に強そう",
+      "video_id": "zQfZbaeYoow",
+      "channel": "明星ch"
+    },
+    {
+      "point": "無償ジュエルが大量に配られお得",
+      "video_id": "zQfZbaeYoow",
+      "channel": "明星ch"
+    },
+    {
+      "point": "去年のリラは半年間環境トップでぶっ壊れ",
+      "video_id": "Tz7NyimPPKk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "クリスマスのメロは2.75倍電撃で強かった",
+      "video_id": "Tz7NyimPPKk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "正月ナイトは個人的に強く使えた",
+      "video_id": "Tz7NyimPPKk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "他ガチャは絶好調でいい結果が続いていた",
+      "video_id": "kgAtTnPSW1U",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "最後にレッドもメサルティムも引けてコンプ達成",
+      "video_id": "kgAtTnPSW1U",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "サイバ：ダントツ1位、編成を壊してでも入れる性能",
+      "video_id": "dqlnVAJgM9Q",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "暦：行動回数で防御軽減、サイバと相性最強",
+      "video_id": "dqlnVAJgM9Q",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "コッペパン／銀パ：銀属性が今年猛威を振るう",
+      "video_id": "dqlnVAJgM9Q",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "ビクトール：2回行動の超早モーション",
+      "video_id": "dqlnVAJgM9Q",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "ギュスターヴ：破壊力が高く使って楽しい推し",
+      "video_id": "dqlnVAJgM9Q",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "エロール＋フォルネウスで自由枠を2枠作れる",
+      "video_id": "NrLMtwvmeOY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "バッサールは挙動が早く最速向き",
+      "video_id": "NrLMtwvmeOY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ブーケは20連打でワンパンしやすく楽",
+      "video_id": "NrLMtwvmeOY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "豊臣秀長は連携率に関わらず戦法連携でき汎用性高い",
+      "video_id": "otX6KZYevrc",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "柴田勝家は凸5でダメージ無効・個室付与も優秀",
+      "video_id": "otX6KZYevrc",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "真田幸村は再起からの火力で抗争戦・PvP活躍",
+      "video_id": "otX6KZYevrc",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "立花道雪は武勇・智略両対応で火力十分",
+      "video_id": "otX6KZYevrc",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "ファイターシフト編成で最速2分3秒の満額達成",
+      "video_id": "pC_1BcEJbeI",
+      "channel": "RS 周回チャンネル"
+    },
+    {
+      "point": "レッド活用編成でも2分28秒で満額可能",
+      "video_id": "pC_1BcEJbeI",
+      "channel": "RS 周回チャンネル"
+    },
+    {
+      "point": "攻撃せず火力サポートでき高難度も周回も隙がない",
+      "video_id": "a0TgCYqAXNE",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ダメブロ2回という久々の回数更新",
+      "video_id": "a0TgCYqAXNE",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "裁判を超える数値で引いておくべき神性能",
+      "video_id": "a0TgCYqAXNE",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ダイヤ合計3000個(10連分)もらえてお得",
+      "video_id": "mVp_qXdnT9A",
+      "channel": "明星ch"
+    },
+    {
+      "point": "ペイルライダーの支援回数増加アビリティが良い",
+      "video_id": "mVp_qXdnT9A",
+      "channel": "明星ch"
+    },
+    {
+      "point": "タグ条件支援攻撃・支援反撃で活躍しそう",
+      "video_id": "mVp_qXdnT9A",
+      "channel": "明星ch"
+    },
+    {
+      "point": "620階を2ターンで高速クリア",
+      "video_id": "0fHW5F_RfMY",
+      "channel": "tyamu"
+    },
+    {
+      "point": "千秋いよいよ実装で蓋を開ける楽しみ",
+      "video_id": "ciCqmKSvj7s",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "四魔貴族は相応のパワーがある組み合わせ",
+      "video_id": "ciCqmKSvj7s",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ミッシングリンク後編は報酬が一気に豪華に",
+      "video_id": "1dp36X8VR6E",
+      "channel": "明星ch"
+    },
+    {
+      "point": "大規模攻略戦でゼータ系が一気に強化",
+      "video_id": "1dp36X8VR6E",
+      "channel": "明星ch"
+    },
+    {
+      "point": "マスターリーグのサブブースト70%は強力",
+      "video_id": "1dp36X8VR6E",
+      "channel": "明星ch"
+    },
+    {
+      "point": "年末年始キャンペーンが豪華で楽しみ",
+      "video_id": "1dp36X8VR6E",
+      "channel": "明星ch"
+    },
+    {
+      "point": "サイバ：編成頻度が圧倒的で今も現役",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "セイオー：高難度で替えが効かない",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "コヨミ：短期決戦環境を作った永久デバフ",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ビクトール：高火力ばらまきで廃れにくい",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "サライ：全てハイスペックの接待スタイル",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "エロールは置き物性能が良くレイドで使えそうで最優先",
+      "video_id": "E3Vi7bH9cr0",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "優勝ガチャセールが値下げで非常にお得",
+      "video_id": "E3Vi7bH9cr0",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "熱属性強化ターンでボルカノも欲しい性能",
+      "video_id": "E3Vi7bH9cr0",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "エロールは持ち技と追撃で結構な火力がある",
+      "video_id": "eUUUG9bPpIM",
+      "channel": "もんでる"
+    },
+    {
+      "point": "ビンセントのクリティカルエクストラ台は悪くない",
+      "video_id": "eUUUG9bPpIM",
+      "channel": "もんでる"
+    },
+    {
+      "point": "ボルカノは元が強く良い調整",
+      "video_id": "eUUUG9bPpIM",
+      "channel": "もんでる"
+    },
+    {
+      "point": "エロールは明らかに盛られ事実上ダメブロ2回でぶっ壊れ",
+      "video_id": "TAiGacMpLBk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "暦読みはこのガチャ分だけで約7億に届く火力",
+      "video_id": "TAiGacMpLBk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "こよみ編は約5億アタッカーで防御性能もあり勧めやすい",
+      "video_id": "TAiGacMpLBk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "サイヴァ・西王アビス・暦読みが大当たりで最優先",
+      "video_id": "qCs1c6RrUJM",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "AJ・ビクトール・ターミンも継承や特攻で有用",
+      "video_id": "qCs1c6RrUJM",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "過去一狂った神ガチャ級のラインナップ",
+      "video_id": "qCs1c6RrUJM",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "7.5周年ガチャ：暦・サイバが半年環境を引っ張る良設計",
+      "video_id": "3WNm4pyKICw",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "周年の配布・制圧戦・新コンテンツに期待",
+      "video_id": "3WNm4pyKICw",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "エロール無しでも3分切りで満額1000億に到達可能",
+      "video_id": "G0n4m7o2iSY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "エロールが裁定を更新した編成のキー存在",
+      "video_id": "G0n4m7o2iSY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "エロールは攻撃せず時短とバフ量を両立できる",
+      "video_id": "b0IpVkvvKA0",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "回復量が大きくダメブロ付きで高難度も活躍",
+      "video_id": "b0IpVkvvKA0",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "補助技だけで火力が約5億も伸びる",
+      "video_id": "b0IpVkvvKA0",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "魂アビリティ解除で解除役を編成から外せる",
+      "video_id": "_qB0NNiFzCA",
+      "channel": "tyamu"
+    },
+    {
+      "point": "25日朝時点で92位相当の得点が出る",
+      "video_id": "_qB0NNiFzCA",
+      "channel": "tyamu"
+    },
+    {
+      "point": "モドのデバフで火力が伸ばしやすくなる",
+      "video_id": "G4mJCxTBh0A",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "キハ編成やコッペパン採用で2分24秒まで短縮",
+      "video_id": "G4mJCxTBh0A",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "語りのカタリナは火力が出て優秀",
+      "video_id": "G4mJCxTBh0A",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "両ガチャともコンプ達成の神引き",
+      "video_id": "N0Tpq8TwGFM",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "アポロ・ファイアブリンガー等SSが出まくり",
+      "video_id": "N0Tpq8TwGFM",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "「爆死の後にチャンスあり」を体現した結果",
+      "video_id": "N0Tpq8TwGFM",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "錬成が5個から1000個まで一括可能になり大好評",
+      "video_id": "qQZ-KmBrlN8",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "記憶再戦中に支援アイテムが使えるアプデが便利",
+      "video_id": "qQZ-KmBrlN8",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "エロール＆こよみの2枚看板で環境を作りそう",
+      "video_id": "qQZ-KmBrlN8",
+      "channel": "サンゾーGAMES"
+    }
+  ],
+  "negative_points": [
+    {
+      "point": "インフレでS・SSスタイルが多数退場・ランクダウン",
+      "video_id": "BkltP7ACgzY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "旧型ターミン・サが使用頻度で下落",
+      "video_id": "BkltP7ACgzY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ギュスターブは使い勝手が悪く出番なし",
+      "video_id": "BkltP7ACgzY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "サルーインは次環境で確実に下がる",
+      "video_id": "BkltP7ACgzY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "性能はシンプルなアタッカーのみでサポート要素はない",
+      "video_id": "anGO-wQutWI",
+      "channel": "tyamu"
+    },
+    {
+      "point": "沖縄はゲリラライブで行けず250拠点残った",
+      "video_id": "iKFJeue8svE",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "ヴァンパイアレディ：インキャラ増加で代用され出番減",
+      "video_id": "tDCrHTWweHo",
+      "channel": "あっきゃんGAMES"
+    },
+    {
+      "point": "ストライフ：アタッカーインフレに飲まれ引退",
+      "video_id": "tDCrHTWweHo",
+      "channel": "あっきゃんGAMES"
+    },
+    {
+      "point": "ジニー：現登場限定で汎用性が低い",
+      "video_id": "tDCrHTWweHo",
+      "channel": "あっきゃんGAMES"
+    },
+    {
+      "point": "サイヴァはエロール実装で取得優先度が下がった",
+      "video_id": "S_JihLMN6So",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "DQタクトコラボスタイルは対象外で入手不可",
+      "video_id": "S_JihLMN6So",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "旧ビンセントは新スタイル実装で優先度を落としてよい",
+      "video_id": "S_JihLMN6So",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "アセルスアビス：回復できないのが懸念",
+      "video_id": "NS5OEAYfVmo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "コッペパン：瀕死にする手間がある",
+      "video_id": "NS5OEAYfVmo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "ヴィンセント：バフ運用で使うのが難しい",
+      "video_id": "NS5OEAYfVmo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "すり抜けが多くピックが全然出ない",
+      "video_id": "zQfZbaeYoow",
+      "channel": "明星ch"
+    },
+    {
+      "point": "終盤で引きが止まり爆死気味",
+      "video_id": "zQfZbaeYoow",
+      "channel": "明星ch"
+    },
+    {
+      "point": "正月キャラは環境支配はいなかった",
+      "video_id": "Tz7NyimPPKk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "アイスは実装時強いが全部威力で微妙",
+      "video_id": "Tz7NyimPPKk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "アセルス厄編ガチャだけ爆死が止まらない",
+      "video_id": "kgAtTnPSW1U",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "170連でレッドメサルティムが出ず天井突破",
+      "video_id": "kgAtTnPSW1U",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "コンプまで1万5000円分ほど課金した",
+      "video_id": "kgAtTnPSW1U",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "セオ：ゴリ押しスタイルに合わず使用回数8位",
+      "video_id": "dqlnVAJgM9Q",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "アルティメットミド：EF倍率上昇で使う人が減った",
+      "video_id": "dqlnVAJgM9Q",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "手持ちが少ないと編成に工夫が必要になる",
+      "video_id": "NrLMtwvmeOY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "明智光秀は戦国ラブ以外で使う場面が少ない",
+      "video_id": "otX6KZYevrc",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "立花道雪は間隔時間が長いのが難点",
+      "video_id": "otX6KZYevrc",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "原流・バッサール・暦みは関節主体でダメージを稼げない",
+      "video_id": "pC_1BcEJbeI",
+      "channel": "RS 周回チャンネル"
+    },
+    {
+      "point": "全制圧後はリキャスト・スタンバイ無効で編成が変わりそう",
+      "video_id": "pC_1BcEJbeI",
+      "channel": "RS 周回チャンネル"
+    },
+    {
+      "point": "復刻の裁判(サイヴァ)は罠で優先度が下がる",
+      "video_id": "a0TgCYqAXNE",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "技＆術エクストラ被りで裁判が1.5倍にパワーダウン",
+      "video_id": "a0TgCYqAXNE",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "爆発的に強い箇所はなく平均値型の強さ",
+      "video_id": "a0TgCYqAXNE",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "報酬SSRキャラが黒エクローチェ1体のみで寂しい",
+      "video_id": "mVp_qXdnT9A",
+      "channel": "明星ch"
+    },
+    {
+      "point": "強化人間付きでストーリーが不穏",
+      "video_id": "mVp_qXdnT9A",
+      "channel": "明星ch"
+    },
+    {
+      "point": "前後編分割で他イベントがずれ込む懸念",
+      "video_id": "mVp_qXdnT9A",
+      "channel": "明星ch"
+    },
+    {
+      "point": "第1弾は発展途上キャラ中心でスルー推奨",
+      "video_id": "ciCqmKSvj7s",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "大物キャラで立てられず渋い組み合わせ",
+      "video_id": "ciCqmKSvj7s",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "周年前はネタがなく待つだけ",
+      "video_id": "ciCqmKSvj7s",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "制圧戦のタグ制限次第で使える幅が狭まりそう",
+      "video_id": "1dp36X8VR6E",
+      "channel": "明星ch"
+    },
+    {
+      "point": "11月30日の更新が多すぎてガチャ予想不可",
+      "video_id": "1dp36X8VR6E",
+      "channel": "明星ch"
+    },
+    {
+      "point": "シレイ：超低スペックの周年大外れ枠",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ミルザ：見た目より火力が低い",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ヴァンパイアレディ：回避継承が生かせず",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "アルドラ：舞姫の劣化版で浮上せず",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ドロレス：最初の1度だけ接待で以降ダメ",
+      "video_id": "H6XLRgO7sqY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ジニー等のすり抜けが多発",
+      "video_id": "E3Vi7bH9cr0",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "暦読みは天井1でも出ず引きが渋い",
+      "video_id": "E3Vi7bH9cr0",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "暦読みは控えめで別格な強さは感じない",
+      "video_id": "eUUUG9bPpIM",
+      "channel": "もんでる"
+    },
+    {
+      "point": "ビンセント自身の火力はなさそう",
+      "video_id": "eUUUG9bPpIM",
+      "channel": "もんでる"
+    },
+    {
+      "point": "呪爆20個超過で強力デバフが付き扱いが難しい",
+      "video_id": "eUUUG9bPpIM",
+      "channel": "もんでる"
+    },
+    {
+      "point": "こよみ系は20回行動以下に抑える制約がある",
+      "video_id": "TAiGacMpLBk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "ビーバーは大打のため様子見評価",
+      "video_id": "TAiGacMpLBk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "新ビンセントは構成が尖りすぎで様子見",
+      "video_id": "TAiGacMpLBk",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "サイはゴリ押しに向かず人を選ぶ評価",
+      "video_id": "qCs1c6RrUJM",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "手持ちジュエルが9600と心許ない",
+      "video_id": "3WNm4pyKICw",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "セレチケがアニバでは配られない傾向",
+      "video_id": "3WNm4pyKICw",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "新アタッカーの性能は未検証で具合が不明",
+      "video_id": "G0n4m7o2iSY",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "コッペパンは瀕死維持できず火力が落ちる",
+      "video_id": "b0IpVkvvKA0",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "コッペパンは冷属性と回復で相性が悪い",
+      "video_id": "b0IpVkvvKA0",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "モドやキャッシュの追撃発生でタイムをロス",
+      "video_id": "G4mJCxTBh0A",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "接石(継承)失敗で火力が足りない場面あり",
+      "video_id": "G4mJCxTBh0A",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "コンプに追い金(課金)が必要だった",
+      "video_id": "N0Tpq8TwGFM",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "すり抜けが多くロマサガRSの天敵と実感",
+      "video_id": "N0Tpq8TwGFM",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "愛紗・呂布ハなど同じキャラが出すぎる不満",
+      "video_id": "N0Tpq8TwGFM",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "公式生放送が長くメンテ待ちが長かった",
+      "video_id": "qQZ-KmBrlN8",
+      "channel": "サンゾーGAMES"
+    }
+  ],
+  "pick_candidates": [
+    {
+      "video_id": "H6XLRgO7sqY",
+      "title": "【ロマサガRS】8周年前比較→激戦ハーフアニバ「こよみの真価」5月MVPは!?真の活躍スタイルと大ハズレ…月刊ワースト&MVPランキング!!2026年5月振り返り　#ロマサガRS",
+      "channel": "タマゴローRS",
+      "published_at": "2026-11-26T23:43:40Z",
+      "url": "https://www.youtube.com/watch?v=H6XLRgO7sqY",
+      "summary_3lines": "2026年5月のスタイルを振り返るワースト＆MVP企画。\nサイバ・セイオー・コヨミが今も続く強スタイル筆頭。\n周年前は我慢、第1弾は配布席で確保が安心と結論。",
+      "key_topics": [
+        "5月振り返り",
+        "ワースト＆MVP",
+        "サイバ最評価",
+        "コヨミ短期環境",
+        "周年前確保"
+      ],
+      "n_pos": 5,
+      "n_neg": 5,
+      "positive_points": [
+        "サイバ：編成頻度が圧倒的で今も現役",
+        "セイオー：高難度で替えが効かない",
+        "コヨミ：短期決戦環境を作った永久デバフ",
+        "ビクトール：高火力ばらまきで廃れにくい",
+        "サライ：全てハイスペックの接待スタイル"
+      ],
+      "negative_points": [
+        "シレイ：超低スペックの周年大外れ枠",
+        "ミルザ：見た目より火力が低い",
+        "ヴァンパイアレディ：回避継承が生かせず",
+        "アルドラ：舞姫の劣化版で浮上せず",
+        "ドロレス：最初の1度だけ接待で以降ダメ"
+      ]
+    },
+    {
+      "video_id": "BkltP7ACgzY",
+      "title": "【ロマサガRS】8周年直前Tier「退場多数」のランキングは!?1月〜11月最新Tier発表!!七英雄以後の上位スタイルと環境変化を調査　#ロマサガRS",
+      "channel": "タマゴローRS",
+      "published_at": "2026-11-25T22:30:28Z",
+      "url": "https://www.youtube.com/watch?v=BkltP7ACgzY",
+      "summary_3lines": "1月〜11月の最強スタイルをTier形式でランキング\nインフレでS・SSスタイルが多数退場しランクダウン\n4Sの聖王・コッぺパン・ターミンが環境最高峰と評価",
+      "key_topics": [
+        "Tierランキング",
+        "年間インフレ",
+        "退場スタイル",
+        "4S最高峰",
+        "8周年前"
+      ],
+      "n_pos": 4,
+      "n_neg": 4,
+      "positive_points": [
+        "聖王は欲しいスペースを埋める万能枠",
+        "コッぺパンの瀕死火力は出た時から完成",
+        "ターミンは無人島でも無双感でよく使った",
+        "ワグナスははまり方で頻度よく活躍"
+      ],
+      "negative_points": [
+        "インフレでS・SSスタイルが多数退場・ランクダウン",
+        "旧型ターミン・サが使用頻度で下落",
+        "ギュスターブは使い勝手が悪く出番なし",
+        "サルーインは次環境で確実に下がる"
+      ]
+    },
+    {
+      "video_id": "NS5OEAYfVmo",
+      "title": "【ロマサガRS】　2026年　個人的に入手して良かった　キャラTOP10",
+      "channel": "あんずもん",
+      "published_at": "2026-11-26T02:52:54Z",
+      "url": "https://www.youtube.com/watch?v=NS5OEAYfVmo",
+      "summary_3lines": "あんずもんが2026年に取って良かったキャラTOP10を発表。\n1位サイバ、2位イズナ暦、3位西王アビスがトップ3。\nコッペパンやワグナスなど汎用性の高いキャラを高評価。",
+      "key_topics": [
+        "取って良かったTOP10",
+        "1位サイバ",
+        "2位暦",
+        "コッペパン評価",
+        "将来性重視"
+      ],
+      "n_pos": 5,
+      "n_neg": 3,
+      "positive_points": [
+        "サイバ：バフ量が圧倒的で入れる入れないで激変",
+        "イズナ暦：技が強く回復も便利で2位",
+        "コッペパン：瀕死編成でダメブロ＋回避が優秀",
+        "ワグナス：EF干渉が少なく長期的に使える",
+        "アセルスアビス：高火力期待値で将来性あり"
+      ],
+      "negative_points": [
+        "アセルスアビス：回復できないのが懸念",
+        "コッペパン：瀕死にする手間がある",
+        "ヴィンセント：バフ運用で使うのが難しい"
+      ]
+    },
+    {
+      "video_id": "tDCrHTWweHo",
+      "title": "【ロマサガRS】8周年で後悔しないために！2026年に確保して良かったキャラの共通点",
+      "channel": "あっきゃんGAMES",
+      "published_at": "2026-11-26T10:00:10Z",
+      "url": "https://www.youtube.com/watch?v=tDCrHTWweHo",
+      "summary_3lines": "微課金視点で2026年に引いて良かったキャラの共通点を分析。\n唯一性と汎用性の高いキャラが長く活躍すると結論。\n8周年は火力だけでなく自分に必要か見極めて引くべきと助言。",
+      "key_topics": [
+        "確保して良かったキャラ",
+        "唯一性重視",
+        "汎用性",
+        "活躍限定的キャラ",
+        "8周年判断基準"
+      ],
+      "n_pos": 4,
+      "n_neg": 3,
+      "positive_points": [
+        "オタマ：2ターンダメブロが唯一性高く現役",
+        "コッペパン：瀕死＋自給力で幅広く活躍",
+        "サイバ・暦：汎用性が高く幅広いコンテンツで使える",
+        "ターミン：5属性サポートで選択肢が広い"
+      ],
+      "negative_points": [
+        "ヴァンパイアレディ：インキャラ増加で代用され出番減",
+        "ストライフ：アタッカーインフレに飲まれ引退",
+        "ジニー：現登場限定で汎用性が低い"
+      ]
+    },
+    {
+      "video_id": "dqlnVAJgM9Q",
+      "title": "【ロマサガRS】環境を支配した最強キャラ達！2026年使用率ランキングTOP10【ロマンシングサガリユニバース】",
+      "channel": "つむつむちゃんねる●ゲーム考察専門",
+      "published_at": "2026-11-26T12:35:40Z",
+      "url": "https://www.youtube.com/watch?v=dqlnVAJgM9Q",
+      "summary_3lines": "つもつもが自身の使用回数で選ぶ2026年キャラランキング。\n1位サイバ、2位暦、3位ヒースパーが環境を支配。\nギュスターヴなど推しキャラも交えて振り返る。",
+      "key_topics": [
+        "使用率ランキング",
+        "1位サイバ",
+        "暦の相性",
+        "ヒースパー",
+        "推しギュスターヴ"
+      ],
+      "n_pos": 5,
+      "n_neg": 2,
+      "positive_points": [
+        "サイバ：ダントツ1位、編成を壊してでも入れる性能",
+        "暦：行動回数で防御軽減、サイバと相性最強",
+        "コッペパン／銀パ：銀属性が今年猛威を振るう",
+        "ビクトール：2回行動の超早モーション",
+        "ギュスターヴ：破壊力が高く使って楽しい推し"
+      ],
+      "negative_points": [
+        "セオ：ゴリ押しスタイルに合わず使用回数8位",
+        "アルティメットミド：EF倍率上昇で使う人が減った"
+      ]
+    },
+    {
+      "video_id": "S_JihLMN6So",
+      "title": "【ロマサガRS】8周年SS3体確定！63連ガチャで当たり＆天井交換でのオススメスタイル紹介【ロマンシング サガ リユニバース】",
+      "channel": "ジュラのサガちゃんねる",
+      "published_at": "2026-11-27T16:15:51Z",
+      "url": "https://www.youtube.com/watch?v=S_JihLMN6So",
+      "summary_3lines": "8周年SS3体確定63連ガチャの当たり＆天井交換おすすめ解説。\n西王アビス・暦み・サイヴァ・ビクトール等を実践視点で評価。\n幻影迷宮向けにエリス・大決戦アイス・水着ヒューズ等も紹介。",
+      "key_topics": [
+        "63連ガチャ",
+        "天井交換",
+        "西王アビス",
+        "暦み(万能型)",
+        "幻影迷宮向け"
+      ],
+      "n_pos": 3,
+      "n_neg": 3,
+      "positive_points": [
+        "西王アビスは2スタイル分の性能で狙い目",
+        "7.5周年暦みは弱点がなく新規に特におすすめ",
+        "水着お玉やエジは周回・置き物で現役"
+      ],
+      "negative_points": [
+        "サイヴァはエロール実装で取得優先度が下がった",
+        "DQタクトコラボスタイルは対象外で入手不可",
+        "旧ビンセントは新スタイル実装で優先度を落としてよい"
+      ]
+    },
+    {
+      "video_id": "otX6KZYevrc",
+      "title": "【信長の野望出陣】ありがとう！　手持ち将星　TOP11　2026年11月24日現在",
+      "channel": "あんずもん",
+      "published_at": "2026-11-24T11:25:30Z",
+      "url": "https://www.youtube.com/watch?v=otX6KZYevrc",
+      "summary_3lines": "2026年11月時点の手持ち将星TOP11を発表\n明智光秀・豊臣秀長・柴田勝家などが上位に\n各キャラの戦法と活躍場面を感謝を込めて紹介",
+      "key_topics": [
+        "将星TOP11",
+        "豊臣秀長",
+        "柴田勝家",
+        "真田幸村",
+        "立花道雪"
+      ],
+      "n_pos": 4,
+      "n_neg": 2,
+      "positive_points": [
+        "豊臣秀長は連携率に関わらず戦法連携でき汎用性高い",
+        "柴田勝家は凸5でダメージ無効・個室付与も優秀",
+        "真田幸村は再起からの火力で抗争戦・PvP活躍",
+        "立花道雪は武勇・智略両対応で火力十分"
+      ],
+      "negative_points": [
+        "明智光秀は戦国ラブ以外で使う場面が少ない",
+        "立花道雪は間隔時間が長いのが難点"
+      ]
+    },
+    {
+      "video_id": "a0TgCYqAXNE",
+      "title": "【ロマサガRS】引くべきエロール「万能の神」サイヴァ超えで圧倒的環境覇者…これを引かねば周年が始まらない!!　#ロマサガRS",
+      "channel": "タマゴローRS",
+      "published_at": "2026-11-27T21:15:02Z",
+      "url": "https://www.youtube.com/watch?v=a0TgCYqAXNE",
+      "summary_3lines": "8周年エロールのガチャ性能評価。汎用SSS・総合SS。\n万能エクストラ・火力バフ・防御・デバフが一通り揃う。\nダメブロ2回でサイヴァ超えの軸スタイル、引き推奨。",
+      "key_topics": [
+        "エロール",
+        "ガチャ評価",
+        "万能エクストラ",
+        "ダメブロ2回",
+        "軸スタイル"
+      ],
+      "n_pos": 3,
+      "n_neg": 3,
+      "positive_points": [
+        "攻撃せず火力サポートでき高難度も周回も隙がない",
+        "ダメブロ2回という久々の回数更新",
+        "裁判を超える数値で引いておくべき神性能"
+      ],
+      "negative_points": [
+        "復刻の裁判(サイヴァ)は罠で優先度が下がる",
+        "技＆術エクストラ被りで裁判が1.5倍にパワーダウン",
+        "爆発的に強い箇所はなく平均値型の強さ"
+      ]
+    },
+    {
+      "video_id": "mVp_qXdnT9A",
+      "title": "【GジェネET】イベントは前後編！ミッシングリンク開催予告  『SDガンダムGジェネレーションエターナル』",
+      "channel": "明星ch",
+      "published_at": "2026-11-24T05:28:53Z",
+      "url": "https://www.youtube.com/watch?v=mVp_qXdnT9A",
+      "summary_3lines": "Gジェネ新イベ「ミッシングリンク」11/30前編・12/7後編で開催\n報酬はペイルライダー空間戦仕様と黒エクローチェ、ダイヤ計3000個\n前後編分割で他イベントがずれ込む可能性も指摘",
+      "key_topics": [
+        "ミッシングリンク開催",
+        "ダイヤ計3000個",
+        "ペイルライダー空間戦仕様",
+        "黒エクローチェ",
+        "強化人間の不穏",
+        "イベント日程"
+      ],
+      "n_pos": 3,
+      "n_neg": 3,
+      "positive_points": [
+        "ダイヤ合計3000個(10連分)もらえてお得",
+        "ペイルライダーの支援回数増加アビリティが良い",
+        "タグ条件支援攻撃・支援反撃で活躍しそう"
+      ],
+      "negative_points": [
+        "報酬SSRキャラが黒エクローチェ1体のみで寂しい",
+        "強化人間付きでストーリーが不穏",
+        "前後編分割で他イベントがずれ込む懸念"
+      ]
+    },
+    {
+      "video_id": "1dp36X8VR6E",
+      "title": "【GジェネET】11月末から更新過多！？12月のアップデート情報！ 『SDガンダムGジェネレーションエターナル』",
+      "channel": "明星ch",
+      "published_at": "2026-11-25T05:03:42Z",
+      "url": "https://www.youtube.com/watch?v=1dp36X8VR6E",
+      "summary_3lines": "GジェネET12月のアップデート情報を詳しく解説\n新コンテンツ制圧戦や大規模攻略戦vol3が登場\n11月30日の更新が過多でガチャ予想が難しい",
+      "key_topics": [
+        "12月アプデ",
+        "制圧戦",
+        "大規模攻略戦vol3",
+        "マスターリーグS19",
+        "ミッシングリンク後編"
+      ],
+      "n_pos": 4,
+      "n_neg": 2,
+      "positive_points": [
+        "ミッシングリンク後編は報酬が一気に豪華に",
+        "大規模攻略戦でゼータ系が一気に強化",
+        "マスターリーグのサブブースト70%は強力",
+        "年末年始キャンペーンが豪華で楽しみ"
+      ],
+      "negative_points": [
+        "制圧戦のタグ制限次第で使える幅が狭まりそう",
+        "11月30日の更新が多すぎてガチャ予想不可"
+      ]
+    }
+  ]
+}
