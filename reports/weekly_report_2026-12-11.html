@@ -1,0 +1,2129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>YouTube要約レポート 2026-12-05 〜 2026-12-11</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --panel: #1e293b;
+    --panel-2: #273449;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #60a5fa;
+    --pos: #34d399;
+    --neg: #f87171;
+    --topic: #fbbf24;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    padding: 32px 48px;
+    background: linear-gradient(135deg, #1e3a8a 0%, #312e81 100%);
+    border-bottom: 1px solid #334155;
+  }
+  header h1 { margin: 0 0 8px; font-size: 28px; }
+  header .meta { color: #cbd5e1; font-size: 14px; }
+  main { padding: 32px 48px; max-width: 1200px; margin: 0 auto; }
+  .summary-stats {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+    flex-wrap: wrap;
+  }
+  .stat {
+    background: var(--panel);
+    padding: 16px 24px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 180px;
+  }
+  .stat .num { font-size: 28px; font-weight: 700; color: var(--accent); }
+  .stat .label { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .date-section { margin-bottom: 32px; }
+  .date-section h2 {
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .date-section h2 .day-count {
+    font-size: 13px;
+    font-weight: normal;
+    color: var(--muted);
+  }
+  .video {
+    background: var(--panel);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 12px;
+    border-left: 4px solid var(--accent);
+  }
+  .video-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+  .video-channel {
+    display: inline-block;
+    background: rgba(96, 165, 250, 0.18);
+    color: var(--accent);
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 500;
+    margin-bottom: 6px;
+  }
+  .video.pending { border-left: 3px solid var(--muted); opacity: 0.85; }
+  .pending-badge {
+    display: inline-block;
+    background: rgba(148, 163, 184, 0.18);
+    color: var(--muted);
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 500;
+    margin-left: 6px;
+    margin-bottom: 6px;
+  }
+  .video-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .video-title a { color: var(--text); text-decoration: none; }
+  .video-title a:hover { color: var(--accent); }
+  .video-date { color: var(--muted); font-size: 13px; white-space: nowrap; }
+  .video-summary {
+    color: #cbd5e1;
+    margin: 8px 0 16px;
+    white-space: pre-wrap;
+  }
+  .pos-neg-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  @media (max-width: 700px) { .pos-neg-grid { grid-template-columns: 1fr; } }
+  .pos, .neg {
+    background: var(--panel-2);
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+  .pos { border-left: 3px solid var(--pos); }
+  .neg { border-left: 3px solid var(--neg); }
+  .pos .label, .neg .label {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+  .pos .label { color: var(--pos); }
+  .neg .label { color: var(--neg); }
+  .pos ul, .neg ul { margin: 0; padding-left: 18px; }
+  .pos li, .neg li { margin-bottom: 2px; }
+  .topics { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .topic {
+    background: rgba(251, 191, 36, 0.15);
+    color: var(--topic);
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+  }
+  .empty-note { color: var(--muted); font-size: 13px; font-style: italic; }
+  .filter-bar {
+    background: var(--panel);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  }
+  .filter-bar .filter-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .filter-bar .filter-actions {
+    display: flex;
+    gap: 8px;
+  }
+  .filter-bar button {
+    background: transparent;
+    color: var(--muted);
+    border: 1px solid #334155;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .filter-bar button:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  .filter-bar .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .filter-bar .chip {
+    background: var(--panel-2);
+    color: var(--muted);
+    padding: 6px 14px;
+    border-radius: 16px;
+    font-size: 13px;
+    cursor: pointer;
+    user-select: none;
+    border: 1px solid transparent;
+    transition: all 0.15s;
+  }
+  .filter-bar .chip:hover {
+    border-color: var(--accent);
+  }
+  .filter-bar .chip.active {
+    background: var(--accent);
+    color: #0f172a;
+    font-weight: 600;
+  }
+  .filter-bar .chip.x-chip {
+    border-color: #1da1f2;
+    color: #7dd3fc;
+  }
+  .filter-bar .chip.x-chip.active {
+    background: #1da1f2;
+    color: #0f172a;
+  }
+  .filter-bar .chip .count {
+    opacity: 0.7;
+    font-size: 11px;
+    margin-left: 4px;
+  }
+  .video.hidden { display: none; }
+  .date-section.hidden { display: none; }
+  .x-card.hidden { display: none; }
+  .x-card {
+    background: linear-gradient(180deg, #0c4a6e 0%, #164e63 100%);
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 12px;
+    border-left: 4px solid #1da1f2;
+  }
+  .x-badge {
+    display: inline-block;
+    background: rgba(29, 161, 242, 0.25);
+    color: #7dd3fc;
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 6px;
+  }
+  .x-card h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 600;
+  }
+  .x-card .x-summary {
+    color: #cbd5e1;
+    margin-bottom: 14px;
+    white-space: pre-wrap;
+    font-size: 14px;
+  }
+  .x-card .hot {
+    margin-top: 12px;
+  }
+  .x-card .hot-label {
+    color: #94a3b8;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+  .x-card .tweet {
+    background: rgba(15, 23, 42, 0.55);
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 6px;
+    font-size: 13px;
+  }
+  .x-card .tweet .author {
+    color: #7dd3fc;
+    font-weight: 600;
+    margin-bottom: 2px;
+    font-size: 12px;
+  }
+  .x-card .tweet a {
+    color: #7dd3fc;
+    text-decoration: none;
+    font-size: 11px;
+  }
+  .x-card .tweet .stats {
+    color: #94a3b8;
+    font-size: 11px;
+    margin-top: 4px;
+  }
+  .visible-stats {
+    display: inline-block;
+    color: var(--muted);
+    font-size: 12px;
+    margin-left: 8px;
+  }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 24px;
+    border-top: 1px solid #334155;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>YouTube要約レポート</h1>
+  <div class="meta">対象期間: 2026-12-05 〜 2026-12-11（7日間） / 生成日時: 2026-12-11 13:54</div>
+</header>
+<main>
+  <div class="summary-stats">
+    <div class="stat"><div class="num">58</div><div class="label">対象動画数</div></div>
+    <div class="stat"><div class="num">11</div><div class="label">チャンネル数</div></div>
+    <div class="stat"><div class="num">179</div><div class="label">ポジ要素（合計）</div></div>
+    <div class="stat"><div class="num">139</div><div class="label">ネガ要素（合計）</div></div>
+  </div>
+  <div class="filter-bar" id="filterBar">
+    <div class="filter-label">
+      <span>表示するYouTuberを選択 <span id="visibleStats" class="visible-stats"></span></span>
+      <div class="filter-actions">
+        <button onclick="setAll(true)">全て表示</button>
+        <button onclick="setAll(false)">全て非表示</button>
+      </div>
+    </div>
+    <div class="chips" id="chips"><span class="chip active" data-channel="明星ch">明星ch<span class="count">25</span></span>
+<span class="chip active" data-channel="タマゴローRS">タマゴローRS<span class="count">17</span></span>
+<span class="chip active" data-channel="つむつむちゃんねる●ゲーム考察専門">つむつむちゃんねる●ゲーム考察専門<span class="count">16</span></span>
+<span class="chip active" data-channel="RS 周回チャンネル">RS 周回チャンネル<span class="count">14</span></span>
+<span class="chip active" data-channel="tyamu">tyamu<span class="count">14</span></span>
+<span class="chip active" data-channel="サンゾーGAMES">サンゾーGAMES<span class="count">13</span></span>
+<span class="chip active" data-channel="あんずもん">あんずもん<span class="count">12</span></span>
+<span class="chip active" data-channel="あっきゃんGAMES">あっきゃんGAMES<span class="count">11</span></span>
+<span class="chip active" data-channel="ジュラのサガちゃんねる">ジュラのサガちゃんねる<span class="count">6</span></span>
+<span class="chip active" data-channel="もんでる">もんでる<span class="count">2</span></span>
+<span class="chip active" data-channel="くんちゃんねる">くんちゃんねる<span class="count">1</span></span>
+<span class="chip x-chip active" data-channel="X (Twitter)">X (Twitter)<span class="count">5日</span></span></div>
+  </div>
+  <section class="date-section"><h2>2026-12-11<span class="day-count">6本 ／ X 130ツイート</span></h2>
+<div class="video pending" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=G4RMJuQ_QLE" target="_blank" rel="noopener">【ロマサガRS】火力勝負といこう！　コーデリアVS鬼八　徹底検証</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=K6I4ORpnXMQ" target="_blank" rel="noopener">【ロマサガRS】桔花in熱パのリアル！超絶火力で敵を薙ぎ払う件【ロマンシングサガリユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=9Q46Dui1QVs" target="_blank" rel="noopener">【ロマサガRS】制圧戦に今後の環境の隠されたヒントが！？要注目な要素を話しながら今後について考える！</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="ジュラのサガちゃんねる">
+  <div>
+    <span class="video-channel">ジュラのサガちゃんねる</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=zDJJJDsaydI" target="_blank" rel="noopener">【ロマサガRS】Romancing祭「コーデリア[厄] 編」スタイル考察＆性能チェック【ロマンシング サガ リユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=3beAsI6llGc" target="_blank" rel="noopener">【ロマサガRS】セルマ!?桔花!?ランキング!!「新ダメブロ」回避も併せ持つアタッカー白銀&amp;「幻影だ」ウィルの躍進!!自身ダメブロと組み合わせての将来性は　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=v07yh32EXuQ" target="_blank" rel="noopener">【ロマサガRS】ランクイン&amp;「こよみデビュー」ついにタマゴローこよみ初実戦!!今週の井戸アサシンボスをなぎ倒せ　#ロマサガRS　#タマ井戸</a></h3>
+  </div>
+</div>
+
+<div class="x-card" data-channel="X (Twitter)">
+  <div><span class="x-badge">X (Twitter) ・ 130ツイート集約</span></div>
+  <h3>その日のXハイライト</h3>
+  <div class="x-summary">8周年Romancing祭コーデリア厄・セルマ厄ガチャと新SS桔花が目玉<br>桔花は総合火力2000億超えと高評価、魂アビEXFⅢ一致の閃き報告も活発<br>一方で石枯渇・桔花すり抜け・長期レイドへの不満やお見送りの声も</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素（X）</div><ul><li>新SS桔花の火力が強力で『あっさり2000億超え』『総合火力エグい』と高評価、専用技練達で育成する動き</li><li>魂アビEXFⅢ一致の閃きラッシュが好評（こよみ一致EXFⅢ、アセルス一致EXFⅢ、桔花初魂アビEXF一致など）</li><li>ガチャ好調報告が多数（両方天井回避、天井前コンプ、セルマ引けた、本命二枚抜き）</li><li>ロマサガ2/3発売記念のジュエル配布・ログボへの感謝の声</li><li>関門武器30到達・育成限界値到達の達成感、螺旋回廊530オート撃破などインフレ火力を楽しむ声</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素（X）</div><ul><li>石枯渇の悲鳴（『ジュエルがぁ〜』『2週間前は20万近くあったのに』『天井コース濃厚こよみ』）とお見送り</li><li>桔花がすり抜けで出ない不満（『コーディ5体ウィル1体桔花0』など）</li><li>カタラズ／厄聖王レイドが長く『周年で時間稼ぎ』『配布キャラが弱い』との批判</li><li>閃いた魂アビの中身がハズレ気味（『使いづらいけど閃くが正義』『絶妙に外す』）</li><li>魂Lv900→999の上げメリットが薄い（カードと僅かなステのみ）との不満</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年記念 Romancing祭 コーデリア[厄]編／セルマ[厄]編ガチャ開催（各3体新スタイル&amp;PickUP、2周目ステップ7で未所持確定の有償ガチャ）</span><span class="topic">新SS桔花（杖/火・光術）登場・HolyLight回帰交換所／イベント限定交換所にSS[環の国の王]桔花追加</span><span class="topic">ファラオデウム氏の八歌仙お祝いイラスト公開（クロエがセルマ厄編ガチャ登場中）</span><span class="topic">ロマサガ2 1993/12/10発売日当日記念ログボ（1,000ジュエル）・ロマサガ3発売記念ジュエル配布</span><span class="topic">8周年記念 厄淵 第3弾ログボ（最大5日で3,000ジュエル）</span><span class="topic">制圧戦第3弾・カタラズ（厄聖王）レイド周回、関門武器30到達・満額育成</span><span class="topic">魂アビリティ閃き報告（こよみ/アセルス/桔花のEXFⅢ一致など）とフレンド募集</span><span class="topic">公式キャラ・アルベルト誕生日で8周年ムードを祝う声</span></div>
+  <div class="hot"><div class="hot-label">注目ツイート TOP3</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>【桔花（杖/火・光術/SaGaRS）】<br>識は幼なじみであり、かけがえのない友だった。<br>環の国の平安を願い、共に未来を描いていた。<br>だが、彼に降りかかった過酷な運命は、その歩む道も、未来の姿も変えてしまった。<br><br>#HolyLight回帰交換所 #新スタイル紹介</div>
+  <div class="stats">♥245 ↻27 💬1 ・ <a href="https://x.com/romasaga_rs/status/2130861625968386354" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>【1993年12月10日発売！ロマンシング サガ２発売日当日記念ログインボーナス開催！】<br>期間中、1日間ログインで1,000ジュエルをプレゼント！<br><br>▼お知らせ<br><br>https://<br>info.rs.aktsk.jp/info/detail/13<br>0942?k=3tlwR84G<br>…<br><br>#ロマサガRS<br>#ロマサガRS祝8周年</div>
+  <div class="stats">♥238 ↻36 💬1 ・ <a href="https://x.com/romasaga_rs/status/2130862999598751844" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>本日は、ファラオデウム様による八歌仙たちのお祝いイラストです🎨<br><br>ポップで可愛らしい八歌仙が大集合！<br>勢いのある「8周年」の文字とキラキラな花火がお祝いムードを引き立ててますね🎇<br><br>クロエは、8周年記念 Romancing祭 セルマ[厄]編ガチャにも登場中！🖌️<br><br>#ロマサガRS<br>#ロマサガRS祝8周年</div>
+  <div class="stats">♥203 ↻39 💬0 ・ <a href="https://x.com/romasaga_rs/status/2131146953136222435" target="_blank" rel="noopener">原文</a></div>
+</div></div>
+</div>
+</section>
+<section class="date-section"><h2>2026-12-10<span class="day-count">19本</span></h2>
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=dERtdvp3JEg" target="_blank" rel="noopener">【ロマサガrs】桔花能力値早見表〜😳こよみに近し超強力な性能😳〜✨攻めはマグマの如く~守りは大地の如し✨</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=7ibUoRG8OPQ" target="_blank" rel="noopener">【ロマサガRS】8周年Romancing祭コーデリア厄編ガチャ評価 #ロマサガRS #shorts #ガチャ</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=4RO2Izzb-7k" target="_blank" rel="noopener">【ロマサガRS】8周年Romancing祭セルマ厄編ガチャ評価 #ロマサガRS #shorts #ガチャ</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=5QIQL0BYlB8" target="_blank" rel="noopener">【ロマサガRS】育成1枠有りと瀕死編成！制圧戦カタラズ1000億オート編成紹介！</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+    <span class="pending-badge">字幕取得エラー・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=PU6ifzlJroM" target="_blank" rel="noopener">【ロマサガRS】　Wガチャ　Interesting games from Japan【初見さん大歓迎】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=krfR2HkEnmo" target="_blank" rel="noopener">【ロマサガRS】本当に上位互換？　リラVS A.J.　徹底検証</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="くんちゃんねる">
+  <div>
+    <span class="video-channel">くんちゃんねる</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=LfESWHdqs-U" target="_blank" rel="noopener">【ロマサガRS】【大感謝】みんなが使うキャラはこれ！？推しポイントランキング⑬【No.657】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=9jIT1E8rk8s" target="_blank" rel="noopener">【ロマサガRS】神速6人性能確認！コーディ＆セルマ編★第３弾なのに結構強い件【ロマンシングサガリユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=wPipdB6wlBk" target="_blank" rel="noopener">【ロマサガRS】閲覧注意！衝撃映像有・・過去最大の大爆散！！【ロマンシングサガリユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="もんでる">
+  <div>
+    <span class="video-channel">もんでる</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=ELkqYiJ3Bb4" target="_blank" rel="noopener">【ロマサガRS】祝！「8周年記念 厄淵 第3弾」開催！Wガチャだ！</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=2DA20GVufZU" target="_blank" rel="noopener">【ロマサガRS】この中にマジで欲しい超強キャラを発見！セルマ【厄】編ガチャ性能チェック</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=bEeXlzD-Ins" target="_blank" rel="noopener">【ロマサガRS】速報！想像以上に強キャラでした！！コーデリア【厄】編ガチャ性能チェック</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=erxaYN_QWN8" target="_blank" rel="noopener">【ロマサガRS】これぞ「属性引率」陰強化クロエの高火力サポート&amp;「完全に2人分」コーデリア厄の溜め&amp;火力サポートスタイル!!　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Ry2oIWkPBNY" target="_blank" rel="noopener">【ロマサガRS】セルマ厄「聖王厄を凌ぐ」新要素毒!?気になる唯一性&amp;新キャラ桔花のレベルの高い汎用性とやはり唯一無二の冷雷無効　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=vNJJXhSRqZI" target="_blank" rel="noopener">【GジェネET】SR ピクシー(フレッド・リーパー機) 武装アニメ ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Eez1ol07kak" target="_blank" rel="noopener">【GジェネET】レジェンド､オーヴェロンの性能確認 『SDガンダムGジェネレーションエターナル』</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Qb51SWYNXQk" target="_blank" rel="noopener">【GジェネET】余波ダメージ！？レジェンドガンダムの性能確認 ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=le5RHN4zTmE" target="_blank" rel="noopener">【GジェネET】火力高そう オーヴェロンの性能確認 ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=tG4ZtfiJdmw" target="_blank" rel="noopener">【ロマサガRS】もう天井したく無いよぉ、、『8周年記念 Romancing祭 コーデリア[厄]編＆セルマ[厄]編』【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+</div>
+</section>
+<section class="date-section"><h2>2026-12-09<span class="day-count">19本 ／ X 106ツイート</span></h2>
+<div class="video" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=h7HvS1Q4U5g" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-カタラズ- 自己最速1分50秒、完全自由枠1編成2分6秒、完全自由枠2編成2分9秒の詳細解説!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+  <div class="video-summary">8周年制圧戦14個目レイド「カタラズ」の攻略解説。<br>自己最速1分50秒＋完全自由枠2編成を紹介。<br>弱点は打突熱、耐性の斬陽陰は複属性がカギ。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>コヨミに火力全振りで1分50秒の高速周回が可能</li><li>弱点との複属性攻撃で防御弱化が蓄積しダメージを稼ぎやすい</li><li>満額10億を狙える</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>耐性の斬陽陰はレジストで99%カットされ注意</li><li>剛体持ちで属性管理の対策が必要</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">カタラズ攻略</span><span class="topic">自己最速1分50秒</span><span class="topic">弱点打突熱</span><span class="topic">複属性で弱化蓄積</span><span class="topic">自由枠編成</span></div>
+</div>
+
+<div class="video" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=XgkDXY6pcUs" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-カタラズ-自己最速1分50秒!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+  <div class="video-summary">8周年制圧戦レイド「カタラズ」の自己最速1分50秒クリア動画。<br>戦闘映像のみで解説はなし。<br>詳細解説は別動画にて。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><div class="empty-note">特になし</div></div>
+    <div class="neg"><div class="label">ネガ要素</div><div class="empty-note">特になし</div></div>
+  </div>
+  <div class="topics"><span class="topic">制圧戦カタラズ</span><span class="topic">自己最速1分50秒</span><span class="topic">戦闘映像のみ</span></div>
+</div>
+
+<div class="video" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=mX5h5ctWqk8" target="_blank" rel="noopener">【ロマサガrs】〜飯綱こよみ能力値早見表〜8周年バフが最大化！！ヤバい性能ズラリ…絶対確保するべし！！自己火力:超極大＋　サポーター性能:超極大＋</a></h3>
+  </div>
+  <div class="video-summary">8周年目玉・飯綱こよみ（萃香）の能力値早見表を考察<br>自己火力超極大でレイド・高難度・井戸と万能<br>軽減89%やBP回復などサポートも破格で確保必須</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>自己火力が超極大で圧倒的、火力バフ3400%超</li><li>攻撃強化はすぐカンスト、EXフォ4.75倍で36〜63ヒット</li><li>レイド・高難度・井戸と万能で活躍できる</li><li>軽減89%・全ステダウン解除・BP回復などサポートも破格</li><li>何でもできる取らないとダメな最強級キャラ</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><div class="empty-note">特になし</div></div>
+  </div>
+  <div class="topics"><span class="topic">こよみ能力値早見表</span><span class="topic">自己火力超極大</span><span class="topic">36〜63ヒット</span><span class="topic">サポート破格</span><span class="topic">確保必須</span></div>
+</div>
+
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=LMxeip2oH3c" target="_blank" rel="noopener">【ロマサガrs】カタラズレイド〜2:07〜【記憶＋再戦リラ】1000億ダメージ編成</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=cHDGtcZmCX8" target="_blank" rel="noopener">【信長の野望出陣】プレイ開始433日目記録　東北勢力戦　協力して白を守ろう</a></h3>
+  </div>
+  <div class="video-summary">信長の野望出陣プレイ433日目の進捗記録。<br>北斗の拳コラボ含む新キャラ12体を入手し評価。<br>明日の東北勢力戦と20人共闘10倍に向け準備。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>謙信公が攻撃特化でめちゃくちゃ強い</li><li>呂布は防御が高く討伐が取りやすい強キャラ</li><li>バットは850点で寄り木バフ相性が良く優秀</li><li>滝川一益は織田家の戦法ゲージ上昇が大きい</li><li>トキは副将回復特化で3凸が強い</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>ジャギはバットの方が良さそうで一歩劣る</li><li>イベントランキング12286で列伝と噛み合わず苦戦</li><li>群勇リーグは後半下がって1102位</li><li>勢力戦は最近ずっと3位</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">433日目記録</span><span class="topic">北斗の拳コラボ</span><span class="topic">新キャラ12体</span><span class="topic">東北勢力戦</span><span class="topic">20人共闘10倍</span><span class="topic">イベント列伝</span></div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=PJwTN2YKRgg" target="_blank" rel="noopener">【ロマサガRS】BOSSカタラズレイド！最速1:52から育成枠２解説【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">カタラズレイドの最速1分52秒編成と育成枠2編成を解説。<br>暦セット(コーデリア編成)がそのまま使える。<br>育成枠2は2分30秒で手持ちが少ない人向け。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>暦セット(コーデリア編成)がそのまま流用できて楽</li><li>最速1分52秒で高速周回が可能</li><li>育成枠2でも2分30秒で回せ手持ちが少なくても対応</li><li>ラメキの肖像/初速が強すぎる</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>ノー編集で隠し事を打ち忘れるなど失敗あり</li><li>育成枠編成は手持ち次第で火力が足りない場合がある</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">カタラズレイド</span><span class="topic">最速1分52秒</span><span class="topic">暦セット編成</span><span class="topic">育成枠2編成</span><span class="topic">2分30秒周回</span></div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=x8ayKgpLp1Y" target="_blank" rel="noopener">【ロマサガRS】神速最新情報！桔花＆アビス軍団＆主人公軍団！カオスが極まりすぎる【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">8周年第3弾情報とストーリーテキスト紹介。<br>キッカ＆アビス軍団＆主人公軍団でカオスな実装。<br>コーデリアの切ないストーリーに感情移入。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>キッカは熱術で強そう</li><li>コヨミ(炎)は絶対強い雷編成に入りそう</li><li>コーデリアのストーリーに感情移入して刺さった</li><li>サガ発売日記念でジュエル配布が多くありがたい</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>アビス・主人公軍団が一気に来てカオスが極まりすぎ</li><li>キッカのために課金してしまった</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">第3弾ダブルガチャ</span><span class="topic">キッカ新スタイル</span><span class="topic">アビス軍団</span><span class="topic">主人公軍団</span><span class="topic">ストーリー考察</span><span class="topic">ジュエル配布</span></div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=7FdApc6yJbA" target="_blank" rel="noopener">【ロマサガRS】話題のリラ編成！最強軍団をつっこんでみた【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">リスナー推奨のリラ編成を螺旋回廊3戦で検証。<br>リラの火力も8億出てエロールパで輝く。<br>暦読みとボルカノの瞬間火力がえぐい。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>リラをエロールパに入れると輝く編成</li><li>リラの火力も8億出てやばい</li><li>ボルカノの瞬間火力が高すぎる</li><li>暦読み(声読み)の効果がえぐい</li><li>汎用性もそこそこ高い</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>結局リラよりエロールパの方が強く主役はエロール</li><li>サイバーはバッファーで火力は他に劣る</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">リラ編成検証</span><span class="topic">エロールパ</span><span class="topic">螺旋回廊周回</span><span class="topic">暦読み効果</span><span class="topic">アビスナーガ討伐</span></div>
+</div>
+
+<div class="video" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=jpyoK_VGtgA" target="_blank" rel="noopener">【ロマサガRS】まさかの大物キャラがガチャで初実装！8周年第3弾情報をさっそくチェック</a></h3>
+  </div>
+  <div class="video-summary">8周年第3弾のお知らせチェック。<br>師匠ポジのキッカ初実装とアビスダブルガチャに注目。<br>後半は予想動画の答え合わせで自身は6分の5正解。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>師匠ポジのキッカ初実装で強さに期待</li><li>アビスキャラの武器種違いが面白い(コーデリア闇杖など)</li><li>サガ各作品の発売日記念でジュエル配布が多く嬉しい</li><li>予想6分の5正解で気持ちいい</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>キッカの性能はまだ不明で未知数</li><li>12月はガチャが週1ペースで続き財布が心配</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年第3弾</span><span class="topic">キッカ初実装</span><span class="topic">アビスダブルガチャ</span><span class="topic">サガ発売日記念ジュエル</span><span class="topic">予想答え合わせ</span></div>
+</div>
+
+<div class="video" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=5d80VYMnqAI" target="_blank" rel="noopener">【ロマサガRSガチャ動画】これは撤退すべき？それとも追うべき？鬼八【厄】編ガチャでサンゾーが悩んで出した決断は！？</a></h3>
+  </div>
+  <div class="video-summary">鬼八[厄]編ガチャに挑戦。<br>20連で狙いの鬼八アビスと代々が出て好スタート。<br>残るダリオを追うか撤退か視聴者に委ね一旦終了。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>20連で鬼八アビスと代々が出て好スタート</li><li>代々は火力も被ダメ軽減も高く道具箱的に便利</li><li>鬼八アビスのイラストが最高</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>ダリオは待機晩成型すぎて評価が微妙</li><li>ダリオ狙いで3〜4万ジュエル溶かすリスクが怖い</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">鬼八[厄]編ガチャ</span><span class="topic">鬼八アビス入手</span><span class="topic">代々入手</span><span class="topic">ダリオ追うか撤退</span><span class="topic">視聴者に判断委ねる</span></div>
+</div>
+
+<div class="video pending" data-channel="ジュラのサガちゃんねる">
+  <div>
+    <span class="video-channel">ジュラのサガちゃんねる</span>
+    <span class="pending-badge">要約待ち</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=RpCd6ZKl2X4" target="_blank" rel="noopener">【ロマサガRS】8周年第三弾ガチャを考察する配信【生配信】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=CwEwFhA9ubY" target="_blank" rel="noopener">【ロマサガRS】「最後のアビス」セルマ!!コーデリア!!予想は当たった!?最新お知らせ読んでこー　#ロマサガRS</a></h3>
+  </div>
+  <div class="video-summary">最新お知らせを読みながらの所感回。<br>セルマ・コーデリアのアビス予想が的中。<br>発売日記念で合計4000ジュエル配布がありがたい。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>発売日記念で合計4000ジュエル配布はありがたい</li><li>キッカの連打巻き物は制圧戦で完成させておく価値あり</li><li>折り返しの8周年を楽しんでいこう</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>制圧戦継続でやや虚無気味なタイミング</li><li>新結界が初期再来のように弱めの性能になりそうで不安</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">アビス予想的中</span><span class="topic">キッカ連打巻き物</span><span class="topic">制圧戦継続</span><span class="topic">4000ジュエル配布</span><span class="topic">月末高難度/年末ボス</span></div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=xzT0T1W1DNA" target="_blank" rel="noopener">【ロマサガRS】「簡易版」自由枠①カタラズ→レイド速報!!　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=JIlIuKiI9c8" target="_blank" rel="noopener">【GジェネET】SR イフリート(ダグ・シュナイド機) 武装アニメ ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+  <div class="video-summary">SRイフリート(ダグ・シュナイド機)の武装アニメ紹介。<br>短いShorts動画。<br>セリフのみで評価コメントはなし。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><div class="empty-note">特になし</div></div>
+    <div class="neg"><div class="label">ネガ要素</div><div class="empty-note">特になし</div></div>
+  </div>
+  <div class="topics"><span class="topic">SRイフリート</span><span class="topic">ダグ・シュナイド機</span><span class="topic">武装アニメ</span><span class="topic">Shorts</span></div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=G0Y0csOmzXM" target="_blank" rel="noopener">【GジェネET】トーリスリッターガシャ総集編＋オマケ有 『SDガンダムGジェネレーションエターナル』</a></h3>
+  </div>
+  <div class="video-summary">トーリスリッターガシャ200連の総集編。<br>サポーター連発で渋い展開もトーリスリッター完凸。<br>年末合ガシャに向けダイヤ消費が課題。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>最終的にトーリスリッターを完凸できた</li><li>限定2体含め全ピックアップ1凸以上で上出来</li><li>クインマンサは工場耐久型として結構強そう</li><li>唐突な謎配布のおかげで追いガシャに早く入れた</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>サポーターばかり出てユニットが渋い</li><li>1体だけの時間帯が続き引きが悪かった</li><li>年末にがっつり回したためダイヤ温存が厳しい</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">トーリスリッター200連</span><span class="topic">完凸達成</span><span class="topic">サポーター連発</span><span class="topic">クインマンサ</span><span class="topic">年末合ガシャ</span></div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=t3GFe0WtvQs" target="_blank" rel="noopener">【GジェネET】流石に恒常  12月11日ガシャ予告 『SDガンダムGジェネレーションエターナル』</a></h3>
+  </div>
+  <div class="video-summary">12月11日の新ガシャ予告(恒常)の紹介。<br>レジェンドガンダムとオーベロンが実装。<br>前回200連したので今回はスルー予定。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>レジェンドは攻撃型で大規模攻略戦向けに良さそう</li><li>思ったより早く中旬ガシャが来た</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>恒常なので優先度は低め</li><li>前回トーリスリッターを200連したので今回はスルー</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">12/11恒常ガシャ</span><span class="topic">レジェンドガンダム</span><span class="topic">オーベロン</span><span class="topic">大規模攻略戦</span><span class="topic">スルー予定</span></div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=C1dAkXktqdo" target="_blank" rel="noopener">【GジェネET】流石に恒常 12月11日ガシャ予告 ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+  <div class="video-summary">12月11日の新ガシャ予告(恒常)の紹介。<br>レジェンドガンダムとオーベロンが実装。<br>前回200連したので今回はスルー予定。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>思ったより早く中旬ガシャが来た</li><li>レジェンドは攻撃型で大規模攻略戦向けに良さそう</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>恒常なので優先度は低め</li><li>前回トーリスリッターを200連したので今回はスルー</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">12/11恒常ガシャ</span><span class="topic">レジェンドガンダム</span><span class="topic">オーベロン</span><span class="topic">大規模攻略戦</span><span class="topic">スルー予定</span></div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=PzqObVNS7qs" target="_blank" rel="noopener">【ロマサガRS】セルマとコーディだけじゃない！桔花も来る！？12月10日更新情報まとめ 【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+  <div class="video-summary">12月10日更新の8周年第3弾情報まとめ。<br>アビスの2人＋キッカ登場で絶対回す構え。<br>周年でジュエル配布が多く嬉しい。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>アビスの2人とキッカは必ず取りたい</li><li>周年はジュエル配布が多くて嬉しい</li><li>制圧戦交換所にキッカと専用巻き物が追加</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><div class="empty-note">特になし</div></div>
+  </div>
+  <div class="topics"><span class="topic">12/10更新</span><span class="topic">コーデリア/セルマ アビス</span><span class="topic">キッカ登場</span><span class="topic">連打巻き物追加</span><span class="topic">ジュエル大量配布</span></div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=zM5iepTIarE" target="_blank" rel="noopener">【ロマサガRS】制圧戦 カタラズ 1000億ダメージ 2分23秒 全力フルオート #ロマンシングサガリ・ユニバース ＃Shorts</a></h3>
+  </div>
+</div>
+
+<div class="x-card" data-channel="X (Twitter)">
+  <div><span class="x-badge">X (Twitter) ・ 106ツイート集約</span></div>
+  <h3>その日のXハイライト</h3>
+  <div class="x-summary">8周年4日目、レイドは鬼八から聖王《厄》へ切替わり記憶再戦の再セットが話題<br>満額育成・関門武器30・制圧戦など周回勢が活発、閃き報告も多数<br>次ガチャ（厄キャラ）予想とお知らせ待ちで盛り上がり、石枯渇でガチャ見送りの声も</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素（X）</div><ul><li>閃きラッシュが好評（エロール神EXFⅢ一致、フェルディナントⅢ一致、ミルザ一致など）</li><li>聖王《厄》を好タイムで安定周回できた報告（2:24〜2:28、自動安定など）</li><li>公式の朱雀お祝いイラストが好評、8周年ムードを楽しむ声</li><li>周年で推しを揃えて復帰・育成を楽しむ、関門武器30到達の達成感</li><li>熱パ（こよマール等）の火力が強力で2000億も狙える手応え</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素（X）</div><ul><li>配布武器『羅刹ノ顋』に汎用錬磨素材が使えず『適当な錬磨ができない』との注意・不満</li><li>厄鬼八ガチャは天井分の石が無く『お見送り』、石枯渇でガチャ静観の声</li><li>厄八で覚えた魂アビリティがハズレ（『gmみたいなものばっかり』）との不満</li><li>聖王《厄》はHPが多く討伐に時間がかかる・記憶再戦の再セット忘れへの注意喚起</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">ロマサガRS 8周年（12/6開始）記念パネルミッション・周回</span><span class="topic">聖王《厄》レイドへ切替（鬼八《厄》から記憶再戦の再セット注意）</span><span class="topic">公式お祝いイラスト（塗壁氏の朱雀／プラチナガチャに朱雀登場中）</span><span class="topic">次ガチャ予想（コーデリア厄・セルマ厄・白銀の皇帝・ウィル等の噂）とお知らせ待ち</span><span class="topic">関門武器30到達・満額育成周回・制圧戦（聖王）・幻闘場・挑戦の井戸</span><span class="topic">配布武器『羅刹ノ顋（鬼八弓）』は汎用錬磨素材が使えない点への注意喚起</span><span class="topic">閃き報告（ミルザ/エロール/フェルディナント等のEXF一致）・フレンド募集</span></div>
+  <div class="hot"><div class="hot-label">注目ツイート TOP3</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>本日は、塗壁様による朱雀のお祝いイラストです🎨<br><br>朱雀が「8」を灯してお祝いしてくれているみたいですね🎉<br>寒い日々が続いているので、皆さま暖かくしてお過ごしくださいね❤️‍🔥<br><br>ゲーム内では、11/28(土) 04:00より、プラチナガチャで朱雀が新登場しています！🔥<br><br>#ロマサガRS</div>
+  <div class="stats">♥235 ↻40 💬0 ・ <a href="https://x.com/romasaga_rs/status/2130422173835608105" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@joina421</div>
+  <div>#ロマサガRS<br>#ロマンシングサガリユニバース<br>#フレンド募集中<br><br>フレンドコード<br>RSFRC786-649-463-001<br><br>＊🤓フォロー返し必ずします🤓＊<br><br>リラガチャ100連でコンプ<br>厄鬼八ガチャは天井分💎無いからお見送り😌</div>
+  <div class="stats">♥69 ↻6 💬7 ・ <a href="https://x.com/joina421/status/2130242174533148977" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@iX32WOYZwvk2eLo</div>
+  <div>はぁー😮‍💨<br>なーにやってんだか･･･😔<br><br>あっ😳<br>ロマサガRS8周年<br>おめでとうございます🫣<br><br>#ロマサガRS</div>
+  <div class="stats">♥44 ↻0 💬3 ・ <a href="https://x.com/iX32WOYZwvk2eLo/status/2130436027101884647" target="_blank" rel="noopener">原文</a></div>
+</div></div>
+</div>
+</section>
+<section class="date-section"><h2>2026-12-08<span class="day-count">17本 ／ X 113ツイート</span></h2>
+<div class="video" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=nBGWurAKprg" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-聖王[厄]- 自己最速編成1分54秒、完全自由枠1編成2分27秒詳細解説!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+  <div class="video-summary">8周年制圧戦13個目レイド「聖王[厄]」の攻略解説。<br>自己最速1分54秒＋完全自由枠編成を紹介。<br>弱点は斬、ODゲージ低下と深淵の歌に注意。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>OD満タンでゲージ低下を対策可能</li><li>騎八でディフェンスダウンを付与するとアセルスのダメージが伸びる</li><li>満額1000億を狙える</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>攻撃のたびにODゲージを下げられる</li><li>深淵の歌でHP50%割合ダメージ、HP満タン編成は注意</li><li>ビクトールが完ストに届きにくい</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">聖王[厄]攻略</span><span class="topic">自己最速1分54秒</span><span class="topic">弱点斬</span><span class="topic">ODゲージ低下対策</span><span class="topic">深淵の歌HP50%</span></div>
+</div>
+
+<div class="video pending" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=irfFMPcH9RY" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-聖王[厄]-　1分54秒!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Jf__fUbfpyQ" target="_blank" rel="noopener">【ロマサガrs】聖王レイド〜2:05〜1000億ダメージ編成</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=qtkO2ZKa3Bg" target="_blank" rel="noopener">【ロマサガrs】聖王レイド〜2:27〜こよみ&amp;ボルカノをどうしても育成したい方への編成</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=_wpa9Vs1cIk" target="_blank" rel="noopener">【ロマサガrs】聖王レイド〜自動再戦用：1分58秒・記憶再戦用：1分54秒〜✨2つの立ち回り・防具の違いを記載✨</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=NOy2JWwgZ8U" target="_blank" rel="noopener">【ロマサガRS】満額2編成紹介！制圧戦聖王厄1000億オート編成紹介！</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=BVjqI1fUAb0" target="_blank" rel="noopener">【ロマサガRS】　新レイドボス登場！　Interesting games from Japan【初見さん大歓迎】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=ybAMXFtnXUc" target="_blank" rel="noopener">【ロマサガRS】新キャラランキング！リラ＆鬼八編コンプ済使ってみた所感反映【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">鬼八編コンプ済みでの新キャラ8人ランキング評価。<br>暦を環境最強に格上げ、SSは代々とリラ。<br>使ってみてSS止まりが多くトリプルSは不在。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>暦は40ヒット超火力＆周回も補助もでき環境最強</li><li>代々は被ダメ軽減97%で耐久と攻撃のバランスが良い</li><li>リラは7回行動で強力なバフを撒ける飛躍株</li><li>サライは耐久が高く50%でかばう</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>ダリオは10ヒット蓄積が面倒でSS止まり</li><li>鬼八はサポート皆無で飛び抜けた強さを感じない</li><li>クロエはヒット数不足で火力に相当問題あり</li><li>リラも結局エロールパに落ち着き主役を食えない</li><li>今回はトリプルS該当なし</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">新キャラランキング</span><span class="topic">暦が環境最強</span><span class="topic">代々/リラSS</span><span class="topic">鬼八編コンプ所感</span><span class="topic">トリプルS不在</span></div>
+</div>
+
+<div class="video" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=bzY8TfgS29w" target="_blank" rel="noopener">【ロマサガRS】12月のガチャはやはり別格なキャラが多数！？最新版確保優先度ランキング</a></h3>
+  </div>
+  <div class="video-summary">三蔵が12月上旬4ガチャ12スタイルの確保優先度を格付け<br>最優先はエロール・コヨミ・リラの環境支配級3体<br>ボルカノ・ダイダイが優先度高、ダリオ・シーレは低評価</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>エロール:環境を握る最優先の筆頭</li><li>コヨミ:レイド重宝、接待で半年続く可能性で普通に強い</li><li>リラ:全属性の7行動を引き受けられ便利</li><li>ボルカノ:ミルザ型で極熱化持ち、必散派なら最優先級</li><li>ダイダイ:被ダメ軽減が高く火力も出る地味強い</li><li>サライ:1回無敵のくっさぬ竜神が優秀で無人島期待</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>キハチアビス:レイド特化で必須ではなく高難度性能ではない</li><li>シーレ:中途半端でBPサポートも今は不要、冷遇気味</li><li>ダリオ:待機晩成型で現環境はマジで使いづらい</li><li>ジニー:強撃の幻闘場以外では優先度低め</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">確保優先度ランキング</span><span class="topic">最優先3体</span><span class="topic">ボルカノ</span><span class="topic">ミルザ型</span><span class="topic">ダリオ晩成型</span><span class="topic">弓スタイル</span></div>
+</div>
+
+<div class="video" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Z83CSfZjwy0" target="_blank" rel="noopener">【ロマサガRS】8周年当日ガチャ！まずは最も欲しいキャラから狙いに行きます！</a></h3>
+  </div>
+  <div class="video-summary">三蔵が8周年当日にリラ編ガチャへ挑戦<br>無償8万5千を使いステップ5+無償消費で勝負<br>物欲センサーに苦しむも100連でコンプ達成</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>リラは個人的に超強く、タイマンで活躍期待</li><li>7行動以上編成を今後実装する運営メッセージと解釈</li><li>無償ジュエルが8万5千溜まり周年は豪華</li><li>最終的にSSが大量に出て大勝利・コンプ達成</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>物欲センサーで本命のリラがなかなか出ない</li><li>ステップ67は優勝ジェムを多く取られ回避せざるを得ない</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年当日ガチャ</span><span class="topic">リラ編</span><span class="topic">無償8万5千</span><span class="topic">物欲センサー</span><span class="topic">コンプ達成</span></div>
+</div>
+
+<div class="video" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=SGEiGTJrgwE" target="_blank" rel="noopener">【ロマサガRS】大本命はやはりこの2人！？12月10日のガチャを徹底予想した結果...</a></h3>
+  </div>
+  <div class="video-summary">三蔵が12月10日の8周年第3弾ガチャを予想<br>クロエ・コーデリア・セルマ等の未実装アビス勢を本命視<br>最後の枠はギャルのチアキを予想</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>ローディング中のイラスト変更が素敵（8周年ジョー等）</li><li>セルマ・アビスのイラストがなかなか良い</li><li>新規でも好きなキャラを取りに行けて遊びやすい</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>ガチャの頻度が多すぎる（周年で前日の次が2日後）</li><li>新規勢から「ガチャが多すぎる」との声</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">12月10日ガチャ予想</span><span class="topic">8周年第3弾</span><span class="topic">アビス勢</span><span class="topic">クロエ</span><span class="topic">チアキ予想</span><span class="topic">ガチャ頻度</span></div>
+</div>
+
+<div class="video" data-channel="ジュラのサガちゃんねる">
+  <div>
+    <span class="video-channel">ジュラのサガちゃんねる</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=3melNzu-glM" target="_blank" rel="noopener">【ロマサガRS】2026年12月上旬ガチャ総まとめ！全12スタイル引くべきスタイルランキング！【ロマンシング サガ リユニバース】</a></h3>
+  </div>
+  <div class="video-summary">初日勢ジュラが12月上旬12スタイルのティアランクを紹介<br>イズナ暦とエロールがS評価の最優先2トップ<br>ボルカノ・リラが高評価、シーレやダリオは下位</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>イズナ暦:運営の寵愛で底上げ・接待期待のS評価</li><li>エロール:ダメブロ2枚や状態異常解除で無人島向けのS評価</li><li>ボルカノ:熱属性2倍サポートでイズナ小町と好相性</li><li>リラ:7回攻撃した味方の倍率大幅上昇でコンボ価値</li><li>ダイダイ:被ダメ軽減が高くバランス良い地味強い</li><li>サライ:アタッカー兼壁役兼軽減の3役が優秀</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>エロール:火力が高くない/出せないのが欠点</li><li>リラ:7回以上攻撃する味方が限られ強みを活かしづらい</li><li>ヴィンセント:被ダメ軽減が低く高難易度で採用しづらい</li><li>シーレ:被ダメ軽減0%で意図的に弱くされてる印象</li><li>ダリオ:10回被弾しないと本領発揮せず汎用性が低い</li><li>ビーバー:被ダメ軽減30%で奇数ターンは効果が薄い</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">ティアランク</span><span class="topic">S評価暦エロール</span><span class="topic">ボルカノ熱属性</span><span class="topic">リラ7回攻撃</span><span class="topic">銃ヴィンセント</span><span class="topic">シーレ軽減0%</span></div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=AfSbSqaMfso" target="_blank" rel="noopener">【ロマサガRS】「全制圧前に」こよみのHands・4・Dieのランク上げ!!スタンバイ解放に備えろ　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=eo08Glrwhnk" target="_blank" rel="noopener">【ロマサガRS】「高速2分前半」レイド聖王厄速報!!とにかく早く回るならココ!!　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=GuCIi8ZibiI" target="_blank" rel="noopener">【ロマサガRS】既に8周年最強「エロール」VS鬼八&amp;リラ!!こよみ含む12体4ガチャランキング!!最新スタイルの最強を決める比較検討会→2026年12月9日版　#ロマサガRS</a></h3>
+  </div>
+  <div class="video-summary">4ガチャ12スタイルを最新比較検討会でランキング<br>エロールは裁判上位互換でダメブロ2個の環境最強級<br>エロール→こよみ→ボルカノ狙い、ジニー・ビンセントはスルー</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>エロール:裁判の上位互換で環境最高峰級</li><li>エロール:ダメブロ2個ばらまきで過去最強級</li><li>こよみ:熱属性を増幅する新型で現環境にマッチ</li><li>ボルカノ:部分的に尖ったアタッカー、2番手で狙うべき</li><li>ビーバー:回避優秀で新無人島・高難度に刺さる</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>司令:プラチナ本スワンの方が強く最下位</li><li>ジニー:全役割が弱く良いところなし、スルー推奨</li><li>ダリオ:本領発揮まで遅く目覚めた時には敵が死んでいる</li><li>ビンセント:エクストラ術が被りやすくスルー枠</li><li>リラ:スタイル縛り編成で選択肢が狭まり弱くなりがち</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">4ガチャ12スタイル</span><span class="topic">比較ランキング</span><span class="topic">エロール最強</span><span class="topic">こよみ熱属性</span><span class="topic">ボルカノ確保</span><span class="topic">スルー枠</span></div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Du_wMDQxs3s" target="_blank" rel="noopener">【GジェネET】SR ギラ・ドーガ(ヴィンセント・グライスナー機) 武装アニメ ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=jsFFVg6qZaY" target="_blank" rel="noopener">【ロマサガRS】制圧戦 聖王[厄] 1000億ダメージ 2分37秒 全力フルオート #ロマンシングサガリ・ユニバース ＃Shorts</a></h3>
+  </div>
+</div>
+
+<div class="x-card" data-channel="X (Twitter)">
+  <div><span class="x-badge">X (Twitter) ・ 113ツイート集約</span></div>
+  <h3>その日のXハイライト</h3>
+  <div class="x-summary">8周年2日目、鬼八《厄》レイドが爆速討伐で盛り上がる<br>リラ・鬼八の新ストーリーとキャラ性能が話題、ガチャは明暗<br>鬼八弓の専用錬磨素材や記憶再戦の再セットには不満・注意喚起も</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素（X）</div><ul><li>リラのキャラ・語録・ストーリーでの活躍が好評（『やっぱりリラいいキャラ』）</li><li>鬼八《厄》レイドが『おいしい』『爆速討伐』で達成感・爽快感</li><li>周年ガチャで推し（リラ・鬼八・象さん等）を引けた喜び、無償石でリラ降臨報告も</li><li>念願の閃き成功（ユリアン一致EXF＝757個目、ヴィッキー魂アビ等）</li><li>鬼八が最後に名前で呼ぶ演出に『感無量』などストーリー演出への感動</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素（X）</div><ul><li>鬼八弓『羅刹ノ顋』の錬磨が専用錬磨石限定で『不具合では？』『素材が渋い』と不満</li><li>ガチャで沼・天井届かず（『鬼八は無理やな』『両ガチャ沼って石持っていかれた』）</li><li>シィレイが2スタイル連続で微妙な性能、ストーリーも短く鬼八の掘り下げ不足との声</li><li>レイドが早く終わりすぎて記憶再戦の再セットが忙しない・解除ミスへの注意喚起</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">ロマサガRS 8周年（12/6開始）記念パネルミッション・記念クエスト</span><span class="topic">鬼八《厄》レイド（剣有効・爆速討伐、記憶再戦の再セット注意）</span><span class="topic">新ストーリー（リラ×鬼八、シィレイの活躍）への感想</span><span class="topic">ニューイヤーカードキャンペーン終了まであと1日（先着15,000名・髙橋紗梨氏描きおろし）</span><span class="topic">周年ガチャ（リラ・鬼八ほかPickUP）の結果報告</span><span class="topic">鬼八弓『羅刹ノ顋』の専用錬磨石・関門武器練磨</span><span class="topic">制圧戦（時空の覇者）・挑戦の井戸ランキング</span></div>
+  <div class="hot"><div class="hot-label">注目ツイート TOP3</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>本日は、てもし様によるターミン・ネシハマルカーのお祝いイラストです🎨<br><br>お祝いに来てくれたタミー<br>彼女の可憐な表情に見惚れてしまいます🥰<br><br>現在、8周年記念パネルミッション開催中！<br>全STEPクリアして、合計5,000ジュエルなどの報酬をGETしよう！💎<br><br>#ロマサガRS<br>#ロマサガRS祝8周年</div>
+  <div class="stats">♥327 ↻76 💬1 ・ <a href="https://x.com/romasaga_rs/status/2130059792710520951" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>📢キャンペーン終了まであと1日！<br><br>先着15,000名様に<br>髙橋紗梨氏描きおろしの「ニューイヤーカード」をお届け✉️<br><br>#ロマサガRS 8周年ありがとうキャンペーン開催中💡<br><br>まだ応募可能です👀<br>WEBジュエルショップでの購入後は、応募フォームへの入力もお忘れなく！<br><br>詳細は特設サイトをチェック👇</div>
+  <div class="stats">♥161 ↻28 💬2 ・ <a href="https://x.com/romasaga_rs/status/2129864453672058928" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@tadanomoni</div>
+  <div>おはようございました🍊<br>最推しユリアンがようやく一致EXFを閃いてくれました💡<br>魂実装からいままで関門と技道場以外全ての周回で入れていましたが757個目の魂アビにしてようやくです🥲<br>閃いたのはⅡなのでⅢ目指してこれからも周回頑張ります🥹<br><br>#ロマサガRS</div>
+  <div class="stats">♥65 ↻0 💬8 ・ <a href="https://x.com/tadanomoni/status/2130064355563831773" target="_blank" rel="noopener">原文</a></div>
+</div></div>
+</div>
+</section>
+<section class="date-section"><h2>2026-12-07<span class="day-count">21本 ／ X 122ツイート</span></h2>
+<div class="video pending" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=44_5qEtJV6g" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-アセルス[厄]- 2分25秒!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=cdd0yruhWYE" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-アセルス[厄]- 2分25秒編成、2分37秒編成、2分38秒編成の詳細解説!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+  <div class="video-summary">8周年制圧戦レイドアセルス[厄]の高速編成3種を詳細解説。<br>話題の戦士編成2分37秒ほか2分25秒/38秒を網羅。<br>カウンターで連撃を止めるのが攻略の鍵。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>戦士編成など2分台の高速編成を複数提示</li><li>カウンターで連撃を止めればタイムを大幅短縮できる</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>カウンターできる編成がないと戦闘時間が大幅に増える</li><li>なかなか厳しいレイドで最速編成は組みにくい</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">アセルス[厄]レイド</span><span class="topic">2分25秒編成</span><span class="topic">戦士編成</span><span class="topic">カウンター必須</span><span class="topic">満額1000億</span><span class="topic">制圧戦</span></div>
+</div>
+
+<div class="video pending" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=q2LQNgBy6d8" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-鬼八[厄]-1分48秒編成、1分56秒編成、1分57秒編成詳細解説!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=yMD5h9H2mlE" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-鬼八[厄]-　1分48秒!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=N_jyMymNG7Y" target="_blank" rel="noopener">【ロマサガrs】関門武器練磨石をゲット‼️〜体術〜7秒周回編成</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=UN0GQb4jF0o" target="_blank" rel="noopener">【ロマサガrs】鬼八レイド〜2:03〜1000億ダメージ編成〜アルさんversion</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=X6WknFCa7Ok" target="_blank" rel="noopener">【ロマサガrs】鬼八レイド〜2:24〜1000億ダメージ編成</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=3pwulSja7Zo" target="_blank" rel="noopener">【ロマサガRS】剣攻撃で火力アップ⁉︎制圧戦鬼八厄1000億オート編成紹介！</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=YdGbkscCMZc" target="_blank" rel="noopener">【ロマサガRS】鬼八厄&amp;リラガチャ6キャラを徹底評価！今引くべきキャラは誰？</a></h3>
+  </div>
+  <div class="video-summary">鬼八厄＆リラガチャ6キャラをテキスト中心に星評価。<br>鬼八★3(最推し)、ダイダイ/ダリオ/リラ/サライ★2、シーレ★1。<br>弓の全体高威力アタッカー鬼八の唯一性を最も高評価。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>鬼八は弓かつ凸雷陰の全体高威力でエフェクトも早く唯一性が高い</li><li>ダイダイは被ダメ90%超軽減と火力を両立し攻守バランス良好</li><li>サライは圧倒的な軽減率を維持し火力バフも撒けるディフェンダー</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>鬼八は2回被弾すると鬼夜叉目の蓄積が遅れ火力が落ちる</li><li>ダリオは10回被弾条件で火力発揮まで時間がかかる</li><li>シーレは目立った性能がなく必須感が薄い(★1)</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">6キャラ徹底評価</span><span class="topic">星ランク付け</span><span class="topic">鬼八最推し</span><span class="topic">弓アタッカー</span><span class="topic">7行動編成</span><span class="topic">ディフェンダー</span></div>
+</div>
+
+<div class="video pending" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+    <span class="pending-badge">字幕取得エラー・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=mvIsh2lSWoo" target="_blank" rel="noopener">【ロマサガRS】　新レイドボス登場！　Interesting games from Japan【初見さん大歓迎】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=VTGMxffi7SQ" target="_blank" rel="noopener">【ロマサガRS】リラ＆鬼八猛追！ 6大ガチャランキング引くべき優先度考察【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">8周年6大ガチャの引くべき優先度をランキング考察<br>1位エロール、2位暦、3位リラと二強軸で評価<br>エロール・暦・ボルカノの確保を推奨</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>エロールは最強・神性能で必ず取るべき</li><li>暦は1人でどれだけ火力出すんだ級のめちゃ強</li><li>ボルカノは熱パ中心で今レイドで活躍中</li><li>ダリオは俺3条モードで火力がめちゃ出る</li><li>リラは7回行動バフが強力でWガチャの主役級</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>ロマフェス祭り(SS確定チケ)はスルー推奨</li><li>63連ガチャは優先度がそこまで高くない</li><li>アビス弓はサポート皆無で必須キャラ不在</li><li>リラは火力物足りず、バトルが長くなるのが弱点</li><li>ヴィーセントはポール噛みすぎ・防御力が低い</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年ガチャ6種</span><span class="topic">引くべき優先度</span><span class="topic">エロール/暦が二強</span><span class="topic">リラ・キハチ編</span><span class="topic">ボルカノ熱編成</span></div>
+</div>
+
+<div class="video pending" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=D9LgU9UCDAc" target="_blank" rel="noopener">【ロマサガRS】鬼八厄レイド最速2：11討伐★２編成紹介【ロマンシングサガリユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=FL7gp_r16Kk" target="_blank" rel="noopener">【ロマサガRS】これみんな気付いてる？新イベントに実は重要な追加要素が存在した！！</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Xa2ON9YJo30" target="_blank" rel="noopener">【ロマサガRS】８周年当日にトンデモナイ性能のキャラがやってきた！？リラ編ガチャ性能チェック</a></h3>
+  </div>
+  <div class="video-summary">8周年当日リラ編ガチャのリラ・サライ・シーレを性能チェック。<br>リラは属性不問・EXF2.5倍を撒ける化け物性能で問答無用の大当たり。<br>サライは冷属性編成向けディフェンダー、シーレは一番地味。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>リラはEXF4倍の火力に加え7行動達成で味方にEXF2.5倍を永続付与</li><li>リラは属性指定なしで汎用性が高く環境中心になる大当たり</li><li>サライはかばう・踏ん張り・冷絶追撃を備えた硬い高火力ディフェンダー</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>リラ編成は7行動キャラを集める必要があり組むのは難しい</li><li>シーレは今回で一番地味で無理して取る性能ではない</li><li>サライ・シーレはミルザと組みにくい/相手を選ぶ</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年当日ガチャ</span><span class="topic">リラ編</span><span class="topic">リラ化け物性能</span><span class="topic">あたしの特別特訓</span><span class="topic">サライ</span><span class="topic">シーレ</span></div>
+</div>
+
+<div class="video" data-channel="ジュラのサガちゃんねる">
+  <div>
+    <span class="video-channel">ジュラのサガちゃんねる</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=jWKg0cUeQRI" target="_blank" rel="noopener">【ロマサガRS】Romancing祭「リラ 編」スタイル考察＆性能チェック【ロマンシング サガ リユニバース】</a></h3>
+  </div>
+  <div class="video-summary">Romancing祭 リラ編のリラ・サライ・シーレを考察＆ランク付け。<br>リラはA、サライはA-、シーレ(Cレーン)はB-と評価。<br>急いで引く必要はなく今後のラインナップ次第と結論。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>リラは待望のコンボアタッカーで7行動編成なら強力なサポート</li><li>サライはかばう50%＋ダメブロでサブアタッカー兼壁兼軽減役と優秀</li><li>サライは3の倍数ターンに被ダメ98-99%軽減とカチカチ</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>リラは7行動以上できるスタイルが限られ編成難度が高い</li><li>シーレは被ダメ軽減0%が致命的で高難度の出番は少なそう</li><li>サライ・シーレともウィーク/残霊前提で相手を選ぶ</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">リラ編考察</span><span class="topic">ランク付け</span><span class="topic">リラA</span><span class="topic">サライA-</span><span class="topic">シーレB-</span><span class="topic">コンボアタッカー</span></div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=SH-RPaCPUsc" target="_blank" rel="noopener">【ロマサガRS】「ネタバレ第3弾」8周年中盤!!ちあき!?八歌仙!?いや厄だ!!鉄板ガチャ予想　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=X4mMTdzb2o4" target="_blank" rel="noopener">【ロマサガRS】まとめ!!8周年ダブルガチャランキング!!別軸サライの「新たなダメブロ」&amp;殴られて強くなるダリオのレア属性雷陽アタッカーの資質　#ロマサガRS</a></h3>
+  </div>
+  <div class="video-summary">8周年ダブルガチャのサライ・ダリオ等をまとめ評価。<br>サライは汎用S/総合B、ダリオは火力S/総合Bでいずれも平凡化。<br>リラは1位だが編成縛りで最高峰にはなれず、休んでよい周年ガチャ。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>サライは防御性能が優秀でダメブロ持ちと適正は上がった</li><li>ダリオは俺人格で8行動48ヒットとアタッカー水準に届く</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>サライは火力・火力サポートが平凡でゴロゴロいる水準</li><li>ダリオは避弾覚醒リスクが高く最大出力も物足りない</li><li>防御盛り中心の強化は環境的に接待ターンではない</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年ダブルガチャまとめ</span><span class="topic">サライ別軸</span><span class="topic">ダリオ雷陽アタッカー</span><span class="topic">新たなダメブロ</span><span class="topic">防御盛り</span><span class="topic">スルー推奨</span></div>
+</div>
+
+<div class="video" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Xi1o6i7Y1EU" target="_blank" rel="noopener">【ロマサガRS】今月のロマンシングパス!!ゆめはどうする!?　#ロマサガRS</a></h3>
+  </div>
+  <div class="video-summary">今月のロマンシングパスと「ゆめ」をどうするかを扱う動画。<br>※自動字幕が取得できず内容の詳細は未取得。<br>タイトルからロマンシングパス関連の話題と推定。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><div class="empty-note">特になし</div></div>
+    <div class="neg"><div class="label">ネガ要素</div><div class="empty-note">特になし</div></div>
+  </div>
+  <div class="topics"><span class="topic">ロマンシングパス</span><span class="topic">ゆめ</span><span class="topic">月課金</span><span class="topic">字幕取得不可</span></div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=jQTPJzcu6Q0" target="_blank" rel="noopener">【ロマサガRS】鬼八厄レイド速報「剣パ自由枠①」英雄達で3分を切れ!!　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Uj28ee-xHvU" target="_blank" rel="noopener">【GジェネET】SSR ZⅡ(トラヴィス・カークランド機) 武装アニメ ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=67b2ur0TcKA" target="_blank" rel="noopener">【ロマサガRS】制圧戦鬼八[厄]1000億ダメージ 2分51秒 全力フルオート #shorts #ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="x-card" data-channel="X (Twitter)">
+  <div><span class="x-badge">X (Twitter) ・ 122ツイート集約</span></div>
+  <h3>その日のXハイライト</h3>
+  <div class="x-summary">12月6日でロマサガRSが8周年を迎え祝賀ムード一色<br>Romancing祭（鬼八厄・リラ等）やログボ・記念クエスト等の施策が集中<br>ガチャ結果は明暗分かれ、井戸やアセルス厄レイド攻略も活発</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素（X）</div><ul><li>8周年を祝う感謝・お祝いイラスト投稿が多数（公式・ファン両方）</li><li>推しキャラ（リラ等）を引けた喜びの報告</li><li>井戸で満額報酬・ランクイン・1ターン撃破など攻略成功の達成感</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素（X）</div><ul><li>周年ガチャで爆死・すり抜け（リラ50連無発など）やジュエル不足への嘆き</li><li>井戸やレイドで満額に届かない・操作ミスで記憶再戦を解いてしまう等のプレイ上のストレス</li><li>イベント周回の手間・テンポへの不満（『考えるのめんどくせえ』等）</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">ロマサガRS 8周年（12/6）</span><span class="topic">Romancing祭 鬼八[厄]編／リラ編（新スタイルPickUPガチャ）</span><span class="topic">8周年記念クエスト・パネル交換所</span><span class="topic">8周年ログインボーナス（最大5日で3,000ジュエル）</span><span class="topic">ニューイヤーカード先着15,000名プレゼント／ジュエルSALE</span><span class="topic">井戸（アサシンボスたちの井戸）ランキング</span><span class="topic">アセルス厄レイド・記憶再戦周回</span></div>
+  <div class="hot"><div class="hot-label">注目ツイート TOP3</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>本日は、眠介様によるジョーとバートランドのお祝いイラストです🎨<br><br>朱鳥術と玄武術を使ってお祝いするジョーと、クラッカーで華やかさを演出するバート🎉<br>姉弟のコンビネーションが光るイラストですね✨<br><br>ジョーは「8周年記念クエスト」のクエスト「8周年ありがとう！」にも登場中🎊<br><br>#ロマサガRS</div>
+  <div class="stats">♥375 ↻86 💬1 ・ <a href="https://x.com/romasaga_rs/status/2129697394648613267" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>🎉本日 #ロマサガRS は8周年！<br><br>8周年ありがとうキャンペーンも開催中です💡<br><br>先着15,000名様に<br>髙橋紗梨氏描きおろしの「ニューイヤーカード」をプレゼント✉️✨<br><br>キャンペーンへの応募はもうお済みですか？<br>応募フォームへの入力までお忘れなく！<br><br>詳細は特設サイトをチェック👇</div>
+  <div class="stats">♥277 ↻50 💬1 ・ <a href="https://x.com/romasaga_rs/status/2129509049335193970" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>【祝！12月6日で8周年！ログインボーナス開催！】<br>期間中、最大5日間ログインで3,000ジュエルなどをプレゼント！<br><br>▼お知らせ<br><br>https://<br>info.rs.aktsk.jp/info/detail/13<br>0941?k=Y5l_naE0<br>…<br><br>#ロマサガRS<br>#ロマサガRS祝8周年</div>
+  <div class="stats">♥171 ↻20 💬0 ・ <a href="https://x.com/romasaga_rs/status/2129412652644671925" target="_blank" rel="noopener">原文</a></div>
+</div></div>
+</div>
+</section>
+<section class="date-section"><h2>2026-12-06<span class="day-count">27本 ／ X 123ツイート</span></h2>
+<div class="video pending" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=MG7L67i9WMo" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-白薔薇[厄]- 2分20秒!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=1HQwAeB64a0" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-白薔薇[厄]- 2分20秒編成、2分24秒編成、2分25秒編成の詳細解説!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+  <div class="video-summary">8周年制圧戦レイド白薔薇[厄]の高速編成3種を詳細解説。<br>2分20秒/24秒/25秒編成の陣形・継承・技設定・装備を網羅。<br>術99%カットのため技のみで稼ぐのが特徴。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>2分20秒を含む複数の高速編成を具体的に提示</li><li>満額1戦で成長判定40回、10億ダメージを狙える</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>術ダメ99%カット・剛体70で技のみで稼ぐ制約がある</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">白薔薇[厄]レイド</span><span class="topic">2分20秒編成</span><span class="topic">制圧戦</span><span class="topic">術ダメ99%カット</span><span class="topic">満額10億</span><span class="topic">ハンターシフト改</span></div>
+</div>
+
+<div class="video pending" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Nf3bp25IoU0" target="_blank" rel="noopener">【ロマサガRS】白薔薇[厄]レイド 鬼八[厄]を使って1分58秒!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=nSMnxMW4TJY" target="_blank" rel="noopener">【ロマサガRS】白薔薇[厄]レイド1,000億 鬼八[厄]を使って見た!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+  <div class="video-summary">白薔薇[厄]レイドで鬼八[厄]を使った1000億編成2種を解説。<br>編成1は1分58秒、編成2は2分13秒。<br>刺さりはするが即引き推奨とまでは言えないとの評価。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>鬼八[厄]は白薔薇[厄]レイドに確かに刺さり1分58秒が出る</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>技ランク未育成だとかなりギリギリで記憶再戦推奨</li><li>制圧後にこのアタッカーを常用するとは思えず即引きは微妙</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">白薔薇[厄]レイド</span><span class="topic">鬼八[厄]使用</span><span class="topic">1000億</span><span class="topic">1分58秒編成</span><span class="topic">制圧戦</span><span class="topic">記憶再戦</span></div>
+</div>
+
+<div class="video" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=ZLqFKU2Y6a0" target="_blank" rel="noopener">【ロマサガrs】〜リラ能力値早見表〜‼︎多段行動艦隊爆誕‼︎✨EXF2.5・OD満・デバフ375・攻6480~✨</a></h3>
+  </div>
+  <div class="video-summary">8周年第2弾リラの能力値早見表と運用考察。<br>7回行動キャラで固めると攻撃6500%・EXF2.5倍の爆発力。<br>ただ7回攻撃キャラを揃える条件がネック。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>7行動編成ならEXF2.5倍・火力6500%超で非常に強力</li><li>被りづらいエクフォ(技術直接間接)で噛み合いが良い</li><li>法条外ホームラン継承で追撃2回分を発動でき優秀</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>7回攻撃キャラを揃える必要があり条件が厳しい</li><li>最近の強キャラは5回未満が多く編成を組みにくい</li><li>井戸では攻撃回数の多さが減点対象でほぼ使えない</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">リラ能力値早見表</span><span class="topic">7回行動キャラ</span><span class="topic">EXF2.5倍</span><span class="topic">法条外ホームラン継承</span><span class="topic">多段行動</span><span class="topic">井戸</span></div>
+</div>
+
+<div class="video" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=q4kueqZxG7M" target="_blank" rel="noopener">【ロマサガrs】〜鬼八〔厄〕能力値早見表〜超絶‼︎ 全体51ヒット‼︎✨8周年確保キャラ✨</a></h3>
+  </div>
+  <div class="video-summary">8周年第2弾鬼八[厄]の能力値早見表と運用考察。<br>鬼八収め6個で全体51ヒットのスーパーアタッカーに変貌。<br>回避も豊富で確保確定級の性能。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>全体51ヒットは従来最高峰(神21ヒット)を大きく超える</li><li>回避効果が豊富で被弾を抑えやすい</li><li>毎ターンOD満タン維持で確保確定級の全体アタッカー</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>鬼八収め6個を貯める立ち回りがやや複雑</li><li>被弾を抑えないと対抗の構えを維持できない</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">鬼八[厄]能力値早見表</span><span class="topic">全体51ヒット</span><span class="topic">鬼八収め6個</span><span class="topic">対抗の構え</span><span class="topic">8周年確保キャラ</span><span class="topic">EXF3-4倍</span></div>
+</div>
+
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=EQKdznI58Aw" target="_blank" rel="noopener">【ロマサガrs】アセルスレイド〜3:16〜✨カウンター2キャラ運用✨1000億ダメージ編成‼️</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=b3F2RYXALWA" target="_blank" rel="noopener">【ロマサガrs】第149回アサシンボスたちの井戸〜100位以内編成〜立ち回りを紹介</a></h3>
+  </div>
+  <div class="video-summary">第149回アサシンボスたちの井戸の100位以内編成を紹介。<br>エリス・エロール・カミ・ニルザ・サイバの親族陣で1ターン6手。<br>12/7朝6:30時点で78位の立ち回り。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>1ターン6手の立ち回りで78位相当のスコアが狙える</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>現在1位は3手で、トップ編成には届かない</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">アサシンボスたちの井戸</span><span class="topic">第149回</span><span class="topic">100位以内編成</span><span class="topic">親族陣</span><span class="topic">1ターン6手</span></div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=5F8Qj2XDP_s" target="_blank" rel="noopener">【ロマサガRS】8周年Romancing祭リラ編ガチャ評価 #ロマサガRS #shorts #ガチャ</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=0eT0cFg2Uv0" target="_blank" rel="noopener">【ロマサガRS】8周年Romancing鬼八厄編ガチャ評価 #ロマサガRS #shorts #ガチャ</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=RMYr3Ds3150" target="_blank" rel="noopener">【ロマサガRS】〇〇ないと遅延あり⁉︎制圧戦アセルス厄1000億オート編成紹介！</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=QEmEY-l633A" target="_blank" rel="noopener">【ロマサガRS】　新レイドボス登場！　Interesting games from Japan【初見さん大歓迎】</a></h3>
+  </div>
+  <div class="video-summary">ロマサガRS新レイドボス・アセルスに挑む生配信<br>カウンター＆間接攻撃主体で非常に回りづらい<br>戦士＋育成枠や暦読みで攻略、周回性は微妙</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>ダメージ自体はめっちゃ通りやすい</li><li>戦士が強すぎる、育成枠を1体入れられる</li><li>暦読みがぶっ壊れ性能で攻略が楽になる</li><li>エロール無しで周回できるのは嬉しい</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>連撃技以外ほぼ間接技でカウンターがうざい</li><li>アセルスの攻撃が多く1分ほど無駄に長い</li><li>どの編成も3分超えで周回には向かない</li><li>HP50%以下は落とせず攻略が厳しい</li><li>面倒すぎて周回する人がいなさそう</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">新レイドボス アセルス</span><span class="topic">カウンター/間接攻撃</span><span class="topic">周回編成の模索</span><span class="topic">戦士・育成枠</span><span class="topic">暦読み/エロール</span></div>
+</div>
+
+<div class="video pending" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+    <span class="pending-badge">字幕取得エラー・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=z414eYFw1r0" target="_blank" rel="noopener">【ロマサガRS】　新レイドボス登場！　Interesting games from Japan【初見さん大歓迎】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=_xm16sm9JwA" target="_blank" rel="noopener">【ロマサガRS】レイド：アセルス（厄）実践　育成枠1体！！　3分10秒</a></h3>
+  </div>
+  <div class="video-summary">アセルス[厄]レイドを育成枠1体入りで攻略する実践編成。<br>サーシャの毒とサンダル気絶、代償ダメージで約3分10秒。<br>育成しづらい選手を育てつつ周回できるのが利点。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>育成枠1体を入れつつ3分前半で周回でき効率的</li><li>サーシャの毒とアセルスのエクストラフォースが有効</li><li>代償ダメージ付与で3分6秒まで短縮可能</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>アセルス[厄]はカウンターで防御ダウンが入り厄介</li><li>2ターン短期を狙うと逆に3分半かかり時間が増える</li><li>クリアタイムに結構ムラがある</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">アセルス[厄]レイド</span><span class="topic">育成枠1体</span><span class="topic">約3分10秒</span><span class="topic">毒/サーシャ</span><span class="topic">代償ダメージ</span><span class="topic">サンダル気絶</span></div>
+</div>
+
+<div class="video pending" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=UsXaHUZw8g8" target="_blank" rel="noopener">【ロマサガRS】AJ上位互換リラ！神速６人まとめて性能確認★【ロマンシングサガリユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=tWCj1-6sJvQ" target="_blank" rel="noopener">【ロマサガRS】アセルス厄レイド2:39秒！他軸情報も求ム【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">アセルス[厄]レイドを2分39秒で撃破した戦士軸編成を解説。<br>マギアファイト陣形＋戦士/早朝/エロール/ダイライ構成。<br>カウント外しや装備要求が高く敷居はかなり高め。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>戦士軸マギアファイトで2分台の高速撃破を実現</li><li>アンビバレルショットのエクストラフォースで火力確保</li><li>リスナー情報のフェルヤーテージのムーブで幅が広がった</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>死の鎧小進化など装備要求が高く敷居がかなり高い</li><li>カウンターを1回でも外すと失敗する不安定さ</li><li>2時間検証を要するほど攻略難度が高い</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">アセルス[厄]レイド</span><span class="topic">2分39秒</span><span class="topic">戦士軸</span><span class="topic">マギアファイト</span><span class="topic">エクストラフォース</span><span class="topic">他軸募集</span></div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=wHTLO_sn-yw" target="_blank" rel="noopener">【ロマサガRS】リラ検定合格者一覧！＆バトルしながら性能解説【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">リラの特訓の成果(7行動1回で永続発動)を実戦解説。<br>リスナーから7行動達成キャラ一覧を募って検証。<br>ダイダイやダリオも併用し強編成を模索中。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>リラの特訓の成果は攻撃2.5倍相当で倍率が高め</li><li>ダイダイは一発一発のダメージがそこそこ出て強い</li><li>ダリオは俺参上モードが削り性能エグく強力</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>リラは7行動達成スタイルが限られ敷居が高く評価が割れる</li><li>強編成を組むのに何度も全滅するほど難しい</li><li>仕上げても実際の強さはほどほどに留まる</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">リラ性能解説</span><span class="topic">特訓の成果</span><span class="topic">7行動達成キャラ</span><span class="topic">ダイダイ</span><span class="topic">ダリオ覚醒</span><span class="topic">螺旋回廊</span></div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=1ETzyhRUi48" target="_blank" rel="noopener">【ロマサガRS】裏技（工夫）＆最強装備で白薔薇レイドを2:18秒で粉砕【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">白薔薇レイドをリスナーの工夫で2分18秒に短縮<br>ゼノン主軸にポイズンアドレナリンで瀕死即変身<br>死の鎧進化やエスパードロペアで火力を最大化</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>リスナーとの協力で2分18秒まで短縮成功</li><li>エスパードロペアを現状最強武器と高評価</li><li>ゼノンのアタッカー火力が非常に高い</li><li>死の鎧は進化させる価値あり</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>端末が重くローディングでタイムが遅くなりがち</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">白薔薇レイド</span><span class="topic">2:18秒編成</span><span class="topic">ゼノン火力</span><span class="topic">ポイズンアドレナリン</span><span class="topic">死の鎧進化</span><span class="topic">エスパードロペア</span></div>
+</div>
+
+<div class="video" data-channel="もんでる">
+  <div>
+    <span class="video-channel">もんでる</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=0rrit1PzMrw" target="_blank" rel="noopener">【ロマサガRS】祝！「8周年記念 厄淵 第2弾」開催！ガチャする</a></h3>
+  </div>
+  <div class="video-summary">8周年記念 厄淵第2弾ダブルガチャを引きつつ新キャラを雑談考察。<br>ダリオは10回被弾で覚醒する俺の番モードが強いが条件がきつい。<br>配信後半は高知県トークや時事ニュースへ脱線。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>ダリオは俺の番モードのリヒートクーゲル24ヒットが強い</li><li>代々は癒し回復＋エクストラフォースで防御寄りに使える</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>像は人権と噂だが強い印象が見えてこない</li><li>ダリオは10回被弾が覚醒条件できつく使いにくい</li><li>目覚めカウントなど説明が分かりづらい</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年厄淵第2弾</span><span class="topic">ダブルガチャ</span><span class="topic">ダリオ覚醒</span><span class="topic">代々</span><span class="topic">リラ</span><span class="topic">雑談配信</span></div>
+</div>
+
+<div class="video" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=AGxhlGswjT4" target="_blank" rel="noopener">【ロマサガRS】超注目キャラがいると噂される８周年当日ガチャ！まずは鬼八【厄】編性能チェック</a></h3>
+  </div>
+  <div class="video-summary">8周年当日ダブルガチャ鬼八[厄]編の性能チェック。<br>ダリオは私状態→俺の番で晩成アタッカー化、7行動47ヒット。<br>ただ覚醒に10回被弾が必要で移行は難しい。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>ダリオは俺の番状態なら7行動47ヒットでかなり強力</li><li>私状態でも防御・HP・BB・状態異常耐性のサポートが手厚い</li><li>毎ターン確定OD＋攻撃的追撃で火力重視に切り替わる</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>ダリオは目覚めカウント10=10回被弾が必要で俺の番へ移行しづらい</li><li>ステルス付きで被弾を稼げず単体攻撃も飛んでこず扱いが難しい</li><li>晩成型で移行前にバトルが終わると持ち味を出せない</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年当日ガチャ</span><span class="topic">鬼八[厄]編</span><span class="topic">ダリオ/グラナダ</span><span class="topic">私状態/俺の番</span><span class="topic">代々</span><span class="topic">杖サポーター</span></div>
+</div>
+
+<div class="video" data-channel="ジュラのサガちゃんねる">
+  <div>
+    <span class="video-channel">ジュラのサガちゃんねる</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Uq2xhvls-bg" target="_blank" rel="noopener">【ロマサガRS】Romancing祭「鬼八[厄] 編」スタイル考察＆性能チェック【ロマンシング サガ リユニバース】</a></h3>
+  </div>
+  <div class="video-summary">Romancing祭 鬼八[厄]編の鬼八・ダリオ・ダイダイを考察＆ランク付け。<br>鬼八はB+、ダリオはB、ダイダイはA-と評価。<br>急いで引く必要はなく今後のラインナップ次第と結論。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>鬼八は全体51ヒットの凸雷陰アタッカーで弓が手薄なら価値大</li><li>ダイダイは偶数ターン高火力＋被ダメ94%軽減でA-評価</li><li>ダイダイは回復で味方火力を伸ばすサポートも持つ</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>鬼八はサポート・被ダメ軽減が皆無で全体攻撃持ち相手に弱い</li><li>ダリオは10回被弾しないと本領発揮せず汎用性が低い</li><li>ダリオは杖枠が困らない現環境で優先度は低め</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">鬼八[厄]編考察</span><span class="topic">ランク付け</span><span class="topic">鬼八B+</span><span class="topic">ダリオB</span><span class="topic">ダイダイA-</span><span class="topic">弓アタッカー</span></div>
+</div>
+
+<div class="video" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=fGtABwRvpQM" target="_blank" rel="noopener">【ロマサガRS】「BP溢れ」サブアタッカーシィレイ&amp;「軽減97%」攻防値のカナメダイ・ダイ!!50連撃で更なる進化　#ロマサガRS</a></h3>
+  </div>
+  <div class="video-summary">8周年スタイル2体の性能考察動画。<br>シィレイは総合B・BPサポ役、ダイダイは高難度SS/総合A。<br>ただ両者とも立ち上がりが遅く実戦での出番は限定的。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>ダイダイは高難度安定SS・50ヒットの火力が強力</li><li>ダイダイは副属性97%の鉄壁で回復エクストラ盛りも優秀</li><li>シィレイは最大BP+10永続など自己完結したBPサポート</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>シィレイは総合Bでプラチナ以下の性能</li><li>ダイダイは完成形が遅く耐久が刺さる場面がなく埋もれがち</li><li>数値が高くても使い所がないスタイルは活躍しづらい</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年スタイル評価</span><span class="topic">シィレイ</span><span class="topic">ダイダイ</span><span class="topic">BPサポート</span><span class="topic">50ヒット</span><span class="topic">制圧戦</span></div>
+</div>
+
+<div class="video" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=xmPMOWniej0" target="_blank" rel="noopener">【ロマサガRS】「真っ当進化」EX2.5倍軸リラの新たな縛り編成&amp;全体攻撃弓「51連打」に武器種変更鬼八の真価とは!?8周年第2弾周年当日ガチャ　#ロマサガRS</a></h3>
+  </div>
+  <div class="video-summary">周年当日ダブルガチャのリラ・鬼八[厄]を性能考察。<br>リラは総合A・攻サポ強いが7行動縛りで使われにくい。<br>鬼八は全体弓に変更も総合Cでギミック達成が困難。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>リラは特攻SS・エクストラ単体4倍のアタッカーとして強力</li><li>リラの味方全体エクストラ2.5倍・火力バフは十分強い</li><li>鬼八は補助1駆使なら平均39ヒット全体攻撃でなかなか強力</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>リラは7行動達成スタイルが限られ縛り編成は結局使われない</li><li>鬼八は全体攻撃にナーフされエクストラ値も低く強くない</li><li>鬼八は脳だめ継続が困難で鬼や蓄積が4ターンに1回のみ</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">周年当日ガチャ</span><span class="topic">リラ[厄]</span><span class="topic">鬼八[厄]</span><span class="topic">EX2.5倍</span><span class="topic">全体攻撃弓</span><span class="topic">縛り編成</span></div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=KN6-0iJ7Zms" target="_blank" rel="noopener">【ロマサガRS】アセルス厄レイド速報「ギミック解明」またしてもあのキャラ活躍!!満額3分切るぞ!!　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=XztGu1bKXgI" target="_blank" rel="noopener">【GジェネET】SSR ペイルライダー(陸戦重装仕様) 武装アニメ ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=0CreeCX7nMI" target="_blank" rel="noopener">【ロマサガRS】制圧戦アセルス[厄]1000億ダメージ 3分19秒 ※ブレ有り 全力フルオート #shorts #ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=6WNX1co0f3A" target="_blank" rel="noopener">【ロマサガRS】有償ガチャ2周目完走ってマ？？『12月6日で8周年！Romancing祭 鬼八[厄]編＆リラ編』【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+  <div class="video-summary">8周年Romancing祭 鬼八[厄]編・リラ編の有償ガチャ配信。<br>偏りが激しく初めて有償2周目まで突入する展開。<br>最終的に6体中5体、お目当ては全員確保。</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>鬼八編は20連で神引きでき有償ジュエルを節約できた</li><li>2周目は有償ジュエルが値引きされ回しやすい</li><li>お目当てキャラは最終的に全員引けた</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>すり抜けなしでも偏りだけで結果がひどくSSが出ない</li><li>演出が弱く確定枠でも安心感が全くない</li><li>ダリオは人格チェンジが面倒で前回もあまり使わなかった</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">8周年ガチャ</span><span class="topic">鬼八[厄]編</span><span class="topic">リラ編</span><span class="topic">有償ジュエル</span><span class="topic">2周目完走</span><span class="topic">ダブルガチャ</span></div>
+</div>
+
+<div class="x-card" data-channel="X (Twitter)">
+  <div><span class="x-badge">X (Twitter) ・ 123ツイート集約</span></div>
+  <h3>その日のXハイライト</h3>
+  <div class="x-summary">本日12/6でロマサガRSが8周年当日を迎え祝福一色<br>制圧戦レイド「白薔薇姫[厄]」の周回編成・タイム短縮報告が活発<br>本日昼の8周年記念ガチャ「鬼八[厄]」「リラ」に期待集まる</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素（X）</div><ul><li>8周年を迎えた喜びと「生涯最後のソシャゲ」「10年20年続いて」という長期愛・運営への感謝が一日中あふれる</li><li>公式の8周年記念お祝いイラストが好評(「イラスト最高、すぐ保存した」)</li><li>レイド「白薔薇姫[厄]」の周回編成とタイム短縮が盛んに共有され助け合いの空気</li><li>幻闘場の自動編成機能が好評で、推しや神々の編成が組めてニヤつくという声</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素（X）</div><ul><li>63連ガチャで即戦力・新規が引けない/すり抜けの不安の声が前日から継続</li><li>白薔薇厄レイドが回しにくい・遅い、特定キャラ必須で編成の敷居が高いという声</li><li>全体技特化キャラはコスパが悪く性能が微妙になりがちという今後への懸念</li><li>幻闘場の練磨石は月1回しか交換できない点の注意喚起(見落とし注意)</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">本日12/6(日)でロマサガRSが8周年当日を迎え、お祝い投稿が一日中あふれる</span><span class="topic">公式(@romasaga_rs)が髙橋紗梨(SQEX)さんによる八歌仙&amp;ちあきの8周年記念お祝いイラストを公開し感謝を表明</span><span class="topic">制圧戦の現レイド「白薔薇姫[厄](厄白薔薇)」の周回編成・満額1000億ダメージ報告が活発、タイムは2:18〜4分台</span><span class="topic">白薔薇厄はホンスワン・ミスティ・ゼノン・A.J・聖王などが主力、継承技やゲントー武器最終進化の工夫報告</span><span class="topic">記憶再戦(厄コーディ/黒薔薇厄)を並行してセットする人が多数</span><span class="topic">幻闘場の自動編成機能が引き続き好評(神々編成・推し編成が組めると好評)</span><span class="topic">本日お昼(12時/12:30)からの8周年記念ガチャ「鬼八[厄]」「リラ」に期待集中、明日7日に捕獲予定の声も</span><span class="topic">8周年の勢いでフレンドコード募集(RSFRC〜)投稿が多数、Pによる募集リポストにも反応</span><span class="topic">ログイン継続日数・ジュエル配布(約30日分・周年配布)や当時の古いスクショ・リセマラ思い出の投稿</span></div>
+  <div class="hot"><div class="hot-label">注目ツイート TOP3</div>
+<div class="tweet">
+  <div class="author">@romasaga_rs</div>
+  <div>本日は、髙橋紗梨（SQEX）さんによる八歌仙たち&amp;ちあきのお祝いイラストです🎨<br><br>本日12/6(日)、<br>皆さまの応援のおかげで『#ロマサガRS』は8周年を迎えました🎂🎉<br><br>ロマサガRSをプレイしたことのある皆さま、関係者の皆さま、本当にありがとうございます！<br><br>#ロマサガRS祝8周年</div>
+  <div class="stats">♥576 ↻174 💬1 ・ <a href="https://x.com/romasaga_rs/status/2129335004035711225" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@Chimo_taro</div>
+  <div>今年もYouTube活動を続けながら、無事誕生日を迎えられました☺️<br>ロマサガRS、FF5もおめでとうございます🎉配信大幅に減っていてごめんなさい💦<br>これからも皆さんと楽しい時間を過ごしていけたら嬉しいです♫<br>いつもありがとうございます🐈️</div>
+  <div class="stats">♥80 ↻2 💬15 ・ <a href="https://x.com/Chimo_taro/status/2129349820364320834" target="_blank" rel="noopener">原文</a></div>
+</div>
+<div class="tweet">
+  <div class="author">@axsnet30</div>
+  <div>#ロマサガ出張部<br><br>ロマサガRS 8周年おめでとうございます㊗️<br><br>8周年当日は日曜なのに始発でGO🚅<br><br>とは言えお仕事は明日で今日は私用です😊<br>まずはモーニングをね🙄<br><br>皆さん8周年を盛り上げて行きましょう💪<br><br>#ロマサガRS<br>#ロマサガRS祝8周年<br>#ロマサガRS勢と繋がりたい</div>
+  <div class="stats">♥65 ↻0 💬0 ・ <a href="https://x.com/axsnet30/status/2129329309366223077" target="_blank" rel="noopener">原文</a></div>
+</div></div>
+</div>
+</section>
+<section class="date-section"><h2>2026-12-05<span class="day-count">22本</span></h2>
+<div class="video pending" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=irTui5GRIRg" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-にんげんおとこ[厄]- 2分3秒編成!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="RS 周回チャンネル">
+  <div>
+    <span class="video-channel">RS 周回チャンネル</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=Svcp6VFFXiE" target="_blank" rel="noopener">【ロマサガRS】8周年 制圧戦レイド-にんげんおとこ[厄]- 2分3秒編成＆2分7秒編成の詳細解説!!【ロマンシング サガ リ・ユニバース】</a></h3>
+  </div>
+  <div class="video-summary">人間男厄レイドの2分3秒&amp;2分7秒編成を解説<br>弱点は斬、継承や技設定を細かく紹介<br>満額報酬10億狙いの編成と装備を提示</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>ヴィクトール・キハチ・人間男の順で攻撃するとダメージ期待値が大きい</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><div class="empty-note">特になし</div></div>
+  </div>
+  <div class="topics"><span class="topic">人間男厄レイド</span><span class="topic">2分3秒編成</span><span class="topic">2分7秒編成</span><span class="topic">継承・技設定</span><span class="topic">装備解説</span><span class="topic">満額10億</span></div>
+</div>
+
+<div class="video pending" data-channel="tyamu">
+  <div>
+    <span class="video-channel">tyamu</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=63Oql3MdVx4" target="_blank" rel="noopener">【ロマサガrs】白薔薇レイド〜3:13〜1000億ダメージ編成</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=XOoQ6ywCiXI" target="_blank" rel="noopener">【ロマサガRS】幻闘場木の神霊制覇を目指す！～ライブ配信/声あり～</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="あっきゃんGAMES">
+  <div>
+    <span class="video-channel">あっきゃんGAMES</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=8K_YxFPdTNU" target="_blank" rel="noopener">【ロマサガRS】突編成の満額パーティー2編成紹介！制圧戦白薔薇姫厄1000億オート編成紹介！</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=vbr99qqrDRA" target="_blank" rel="noopener">【信長の野望出陣】北斗の拳コラボ　共闘やろう！　Interesting games from Japan【初見さん大歓迎】</a></h3>
+  </div>
+  <div class="video-summary">北斗の拳コラボ共闘をリスナーと生配信プレイ<br>トキ加入で編成が安定、ラオウは火力が厳しめ<br>上位は伊達政宗凸編成が強く登録者5000人達成</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>トキ取得で編成が良くなり10位以内をキープ</li><li>30連で900武将取れるのが良い</li><li>伊達政宗(凸)編成が上位で非常に強い</li><li>みんなと共闘するのが楽しい</li><li>北斗キャラは強すぎずバランスは崩れなさそう</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>ラオウは火力が出ず感戦が厳しく落ちやすい</li><li>ソロより順位が上がりにくい(周りが強い)</li><li>剣士郎は火力が軽く出ないとの声</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">共闘ライブ</span><span class="topic">ジャギ戦</span><span class="topic">トキ加入</span><span class="topic">伊達政宗凸</span><span class="topic">季節キャラ比較</span><span class="topic">登録者5000人</span></div>
+</div>
+
+<div class="video pending" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=er91r8jS_2g" target="_blank" rel="noopener">【信長の野望出陣】北斗の拳コラボ　共闘やろう！　Interesting games from Japan【初見さん大歓迎】</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="あんずもん">
+  <div>
+    <span class="video-channel">あんずもん</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=icEO_sGBpu0" target="_blank" rel="noopener">【信長の野望出陣】１年目プレイヤーが語る　北斗の拳コラボ　正直どう思った？</a></h3>
+  </div>
+  <div class="video-summary">信長の野望出陣×北斗の拳コラボを1年目視点で評価<br>共闘でラオウ等入手でき制圧戦・天下争覇に活躍<br>お家が北斗で組みづらく世界観の崩れを懸念</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>ログインでラオウ入手、1部隊すぐ組める</li><li>ケンシロウ(小姓)が超高火力で強い</li><li>30連で900武将確定でガチャの得点が高い</li><li>制圧戦・天下争覇で常に1部隊確保でき1年目に助かる</li><li>共闘が普通に楽しくコラボは悪くない</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>お家が北斗の拳で他武将と組めず連携率が落ちる</li><li>北斗キャラの特性は北斗染め前提で汎用性が低い</li><li>インフレで強化版が来ると使わなくなる懸念</li><li>季節キャラより火力が低い(研修が一番低い声)</li><li>世界観が壊れないか心配</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">北斗の拳コラボ</span><span class="topic">共闘ジャギ戦</span><span class="topic">ガチャ30連/50連</span><span class="topic">ケンシロウ(小姓)</span><span class="topic">制圧戦/天下争覇</span><span class="topic">編成の組みづらさ</span></div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=TKg2nrfzLDg" target="_blank" rel="noopener">【ロマサガRS】最新レイドTier表！いったんここで振り返るべし【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">最新レイドで使うキャラをSSS〜Bでティア評価<br>最高位は暦とエロール、置物フォルネウス等がSS<br>8周年キハチ・リラ実装前の振り返りと所感</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>暦は取った人がわかる圧倒的な自己バフ火力</li><li>エロールは常時採用級で1手で済み優秀</li><li>フォルネウス・ポロカノンは置物として常設級</li><li>キハチ・アセルス・バサールがレイドで刺さる</li><li>アウナスは殴るだけで終わる設計で偉い</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>瀕死編成はエロールの回復もあり使用機会が減少</li><li>モンドはもっさりしてレイド向きでない</li><li>聖王は最速編成に入りにくい</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">レイドTier表</span><span class="topic">暦SSS</span><span class="topic">エロールSSS</span><span class="topic">フォルネウス/ポロカノン</span><span class="topic">キハチ/アセルス</span><span class="topic">8周年新キャラ</span></div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=5oxoKg5sngQ" target="_blank" rel="noopener">【ロマサガRS】白薔薇姫レイド！2:30秒台検証しながら【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">白薔薇姫レイドの2分30秒台編成を速報検証<br>死の鎧前提の瀕死パでゼノン主軸に2:36秒<br>代替編成を試すも伸びず改善は視聴者に募集</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>死の鎧は進化させる価値ありかなり使える</li><li>ゼノンのダメージが安定して完走する</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>特段早くはなく2:36秒で悔しい出来</li><li>フォルネウス等の代替編成は火力が伸びず不正解</li><li>暦は2連続術ダメで使いにくい</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">白薔薇姫レイド</span><span class="topic">2:30秒台</span><span class="topic">死の鎧</span><span class="topic">瀕死パ</span><span class="topic">編成検証</span></div>
+</div>
+
+<div class="video" data-channel="つむつむちゃんねる●ゲーム考察専門">
+  <div>
+    <span class="video-channel">つむつむちゃんねる●ゲーム考察専門</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=c7a7j27n2pA" target="_blank" rel="noopener">【ロマサガRS】衝撃のこよみ熱限定PT！！一気に頭角を現したキャラ達がやばい【ロマンシングサガリユニバース】</a></h3>
+  </div>
+  <div class="video-summary">リクエスト多数のこよみ熱限定パを螺旋で実演<br>ファイアブリンガー主軸にエクストラフォース循環<br>こよみが想像以上に強く防御・回復も優秀</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>こよみは文字で見るより相当強く両民状態を継続</li><li>こよみの耐久・HP回復があり安定する</li><li>ブルーが若チ点でエクストラフォースを稼ぎ火力爆発</li><li>アウナスは殴るだけで優秀</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>ファイアブリンガーはアビリティは強いが他が弱め</li><li>アンチスペル/アンチアーツで事故りやすい</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">こよみ熱限定PT</span><span class="topic">ファイアブリンガー</span><span class="topic">熱属性編成</span><span class="topic">螺旋620</span><span class="topic">エクストラフォース</span><span class="topic">ブルー火力</span></div>
+</div>
+
+<div class="video" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=9cNsSfARDCQ" target="_blank" rel="noopener">【ロマサガRS】これみんな使ってる？新プラチナ限定のホンスワンが強過ぎた！</a></h3>
+  </div>
+  <div class="video-summary">新プラチナ限定ホンスワンが配布級で破格に強い<br>毎ターン30ヒット・EF循環で弓の幻闘場で無双<br>ガチャ限リズに匹敵する火力で配布として破格</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>ホンスワンは配布級なのにガチャ限リズに匹敵</li><li>毎ターン30ヒットを制限なく撃てる</li><li>エクストラフォース約2.75倍と火力が高い</li><li>幻闘場は全弱点扱いで土単属性でも関係なく活躍</li><li>最近は弦やレイモン等エース級配布が増えている</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>攻撃属性が土単のみでガチャ限より汎用性は劣る</li><li>それ以外の付加要素は特にない</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">ホンスワン</span><span class="topic">プラチナ限定/実質配布</span><span class="topic">弓アタッカー</span><span class="topic">30ヒット</span><span class="topic">幻闘場</span><span class="topic">リズ比較</span></div>
+</div>
+
+<div class="video" data-channel="サンゾーGAMES">
+  <div>
+    <span class="video-channel">サンゾーGAMES</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=gjr2A0hd2qM" target="_blank" rel="noopener">【ロマサガRS】間違えると後悔案件！超絶貴重な追憶の幻闘場武器のおすすめ錬磨を大紹介</a></h3>
+  </div>
+  <div class="video-summary">8周年で解放の関門・追憶武器の錬磨おすすめ解説<br>追憶素材は月上限ありで毎月交換と妥協が必須<br>当たりは依存ステータス系と間接攻撃(銃弓杖)</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>関門武器は周回すれば素材取り放題で鍛えやすい</li><li>依存ステータス(腕力/器用さ/知力)が最も汎用高い当たり</li><li>銃・弓・杖は間接攻撃が同格の大当たり</li><li>体術体数など体数系は味方全体を強化でき有用</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>追憶武器の錬磨素材は月3万個(300個)上限で貴重</li><li>数値厳選や推し専用の付与は素材を浪費し後悔案件</li><li>毎月の交換を忘れると他プレイヤーに置いていかれる</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">武器錬磨</span><span class="topic">追憶の幻闘場武器</span><span class="topic">関門武器</span><span class="topic">依存ステータス</span><span class="topic">間接攻撃</span><span class="topic">体数系</span></div>
+</div>
+
+<div class="video pending" data-channel="ジュラのサガちゃんねる">
+  <div>
+    <span class="video-channel">ジュラのサガちゃんねる</span>
+    <span class="pending-badge">字幕取得待ち（IPブロック中）</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=1rnxGiVtS4U" target="_blank" rel="noopener">【ロマサガRS】祝！8周年ガチャを考察する配信【生配信】</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="タマゴローRS">
+  <div>
+    <span class="video-channel">タマゴローRS</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=6anvQYctFCg" target="_blank" rel="noopener">【ロマサガRS】白薔薇姫レイド「ゼノン10億」3分切れる!!※速報につき簡易版　#ロマサガRS</a></h3>
+  </div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=bTX1YYpNjCc" target="_blank" rel="noopener">Gジェネやりながら雑談</a></h3>
+  </div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=4q14BmIlLP8" target="_blank" rel="noopener">【GジェネET】SSR ペイルライダー(ヴィンセント・グライスナー機) 武装アニメ ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+  <div class="video-summary">GジェネET SSRペイルライダーの武装アニメ紹介<br>ヴィンセント・グライスナー機の攻撃演出ショート<br>セリフ入りの短尺アクション映像</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><div class="empty-note">特になし</div></div>
+    <div class="neg"><div class="label">ネガ要素</div><div class="empty-note">特になし</div></div>
+  </div>
+  <div class="topics"><span class="topic">ペイルライダー</span><span class="topic">武装アニメ</span><span class="topic">SSR</span><span class="topic">ショート動画</span></div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=GsFj690fuy0" target="_blank" rel="noopener">【GジェネET】ショート版 トーリスリッター追いガシャ90連するぞ！#1 ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+  <div class="video-summary">GジェネET トーリスリッター追いガシャ90連#1<br>演出が来ず調子が悪く目当てが出ない展開<br>半分回してもリッター未排出で仕切り直し</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>SSRユニット自体は結構出ている</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>演出が来ず目当てが全く出ない渋い引き</li><li>半分回してもトーリスリッター未排出</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">トーリスリッター追いガシャ</span><span class="topic">90連</span><span class="topic">ガチャ渋い</span><span class="topic">昇格演出</span></div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=WRbaY_KMnhk" target="_blank" rel="noopener">【GジェネET】ショート版 トーリスリッター追いガシャ90連するぞ！#2 ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+  <div class="video-summary">GジェネET 追いガシャ90連#2で後半巻き返し<br>ミッシングリンクUR初ゲットやハマーン様入手<br>土壇場でリッター引き限定2枚抜き・2凸達成</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>ミッシングリンクのURを初ゲット</li><li>ハマーン様も付いてきた</li><li>土壇場で巻き返し限定2枚抜き・2凸達成</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>1体だけの時間が長く渋い引きだった</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">追いガシャ90連</span><span class="topic">ミッシングリンクUR</span><span class="topic">ハマーン</span><span class="topic">キュベレー</span><span class="topic">限定2凸</span></div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=C_HArB-B230" target="_blank" rel="noopener">【GジェネET】ショート版 迷ったけどトーリスリッター100連回すわ！#1 ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+  <div class="video-summary">GジェネET トーリスリッター100連ガチャ挑戦#1<br>サポーターやアムロが出つつクイーンマンサ入手<br>クイーンマンサは工場耐久型として強そうと評価</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>クイーンマンサが恒常の耐久型として強そう</li><li>サポーター枠がよく排出された</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>限定耐久は性能的に出すのが難しそう</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">トーリスリッター100連</span><span class="topic">ガチャ</span><span class="topic">クイーンマンサ</span><span class="topic">サポーター枠</span><span class="topic">アムロ</span></div>
+</div>
+
+<div class="video" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=iJyrDT90M9w" target="_blank" rel="noopener">【GジェネET】ショート版 迷ったけどトーリスリッター100連回すわ！#2 ＃Shorts ＃ジージェネエターナル</a></h3>
+  </div>
+  <div class="video-summary">GジェネET トーリスリッター100連#2の後半<br>クイーンマンサ1凸、確定枠でリッター入手<br>回収型エアリアルやダリルバルデは引けず</div>
+  <div class="pos-neg-grid">
+    <div class="pos"><div class="label">ポジ要素</div><ul><li>確定枠でトーリスリッター入手</li><li>クイーンマンサ1凸達成、新SSRも出て助かる</li></ul></div>
+    <div class="neg"><div class="label">ネガ要素</div><ul><li>回収型エアリアルやダリルバルデは引けなかった</li></ul></div>
+  </div>
+  <div class="topics"><span class="topic">トーリスリッター100連</span><span class="topic">確定枠</span><span class="topic">クイーンマンサ1凸</span><span class="topic">昇格演出</span></div>
+</div>
+
+<div class="video pending" data-channel="明星ch">
+  <div>
+    <span class="video-channel">明星ch</span>
+    <span class="pending-badge">字幕なし・未要約</span>
+  </div>
+  <div class="video-head">
+    <h3 class="video-title"><a href="https://www.youtube.com/watch?v=GB5kYOhU3Ak" target="_blank" rel="noopener">【ロマサガRS】制圧戦 白薔薇[厄] 1000億ダメージ 2分59秒 全力フルオート #ロマンシングサガリ・ユニバース ＃Shorts</a></h3>
+  </div>
+</div>
+</section>
+</main>
+<footer>generated by youtube-summary</footer>
+<script>
+function getActiveChannels() {
+  return new Set(
+    Array.from(document.querySelectorAll('.chip.active'))
+      .map(c => c.dataset.channel)
+  );
+}
+function applyFilter() {
+  const active = getActiveChannels();
+  // 各動画の表示/非表示
+  document.querySelectorAll('.video').forEach(v => {
+    const ch = v.dataset.channel;
+    v.classList.toggle('hidden', !active.has(ch));
+  });
+  // Xカードの表示/非表示
+  document.querySelectorAll('.x-card').forEach(v => {
+    const ch = v.dataset.channel;
+    v.classList.toggle('hidden', !active.has(ch));
+  });
+  // 日付セクションは、コンテンツが0なら非表示
+  document.querySelectorAll('.date-section').forEach(s => {
+    const visible = s.querySelectorAll('.video:not(.hidden), .x-card:not(.hidden)').length;
+    s.classList.toggle('hidden', visible === 0);
+  });
+  updateStats();
+}
+function updateStats() {
+  const totalCh = document.querySelectorAll('.chip').length;
+  const activeCh = document.querySelectorAll('.chip.active').length;
+  const visibleVideos = document.querySelectorAll('.video:not(.hidden)').length;
+  const visibleX = document.querySelectorAll('.x-card:not(.hidden)').length;
+  const visibleDays = document.querySelectorAll('.date-section:not(.hidden)').length;
+  document.getElementById('visibleStats').textContent =
+    `（${activeCh}/${totalCh} 選択中、動画${visibleVideos}本／X${visibleX}日／合計${visibleDays}日）`;
+}
+function toggleChannel(chip) {
+  chip.classList.toggle('active');
+  applyFilter();
+}
+function setAll(on) {
+  document.querySelectorAll('.chip').forEach(c => c.classList.toggle('active', on));
+  applyFilter();
+}
+document.querySelectorAll('.chip').forEach(c => {
+  c.addEventListener('click', () => toggleChannel(c));
+});
+updateStats();
+</script>
+</body>
+</html>
