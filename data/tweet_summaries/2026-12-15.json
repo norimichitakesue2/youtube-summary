@@ -95,5 +95,49 @@
       "replies": 1
     }
   ],
-  "summarized_at": "2026-12-15T01:35:20Z"
+  "summarized_at": "2026-12-15T01:35:20Z",
+  "evaluations": [
+    {
+      "name": "魂アビ・エクストラフォース",
+      "category": "event",
+      "stance": "positive",
+      "note": "EXF一致の閃き報告が相次ぎ盛り上がり",
+      "mentions": 10
+    },
+    {
+      "name": "サ・ガ発売日記念ログボ（公式）",
+      "category": "event",
+      "stance": "positive",
+      "note": "公式：サ・ガ2秘宝伝説 発売日記念ログボ",
+      "mentions": 2
+    },
+    {
+      "name": "セルマ",
+      "category": "character",
+      "stance": "mixed",
+      "note": "狙い継続だがジュエル枯渇のぼやきも",
+      "mentions": 4
+    },
+    {
+      "name": "8周年記念ガチャ",
+      "category": "event",
+      "stance": "mixed",
+      "note": "💎使い切り・大爆死のぼやきが散見",
+      "mentions": 6
+    },
+    {
+      "name": "おはガチャ（朝ガチャ）",
+      "category": "event",
+      "stance": "positive",
+      "note": "ウィル等のお迎え報告",
+      "mentions": 3
+    },
+    {
+      "name": "こよみ",
+      "category": "character",
+      "stance": "positive",
+      "note": "推し運用で満額クリアの満足報告",
+      "mentions": 4
+    }
+  ]
 }

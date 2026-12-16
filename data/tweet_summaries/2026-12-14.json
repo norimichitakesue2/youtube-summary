@@ -94,5 +94,49 @@
       "replies": 1
     }
   ],
-  "summarized_at": "2026-12-14T11:54:18Z"
+  "summarized_at": "2026-12-14T11:54:18Z",
+  "evaluations": [
+    {
+      "name": "サ・ガ発売日記念ログボ（公式）",
+      "category": "event",
+      "stance": "positive",
+      "note": "Sa・Ga2/Sa・Ga3完結編の発売記念ログボ＆お祝いイラスト・書が続々",
+      "mentions": 4
+    },
+    {
+      "name": "8周年記念ガチャ",
+      "category": "event",
+      "stance": "mixed",
+      "note": "盛り上がりは続くが爆死・ジュエル消費のぼやきも",
+      "mentions": 14
+    },
+    {
+      "name": "こよみ",
+      "category": "character",
+      "stance": "positive",
+      "note": "運用・閃き報告",
+      "mentions": 5
+    },
+    {
+      "name": "桔花",
+      "category": "character",
+      "stance": "positive",
+      "note": "運用・評価の声",
+      "mentions": 5
+    },
+    {
+      "name": "井戸（ランキング戦）",
+      "category": "event",
+      "stance": "neutral",
+      "note": "メタルカイザー等で週間順位を競う声",
+      "mentions": 28
+    },
+    {
+      "name": "セルマ",
+      "category": "character",
+      "stance": "neutral",
+      "note": "引き続き狙い対象として話題",
+      "mentions": 3
+    }
+  ]
 }
