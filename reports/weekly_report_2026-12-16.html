@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>YouTube要約レポート 2026-12-10 〜 2026-12-16</title>
+<title>ロマサガRS 動向レポート（YouTube + X） 2026-12-10 〜 2026-12-16</title>
 <style>
   :root {
     --bg: #0f172a;
@@ -28,8 +28,9 @@
     background: linear-gradient(135deg, #1e3a8a 0%, #312e81 100%);
     border-bottom: 1px solid #334155;
   }
-  header h1 { margin: 0 0 8px; font-size: 28px; }
-  header .meta { color: #cbd5e1; font-size: 14px; }
+  header h1 { margin: 0 0 4px; font-size: 28px; }
+  header .sub { color: #dbeafe; font-size: 14px; margin-bottom: 8px; }
+  header .meta { color: #cbd5e1; font-size: 13px; }
   main { padding: 32px 48px; max-width: 1200px; margin: 0 auto; }
   .summary-stats {
     display: flex;
@@ -291,6 +292,46 @@
     font-size: 12px;
     margin-left: 8px;
   }
+  /* --- 評価ボード --- */
+  .eval-board {
+    background: linear-gradient(180deg, #172036 0%, #1e293b 100%);
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 28px;
+  }
+  .eval-board-head {
+    display: flex; align-items: baseline; gap: 12px;
+    flex-wrap: wrap; margin-bottom: 16px;
+  }
+  .eval-board-title { font-size: 18px; font-weight: 700; color: #f8fafc; }
+  .eval-board-sub { font-size: 12px; color: var(--muted); }
+  .eval-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 760px) { .eval-cols { grid-template-columns: 1fr; } }
+  .eval-col-title {
+    font-size: 13px; font-weight: 700; color: var(--accent);
+    margin-bottom: 10px; letter-spacing: .03em;
+    border-bottom: 1px solid #334155; padding-bottom: 6px;
+  }
+  .eval-col-count { color: var(--muted); font-weight: 400; font-size: 12px; margin-left: 4px; }
+  .eval-item {
+    background: var(--panel-2); border-radius: 8px;
+    padding: 10px 14px; margin-bottom: 8px;
+    border-left: 3px solid var(--muted);
+  }
+  .eval-item.stance-pos { border-left-color: var(--pos); }
+  .eval-item.stance-neg { border-left-color: var(--neg); }
+  .eval-item.stance-mixed { border-left-color: var(--topic); }
+  .eval-item.stance-neutral { border-left-color: var(--accent); }
+  .eval-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .eval-name { font-size: 15px; font-weight: 600; color: var(--text); }
+  .eval-pill { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; white-space: nowrap; }
+  .stance-pos .eval-pill { background: rgba(52,211,153,.18); color: var(--pos); }
+  .stance-neg .eval-pill { background: rgba(248,113,113,.18); color: var(--neg); }
+  .stance-mixed .eval-pill { background: rgba(251,191,36,.18); color: var(--topic); }
+  .stance-neutral .eval-pill { background: rgba(96,165,250,.18); color: var(--accent); }
+  .eval-mentions { font-size: 11px; color: var(--muted); margin-left: auto; }
+  .eval-note { font-size: 12.5px; color: #cbd5e1; margin-top: 5px; line-height: 1.5; }
   footer {
     text-align: center;
     color: var(--muted);
@@ -302,16 +343,18 @@
 </head>
 <body>
 <header>
-  <h1>YouTube要約レポート</h1>
-  <div class="meta">対象期間: 2026-12-10 〜 2026-12-16（7日間） / 生成日時: 2026-12-16 02:26</div>
+  <h1>ロマサガRS 動向レポート</h1>
+  <div class="sub">YouTube 動画要約 ＋ X（Twitter）日次サマリ の統合ビュー</div>
+  <div class="meta">対象期間: 2026-12-10 〜 2026-12-16（7日間） / 生成日時: 2026-12-16 12:30</div>
 </header>
 <main>
   <div class="summary-stats">
     <div class="stat"><div class="num">56</div><div class="label">対象動画数</div></div>
-    <div class="stat"><div class="num">11</div><div class="label">チャンネル数</div></div>
-    <div class="stat"><div class="num">160</div><div class="label">ポジ要素（合計）</div></div>
-    <div class="stat"><div class="num">131</div><div class="label">ネガ要素（合計）</div></div>
+    <div class="stat"><div class="num">11</div><div class="label">YouTuber数</div></div>
+    <div class="stat"><div class="num">582</div><div class="label">X総ツイート（期間）</div></div>
+    <div class="stat"><div class="num">11</div><div class="label">注目キャラ・イベント</div></div>
   </div>
+  <section class="eval-board"><div class="eval-board-head"><span class="eval-board-title">📊 キャラ・イベント評価ボード</span><span class="eval-board-sub">X上の反応をキャラ／イベント単位で集約（直近1日分のXサマリを集約）</span></div><div class="eval-cols"><div class="eval-col"><div class="eval-col-title">キャラ評価<span class="eval-col-count">6</span></div><div class="eval-item stance-pos"><div class="eval-head"><span class="eval-name">こよみ</span><span class="eval-pill">👍 好評</span><span class="eval-mentions">4件言及</span></div><div class="eval-note">8周年バフで自己火力・サポーター性能とも超極大＋と絶賛、確保必須の声</div></div><div class="eval-item stance-mixed"><div class="eval-head"><span class="eval-name">セルマ</span><span class="eval-pill">⚖️ 賛否</span><span class="eval-mentions">4件言及</span></div><div class="eval-note">狙い対象として人気だが、天井・すり抜けで入手に苦戦する声も</div></div><div class="eval-item stance-neutral"><div class="eval-head"><span class="eval-name">カタラズ</span><span class="eval-pill">👀 注目</span><span class="eval-mentions">3件言及</span></div><div class="eval-note">次回ガチャ予想で名前が挙がる注目株（登場時期には賛否）</div></div><div class="eval-item stance-pos"><div class="eval-head"><span class="eval-name">鬼八[厄]</span><span class="eval-pill">👍 好評</span><span class="eval-mentions">3件言及</span></div><div class="eval-note">超火力で幻闘場『木の神霊』を無傷撃破するなど頼れる戦力</div></div><div class="eval-item stance-pos"><div class="eval-head"><span class="eval-name">桔花</span><span class="eval-pill">👍 好評</span><span class="eval-mentions">2件言及</span></div><div class="eval-note">こよみに迫る超強力性能。『攻めはマグマ、守りは大地』と高評価</div></div><div class="eval-item stance-pos"><div class="eval-head"><span class="eval-name">白銀皇帝</span><span class="eval-pill">👍 好評</span><span class="eval-mentions">2件言及</span></div><div class="eval-note">朝ガチャですり抜け含みお迎え報告、嬉しい誤算の声</div></div></div><div class="eval-col"><div class="eval-col-title">イベント評価<span class="eval-col-count">5</span></div><div class="eval-item stance-mixed"><div class="eval-head"><span class="eval-name">8周年記念ガチャ</span><span class="eval-pill">⚖️ 賛否</span><span class="eval-mentions">7件言及</span></div><div class="eval-note">おはガチャ等で当たり報告が多く満足度は高めだが、W天井爆死などの苦い声も</div></div><div class="eval-item stance-pos"><div class="eval-head"><span class="eval-name">おはガチャ（朝ガチャ）</span><span class="eval-pill">👍 好評</span><span class="eval-mentions">4件言及</span></div><div class="eval-note">毎朝の当たり報告が盛り上がりの中心。2枚抜き・コンプ達成の歓喜も</div></div><div class="eval-item stance-pos"><div class="eval-head"><span class="eval-name">制圧戦</span><span class="eval-pill">👍 好評</span><span class="eval-mentions">3件言及</span></div><div class="eval-note">残り1日。たまに来る周回育成の機会としてありがたいの声</div></div><div class="eval-item stance-mixed"><div class="eval-head"><span class="eval-name">幻闘場「木の神霊」</span><span class="eval-pill">⚖️ 賛否</span><span class="eval-mentions">3件言及</span></div><div class="eval-note">弓は最新リズ不在だと苦戦、ただし鬼八[厄]で突破可能との報告</div></div><div class="eval-item stance-pos"><div class="eval-head"><span class="eval-name">サ・ガ発売日記念ログボ（公式）</span><span class="eval-pill">👍 好評</span><span class="eval-mentions">2件言及</span></div><div class="eval-note">公式告知。1日1,000ジュエル配布でシリーズ発売日を記念</div></div></div></div></section>
   <div class="filter-bar" id="filterBar">
     <div class="filter-label">
       <span>表示するYouTuberを選択 <span id="visibleStats" class="visible-stats"></span></span>

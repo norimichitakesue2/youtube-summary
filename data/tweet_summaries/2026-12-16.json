@@ -85,5 +85,84 @@
       "replies": 0
     }
   ],
-  "summarized_at": "2026-12-16T02:26:29Z"
+  "summarized_at": "2026-12-16T02:26:29Z",
+  "evaluations": [
+    {
+      "name": "こよみ",
+      "category": "character",
+      "stance": "positive",
+      "note": "8周年バフで自己火力・サポーター性能とも超極大＋と絶賛、確保必須の声",
+      "mentions": 4
+    },
+    {
+      "name": "桔花",
+      "category": "character",
+      "stance": "positive",
+      "note": "こよみに迫る超強力性能。『攻めはマグマ、守りは大地』と高評価",
+      "mentions": 2
+    },
+    {
+      "name": "鬼八[厄]",
+      "category": "character",
+      "stance": "positive",
+      "note": "超火力で幻闘場『木の神霊』を無傷撃破するなど頼れる戦力",
+      "mentions": 3
+    },
+    {
+      "name": "セルマ",
+      "category": "character",
+      "stance": "mixed",
+      "note": "狙い対象として人気だが、天井・すり抜けで入手に苦戦する声も",
+      "mentions": 4
+    },
+    {
+      "name": "カタラズ",
+      "category": "character",
+      "stance": "neutral",
+      "note": "次回ガチャ予想で名前が挙がる注目株（登場時期には賛否）",
+      "mentions": 3
+    },
+    {
+      "name": "白銀皇帝",
+      "category": "character",
+      "stance": "positive",
+      "note": "朝ガチャですり抜け含みお迎え報告、嬉しい誤算の声",
+      "mentions": 2
+    },
+    {
+      "name": "8周年記念ガチャ",
+      "category": "event",
+      "stance": "mixed",
+      "note": "おはガチャ等で当たり報告が多く満足度は高めだが、W天井爆死などの苦い声も",
+      "mentions": 7
+    },
+    {
+      "name": "おはガチャ（朝ガチャ）",
+      "category": "event",
+      "stance": "positive",
+      "note": "毎朝の当たり報告が盛り上がりの中心。2枚抜き・コンプ達成の歓喜も",
+      "mentions": 4
+    },
+    {
+      "name": "制圧戦",
+      "category": "event",
+      "stance": "positive",
+      "note": "残り1日。たまに来る周回育成の機会としてありがたいの声",
+      "mentions": 3
+    },
+    {
+      "name": "幻闘場「木の神霊」",
+      "category": "event",
+      "stance": "mixed",
+      "note": "弓は最新リズ不在だと苦戦、ただし鬼八[厄]で突破可能との報告",
+      "mentions": 3
+    },
+    {
+      "name": "サ・ガ発売日記念ログボ（公式）",
+      "category": "event",
+      "stance": "positive",
+      "note": "公式告知。1日1,000ジュエル配布でシリーズ発売日を記念",
+      "mentions": 2
+    }
+  ]
 }

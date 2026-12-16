@@ -34,7 +34,7 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>YouTube要約レポート {since} 〜 {until}</title>
+<title>ロマサガRS 動向レポート（YouTube + X） {since} 〜 {until}</title>
 <style>
   :root {{
     --bg: #0f172a;
@@ -60,8 +60,9 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     background: linear-gradient(135deg, #1e3a8a 0%, #312e81 100%);
     border-bottom: 1px solid #334155;
   }}
-  header h1 {{ margin: 0 0 8px; font-size: 28px; }}
-  header .meta {{ color: #cbd5e1; font-size: 14px; }}
+  header h1 {{ margin: 0 0 4px; font-size: 28px; }}
+  header .sub {{ color: #dbeafe; font-size: 14px; margin-bottom: 8px; }}
+  header .meta {{ color: #cbd5e1; font-size: 13px; }}
   main {{ padding: 32px 48px; max-width: 1200px; margin: 0 auto; }}
   .summary-stats {{
     display: flex;
@@ -323,6 +324,46 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     font-size: 12px;
     margin-left: 8px;
   }}
+  /* --- 評価ボード --- */
+  .eval-board {{
+    background: linear-gradient(180deg, #172036 0%, #1e293b 100%);
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 28px;
+  }}
+  .eval-board-head {{
+    display: flex; align-items: baseline; gap: 12px;
+    flex-wrap: wrap; margin-bottom: 16px;
+  }}
+  .eval-board-title {{ font-size: 18px; font-weight: 700; color: #f8fafc; }}
+  .eval-board-sub {{ font-size: 12px; color: var(--muted); }}
+  .eval-cols {{ display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }}
+  @media (max-width: 760px) {{ .eval-cols {{ grid-template-columns: 1fr; }} }}
+  .eval-col-title {{
+    font-size: 13px; font-weight: 700; color: var(--accent);
+    margin-bottom: 10px; letter-spacing: .03em;
+    border-bottom: 1px solid #334155; padding-bottom: 6px;
+  }}
+  .eval-col-count {{ color: var(--muted); font-weight: 400; font-size: 12px; margin-left: 4px; }}
+  .eval-item {{
+    background: var(--panel-2); border-radius: 8px;
+    padding: 10px 14px; margin-bottom: 8px;
+    border-left: 3px solid var(--muted);
+  }}
+  .eval-item.stance-pos {{ border-left-color: var(--pos); }}
+  .eval-item.stance-neg {{ border-left-color: var(--neg); }}
+  .eval-item.stance-mixed {{ border-left-color: var(--topic); }}
+  .eval-item.stance-neutral {{ border-left-color: var(--accent); }}
+  .eval-head {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
+  .eval-name {{ font-size: 15px; font-weight: 600; color: var(--text); }}
+  .eval-pill {{ font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; white-space: nowrap; }}
+  .stance-pos .eval-pill {{ background: rgba(52,211,153,.18); color: var(--pos); }}
+  .stance-neg .eval-pill {{ background: rgba(248,113,113,.18); color: var(--neg); }}
+  .stance-mixed .eval-pill {{ background: rgba(251,191,36,.18); color: var(--topic); }}
+  .stance-neutral .eval-pill {{ background: rgba(96,165,250,.18); color: var(--accent); }}
+  .eval-mentions {{ font-size: 11px; color: var(--muted); margin-left: auto; }}
+  .eval-note {{ font-size: 12.5px; color: #cbd5e1; margin-top: 5px; line-height: 1.5; }}
   footer {{
     text-align: center;
     color: var(--muted);
@@ -334,16 +375,18 @@ HTML_TEMPLATE = """<!DOCTYPE html>
 </head>
 <body>
 <header>
-  <h1>YouTube要約レポート</h1>
+  <h1>ロマサガRS 動向レポート</h1>
+  <div class="sub">YouTube 動画要約 ＋ X（Twitter）日次サマリ の統合ビュー</div>
   <div class="meta">対象期間: {since} 〜 {until}（{ndays}日間） / 生成日時: {generated}</div>
 </header>
 <main>
   <div class="summary-stats">
     <div class="stat"><div class="num">{n_videos}</div><div class="label">対象動画数</div></div>
-    <div class="stat"><div class="num">{n_channels}</div><div class="label">チャンネル数</div></div>
-    <div class="stat"><div class="num">{n_pos}</div><div class="label">ポジ要素（合計）</div></div>
-    <div class="stat"><div class="num">{n_neg}</div><div class="label">ネガ要素（合計）</div></div>
+    <div class="stat"><div class="num">{n_channels}</div><div class="label">YouTuber数</div></div>
+    <div class="stat"><div class="num">{n_tweets_total}</div><div class="label">X総ツイート（期間）</div></div>
+    <div class="stat"><div class="num">{n_eval_items}</div><div class="label">注目キャラ・イベント</div></div>
   </div>
+  {eval_board}
   <div class="filter-bar" id="filterBar">
     <div class="filter-label">
       <span>表示するYouTuberを選択 <span id="visibleStats" class="visible-stats"></span></span>
@@ -538,6 +581,127 @@ def render_x_card(s: dict) -> str:
   {f'<div class="hot"><div class="hot-label">注目ツイート TOP{min(3,len(hot))}</div>{hot_html}</div>' if hot else ''}
 </div>
 """
+
+
+# stance -> (表示ラベル, CSSクラス接尾辞, 絵文字)
+STANCE_META = {
+    "positive": ("好評", "pos", "👍"),
+    "negative": ("不評", "neg", "👎"),
+    "mixed": ("賛否", "mixed", "⚖️"),
+    "neutral": ("注目", "neutral", "👀"),
+}
+CATEGORY_LABEL = {"character": "キャラ", "event": "イベント", "other": "その他"}
+
+
+def aggregate_evaluations(x_summaries: dict[str, dict]) -> list[dict]:
+    """各日の summary['evaluations'] を (カテゴリ, 名前) 単位で横断集計する。
+
+    evaluations の各要素スキーマ:
+        {"name", "category"(character/event/other),
+         "stance"(positive/negative/mixed/neutral), "note", "mentions"}
+    """
+    agg: dict[tuple, dict] = {}
+    # 古い日→新しい日の順で処理し、note は最新の非空を優先
+    for date in sorted(x_summaries.keys()):
+        s = x_summaries[date]
+        for ev in (s.get("evaluations") or []):
+            name = (ev.get("name") or "").strip()
+            if not name:
+                continue
+            cat = ev.get("category") or "other"
+            if cat not in CATEGORY_LABEL:
+                cat = "other"
+            stance = ev.get("stance") or "neutral"
+            note = (ev.get("note") or "").strip()
+            try:
+                mentions = int(ev.get("mentions") or 0)
+            except (TypeError, ValueError):
+                mentions = 0
+            key = (cat, name)
+            a = agg.get(key)
+            if a is None:
+                a = {"name": name, "category": cat, "stances": set(),
+                     "mentions": 0, "note": "", "days": 0}
+                agg[key] = a
+            a["stances"].add(stance)
+            a["mentions"] += mentions
+            a["days"] += 1
+            if note:
+                a["note"] = note
+
+    out = []
+    for a in agg.values():
+        st = a["stances"]
+        has_pos, has_neg, has_mixed = "positive" in st, "negative" in st, "mixed" in st
+        if has_mixed or (has_pos and has_neg):
+            final = "mixed"
+        elif has_pos:
+            final = "positive"
+        elif has_neg:
+            final = "negative"
+        else:
+            final = "neutral"
+        a["stance"] = final
+        out.append(a)
+    return out
+
+
+def _eval_item_html(it: dict) -> str:
+    label, cls, emoji = STANCE_META.get(it["stance"], STANCE_META["neutral"])
+    name = html.escape(it["name"])
+    note = html.escape(it["note"])
+    m = it["mentions"]
+    mentions_html = f'<span class="eval-mentions">{m}件言及</span>' if m else ""
+    note_html = f'<div class="eval-note">{note}</div>' if note else ""
+    return (
+        f'<div class="eval-item stance-{cls}">'
+        f'<div class="eval-head">'
+        f'<span class="eval-name">{name}</span>'
+        f'<span class="eval-pill">{emoji} {label}</span>'
+        f'{mentions_html}'
+        f'</div>'
+        f'{note_html}'
+        f'</div>'
+    )
+
+
+def render_eval_board(x_summaries: dict[str, dict]) -> str:
+    """キャラ・イベント評価ボードのHTMLを返す。評価データが無ければ空文字。"""
+    items = aggregate_evaluations(x_summaries)
+    if not items:
+        return ""
+    groups: dict[str, list[dict]] = {"character": [], "event": [], "other": []}
+    for it in items:
+        groups.get(it["category"], groups["other"]).append(it)
+    for g in groups.values():
+        g.sort(key=lambda x: (-x["mentions"], x["name"]))
+
+    cols = []
+    for cat in ("character", "event", "other"):
+        g = groups[cat]
+        if not g:
+            continue
+        items_html = "".join(_eval_item_html(it) for it in g)
+        cols.append(
+            f'<div class="eval-col">'
+            f'<div class="eval-col-title">{CATEGORY_LABEL[cat]}評価'
+            f'<span class="eval-col-count">{len(g)}</span></div>'
+            f'{items_html}</div>'
+        )
+    if not cols:
+        return ""
+
+    n_days = len([d for d in x_summaries if x_summaries[d].get("evaluations")])
+    days_note = f"（直近{n_days}日分のXサマリを集約）" if n_days else ""
+    return (
+        f'<section class="eval-board">'
+        f'<div class="eval-board-head">'
+        f'<span class="eval-board-title">📊 キャラ・イベント評価ボード</span>'
+        f'<span class="eval-board-sub">X上の反応をキャラ／イベント単位で集約{days_note}</span>'
+        f'</div>'
+        f'<div class="eval-cols">{"".join(cols)}</div>'
+        f'</section>'
+    )
 
 
 def load_x_summaries(since: datetime, until: datetime) -> dict[str, dict]:
@@ -1069,6 +1233,9 @@ def main():
 
     n_pos = sum(len(v["positive_points"]) for v in videos)
     n_neg = sum(len(v["negative_points"]) for v in videos)
+    n_tweets_total = sum(int(s.get("n_tweets", 0) or 0) for s in x_summaries.values())
+    eval_board_html = render_eval_board(x_summaries)
+    n_eval_items = len(aggregate_evaluations(x_summaries))
 
     html_out = HTML_TEMPLATE.format(
         since=since.strftime("%Y-%m-%d"),
@@ -1079,6 +1246,9 @@ def main():
         n_channels=len(by_channel),
         n_pos=n_pos,
         n_neg=n_neg,
+        n_tweets_total=n_tweets_total,
+        n_eval_items=n_eval_items,
+        eval_board=eval_board_html,
         body="\n".join(body_parts),
         chips="\n".join(chips_parts) if videos else "",
     )
