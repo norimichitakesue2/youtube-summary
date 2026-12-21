@@ -1,0 +1,1636 @@
+{
+  "meta": {
+    "since": "2026-12-15",
+    "until": "2026-12-21",
+    "generated_at": "2026-12-21T11:49:14.821112+00:00",
+    "n_videos": 22,
+    "n_channels": 9,
+    "n_positive_points": 67,
+    "n_negative_points": 55
+  },
+  "channels": [
+    {
+      "channel": "明星ch",
+      "n_videos": 6,
+      "videos": [
+        {
+          "video_id": "QkhUsfj6of4",
+          "title": "【GジェネET】制圧戦の開催予告が来たから確認しよう 『SDガンダムGジェネレーションエターナル』",
+          "published_at": "2026-12-17T05:49:39Z",
+          "url": "https://www.youtube.com/watch?v=QkhUsfj6of4",
+          "summary_3lines": "新常設コンテンツ「制圧戦」の予告を解説\n12/23開始・報酬ダイヤは最大1.3万など\n出撃制限ありの長期・高難度コンテンツ",
+          "key_topics": [
+            "GジェネET",
+            "制圧戦",
+            "予告",
+            "報酬",
+            "出撃制限"
+          ],
+          "positive_points": [
+            "クリアでダイヤ最大13000と報酬が豪華",
+            "期間外ユニットが出る専用ガチャチケが嬉しい",
+            "CP上限が高く溢れにくく長期で遊べる",
+            "オート挙動を制御できる新要素"
+          ],
+          "negative_points": [
+            "ヘル難易度は相当難しそう",
+            "ユニット使い回し不可の出撃制限が大変",
+            "本拠地戦は非常に時間がかかりそう",
+            "CP回復は1回12時間と遅い"
+          ]
+        },
+        {
+          "video_id": "FGbmVKfQZTw",
+          "title": "【ロマサガRS】ジュディ狙いでガチャ！『アンリミテッド：サガ発売日記念 Romancing祭 ジュディ編』【ロマンシング サガ リ・ユニバース】",
+          "published_at": "2026-12-17T04:31:17Z",
+          "url": "https://www.youtube.com/watch?v=FGbmVKfQZTw",
+          "summary_3lines": "ジュディ狙いでロマンシング祭を60連+有償\nジュディは出ずヌアージ・ゴージュを確保\n引きは渋く天井付近まで回す結果に",
+          "key_topics": [
+            "ガチャ",
+            "ジュディ狙い",
+            "ヌアージ",
+            "ゴージュ",
+            "ロマンシング祭"
+          ],
+          "positive_points": [
+            "ピック時点で良くヌアージを確保できた",
+            "ウンカの来窟の階層追加も良い",
+            "最終的にゴージュもステップ6で確保"
+          ],
+          "negative_points": [
+            "引きが悪く狙いのジュディが出なかった",
+            "鬼滅相場も震えず演出が弱い",
+            "ピックが偏り被りが多かった"
+          ]
+        },
+        {
+          "video_id": "1h0jjX2yA7k",
+          "title": "【GジェネET】SSR デスティニーインパルスR 武装アニメ ＃Shorts ＃ジージェネエターナル",
+          "published_at": "2026-12-16T22:00:13Z",
+          "url": "https://www.youtube.com/watch?v=1h0jjX2yA7k",
+          "summary_3lines": "SSRデスティニーインパルスRの武装アニメ\nGジェネET向けの武装演出Short\nセリフ中心で評価要素はなし",
+          "key_topics": [
+            "GジェネET",
+            "武装アニメ",
+            "デスティニーインパR",
+            "Shorts"
+          ],
+          "positive_points": [],
+          "negative_points": []
+        },
+        {
+          "video_id": "AuSRp2_Euz4",
+          "title": "【ロマサガRS】周年は終わり！12月17日更新情報まとめ 【ロマンシング サガ リ・ユニバース】",
+          "published_at": "2026-12-16T03:51:56Z",
+          "url": "https://www.youtube.com/watch?v=AuSRp2_Euz4",
+          "summary_3lines": "12/17開始、アンサガ発売記念の更新情報まとめ。\nジュディ編シングルと小町編リバイバルが開催。\nカタラズ討伐や雲海来窟150層追加も実装。",
+          "key_topics": [
+            "アンサガ発売記念",
+            "ジュディ編ガチャ",
+            "小町編リバイバル",
+            "カタラズ討伐",
+            "雲海来窟150層"
+          ],
+          "positive_points": [
+            "ジュディは過去スタイルが強く世話になった",
+            "小町はぶっ壊れでコヨマールと相性良い",
+            "ヴィンセントも強い",
+            "イベントでSSスタイルが結構もらえる",
+            "アンサガ系強化は貴重で回す価値あり"
+          ],
+          "negative_points": [
+            "配布のマリーはいらなさそう"
+          ]
+        },
+        {
+          "video_id": "t_PyLpXaNhw",
+          "title": "【GジェネET】UR デスティニーガンダム 武装アニメ ＃Shorts ＃ジージェネエターナル",
+          "published_at": "2026-12-15T22:00:11Z",
+          "url": "https://www.youtube.com/watch?v=t_PyLpXaNhw",
+          "summary_3lines": "URデスティニーガンダムの武装アニメShorts\n戦闘ボイスと武装演出を紹介\n「戦争を終わらせる」名台詞入り",
+          "key_topics": [
+            "デスティニーガンダム",
+            "武装アニメ",
+            "UR",
+            "Shorts"
+          ],
+          "positive_points": [],
+          "negative_points": []
+        },
+        {
+          "video_id": "ozl5SfJzIOo",
+          "title": "【GジェネET】大規模攻略Vol.3 スコアアタック 12万攻略 ※限定無し 『SDガンダムGジェネレーションエターナル』",
+          "published_at": "2026-12-15T08:01:28Z",
+          "url": "https://www.youtube.com/watch?v=ozl5SfJzIOo",
+          "summary_3lines": "GジェネET大規模攻略Vol.3スコアアタックを限定無しで攻略\nZシリーズ縛り部隊とネティクスを活用\nスコア14万で報酬を全獲得",
+          "key_topics": [
+            "大規模攻略Vol.3",
+            "スコアアタック12万",
+            "限定無し編成",
+            "Zシリーズ縛り",
+            "ネティクス"
+          ],
+          "positive_points": [
+            "ネティクスが攻撃特化で使いやすい",
+            "刹那やセイラでチャンスステップを稼げる",
+            "限定無し・初期URで報酬全獲得できた"
+          ],
+          "negative_points": [
+            "Zシリーズ攻撃型がZしかおらず編成難",
+            "フリーダムは射程が短く一歩届かない",
+            "キュベレイが近づかず立ち位置をミス"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "サンゾーGAMES",
+      "n_videos": 4,
+      "videos": [
+        {
+          "video_id": "C2V6lWe9MnY",
+          "title": "【ロマサガRS】新要素多数で8周年イベントは一味違う！？内容確認と周回！",
+          "published_at": "2026-12-17T13:07:11Z",
+          "url": "https://www.youtube.com/watch?v=C2V6lWe9MnY",
+          "summary_3lines": "新イベント「禁呪の魔道士再び」の内容確認\n家族編成で配布が域を超える初の試み\n3秒周回で報酬回収・ガチャチケも貴重",
+          "key_topics": [
+            "イベント",
+            "禁呪の魔道士再び",
+            "家族編成",
+            "周回",
+            "配布スタイル"
+          ],
+          "positive_points": [
+            "家族編成は配布の域を超える強さで面白い",
+            "魔法一家の懐中時計が強力な装飾品",
+            "3秒周回が可能でかなり美味しい",
+            "ロマンシング祭ガチャチケやライクス許可証が貴重"
+          ],
+          "negative_points": [
+            "ガチャと絡む重要度の高さは怖い面もある",
+            "取り逃すとショップ追加時期が不明",
+            "クエストが順次解放で手間"
+          ]
+        },
+        {
+          "video_id": "2W-7Pz_TiTE",
+          "title": "【ロマサガRS】衝撃！こんな性能のキャラ今までマジで見たことないぞ！ジュディ編ガチャ性能チェック",
+          "published_at": "2026-12-17T10:30:01Z",
+          "url": "https://www.youtube.com/watch?v=2W-7Pz_TiTE",
+          "summary_3lines": "ジュディ・ゴージュ・ヌアージの性能チェック\nジュディはサポ激高の熱陰アタッカーで主役\n家族編成で配布が化ける新機軸に注目",
+          "key_topics": [
+            "性能チェック",
+            "ジュディ",
+            "ゴージュ",
+            "ヌアージ",
+            "家族編成"
+          ],
+          "positive_points": [
+            "ジュディは魔力覚醒が強力で家族を大強化",
+            "家族編成は配布の域を超える強さになりそう",
+            "ゴージュは最大100ヒット追撃で尖って面白い",
+            "ヌアージは汎用性が高く様々なことができる"
+          ],
+          "negative_points": [
+            "ゴージュは敵デバフ無しで独壇場は分が悪い",
+            "ゴージュは待機晩成型",
+            "ヌアージは器用貧乏で尖っていない",
+            "ジュディは家族が揃わないと真価が不明"
+          ]
+        },
+        {
+          "video_id": "lG3voYo1qUg",
+          "title": "【ロマサガRS】8周年第4弾情報解禁！雷窟に超高難易度と注目の情報をチェック！",
+          "published_at": "2026-12-16T09:04:51Z",
+          "url": "https://www.youtube.com/watch?v=lG3voYo1qUg",
+          "summary_3lines": "8周年第4弾はまさかのアンサガ1本で解禁。\nジュディ編シングルガチャと超強敵「語らず」が登場。\n雷窟150層追加や複数層まとめクリアも実装。",
+          "key_topics": [
+            "8周年第4弾",
+            "ジュディ編シングル",
+            "超強敵語らず",
+            "雷窟150層追加",
+            "予想大会"
+          ],
+          "positive_points": [
+            "シングルガチャは優しくスタイルパワー高め傾向",
+            "超強敵語らずはやりがいがあり嬉しい",
+            "複数層まとめクリアは嬉しい改善",
+            "アンサガファンにおめでとう"
+          ],
+          "negative_points": [
+            "リバイバルは全て63連対象で狙う必要が薄い",
+            "語らず一発クリアは相当難しそう",
+            "予想はサガスカ全振りで全不正解の大敗北"
+          ]
+        },
+        {
+          "video_id": "MaXLSUUKvG8",
+          "title": "【ロマサガRS】ファン歓喜のお祭りガチャ！？8周年第4弾はあの記念ガチャがやってくる！",
+          "published_at": "2026-12-15T10:00:10Z",
+          "url": "https://www.youtube.com/watch?v=MaXLSUUKvG8",
+          "summary_3lines": "8周年第4弾ガチャ(12/17)の内容を予想\nサガスカ発売10周年記念ガチャと予測\n主人公6人のダブルガチャと読む",
+          "key_topics": [
+            "8周年第4弾",
+            "ガチャ予想",
+            "サガスカ10周年",
+            "主人公6スタイル",
+            "カタラズ説"
+          ],
+          "positive_points": [
+            "サガスカ10周年を盛大に祝うと期待",
+            "未実装の主人公陣の登場に期待大"
+          ],
+          "negative_points": [
+            "カタラズはストーリー的にまだ早いと見る"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "タマゴローRS",
+      "n_videos": 3,
+      "videos": [
+        {
+          "video_id": "6ypdJVYIDM4",
+          "title": "【ロマサガRS】「解呪永続」ジュディ速報!!熱陰を強化する汎用性　#ロマサガRS",
+          "published_at": "2026-12-17T03:53:54Z",
+          "url": "https://www.youtube.com/watch?v=6ypdJVYIDM4",
+          "summary_3lines": "ジュディの「解呪永続」速報Short\n熱陰を強化する汎用性の高さを紹介\n※字幕が乱れ詳細は不明",
+          "key_topics": [
+            "ジュディ",
+            "解呪永続",
+            "熱陰強化"
+          ],
+          "positive_points": [
+            "熱陰パーティを強化する汎用性が高い"
+          ],
+          "negative_points": []
+        },
+        {
+          "video_id": "zgUoHkRmvfI",
+          "title": "【ロマサガRS】「オアシス」超絶美少女ジュディちゃん一家とシングルガチャでお休み!!8周年後半戦スタート!!最新版お知らせ読んでこー　#ロマサガRS",
+          "published_at": "2026-12-16T10:00:39Z",
+          "url": "https://www.youtube.com/watch?v=zgUoHkRmvfI",
+          "summary_3lines": "アンサガ発売記念、ジュディ一家がシングルガチャ登場。\nライ屈150層追加でハードルが下がり遊びやすく。\nカタラズ討伐は1人クリアで全員に1500ジュエル。",
+          "key_topics": [
+            "ジュディ一家ガチャ",
+            "8周年後半戦",
+            "ライ屈150層追加",
+            "カタラズ討伐",
+            "全配布ラッシュ"
+          ],
+          "positive_points": [
+            "発売日記念を全配布で願いが届いた",
+            "ライ屈のハードルが下がった",
+            "1人クリアで1500ジュエル全員配布",
+            "螺旋のように毎月更新は集めがいがある"
+          ],
+          "negative_points": [
+            "300ジュエルは少なすぎる",
+            "配布スタイルはいらなさそう"
+          ]
+        },
+        {
+          "video_id": "d8IoBPrh1bI",
+          "title": "【ロマサガRS】後編→木の神霊「槍/小剣/弓」「体術/銃/杖」ギミックおさらいとそれぞれの対処法はパワー!?→追憶の幻闘場　#ロマサガRS",
+          "published_at": "2026-12-15T22:53:18Z",
+          "url": "https://www.youtube.com/watch?v=d8IoBPrh1bI",
+          "summary_3lines": "木の神霊6種ギミックのおさらいと対処法を解説\n奇数ターンは力デバフ主体で状態異常を回避\nデバフしつつ殴り短期決戦に持ち込むのが結論",
+          "key_topics": [
+            "木の神霊",
+            "力デバフ",
+            "追憶の幻闘場",
+            "ギミック対処",
+            "OD満タン"
+          ],
+          "positive_points": [
+            "力デバフだけで楽に勝てる",
+            "リバイバルやぶん殴りで短期決戦に持ち込める",
+            "OD満タン前提で先制体質に対抗できる"
+          ],
+          "negative_points": [
+            "デバフ理不尽な作りのギミック",
+            "敵が自己強化しながら殴ってきて対応しづらい",
+            "殴るたびに敵へのデバフが解除される"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "つむつむちゃんねる●ゲーム考察専門",
+      "n_videos": 3,
+      "videos": [
+        {
+          "video_id": "7BJ6k7oWCvU",
+          "title": "【ロマサガRS】激遅アンサガ性能確認！【ロマンシングサガリユニバース】",
+          "published_at": "2026-12-17T12:15:32Z",
+          "url": "https://www.youtube.com/watch?v=7BJ6k7oWCvU",
+          "summary_3lines": "ジュディ・ゴージュ・ヌアージの性能確認配信\nジュディは全体に熱特大を撒き優秀と評価\nゴージュは複雑で総評は控えめ・ガチャ見送り",
+          "key_topics": [
+            "性能確認",
+            "ジュディ",
+            "ゴージュ",
+            "ヌアージ",
+            "アンサガ"
+          ],
+          "positive_points": [
+            "ジュディは全体に熱特大を撒き優秀",
+            "ヌアージは軽減が高く硬くて強い",
+            "ゴージュは無人島で使えそう"
+          ],
+          "negative_points": [
+            "ジュディは魔法一家前提で趣味編成寄り",
+            "ゴージュは複雑で初見では理解できない",
+            "全体に汎用性が高いとは思えず控えめ評価",
+            "今回のガチャは回さない結論"
+          ]
+        },
+        {
+          "video_id": "Oiof5uNz3QE",
+          "title": "【ロマサガRS】アンサガ強化！最新情報来る！！【ロマンシングサガリユニバース】",
+          "published_at": "2026-12-16T04:18:00Z",
+          "url": "https://www.youtube.com/watch?v=Oiof5uNz3QE",
+          "summary_3lines": "アンサガ発売記念の最新情報を考察。\nジュディ一家が登場、ジュディは毎回優遇で強い。\n杖・火・闇で暦やボルカノと相性良く極闇化を警戒。",
+          "key_topics": [
+            "アンサガ強化",
+            "ジュディ一家",
+            "極闇化予想",
+            "カタラズ死闘",
+            "雲海まとめクリア"
+          ],
+          "positive_points": [
+            "ジュディは毎回優遇で強く極闇化も",
+            "熱・闇で暦やボルカノと相性◎",
+            "カタラズは強くて嬉しい",
+            "まとめクリアで周回が楽に",
+            "ゴージュも斧で強そう"
+          ],
+          "negative_points": [
+            "リバイバル勢(コヨミ/ヴィンセント/ボルカノ)は今はいらない"
+          ]
+        },
+        {
+          "video_id": "I0Y0eJVlQ78",
+          "title": "【ロマサガRS】新雷窟予想＆私の進歩【ロマンシングサガリユニバース】",
+          "published_at": "2026-12-15T11:57:29Z",
+          "url": "https://www.youtube.com/watch?v=I0Y0eJVlQ78",
+          "summary_3lines": "雷窟の新階層(101〜150)追加と仕様を解説\n50回まで一括クリア可能に\n交換所の新装飾品を予想する雑談回",
+          "key_topics": [
+            "雷窟",
+            "新階層追加",
+            "一括クリア",
+            "交換所予想",
+            "エクストラフォース装飾品"
+          ],
+          "positive_points": [
+            "まとめてクリア可能でやる気が出る",
+            "50回以降も10回ずつで相当楽になる",
+            "エクストラフォース1.5倍なら絶対欲しい"
+          ],
+          "negative_points": [
+            "1回ずつ戦うのが面倒で放置していた",
+            "まとめて戦争はやめた方がいい",
+            "ステータス上昇の恩恵が薄かった"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "tyamu",
+      "n_videos": 2,
+      "videos": [
+        {
+          "video_id": "7JndUk2zWR8",
+          "title": "【ロマサガrs】ゴージュ能力値早見表〜軽減98%・ダメブロ3T・最大威力SSSS66ヒット‼️…エグい！(◎_◎;)",
+          "published_at": "2026-12-17T03:59:49Z",
+          "url": "https://www.youtube.com/watch?v=7JndUk2zWR8",
+          "summary_3lines": "アンサガ記念の目玉ゴージュを早見表で考察\n軽減99%・ダメブロ・4ターン目以降66ヒット\n中長期戦向けの特殊で面白い性能",
+          "key_topics": [
+            "ゴージュ",
+            "能力値早見表",
+            "秘めたる武財",
+            "軽減99%",
+            "中長期戦"
+          ],
+          "positive_points": [
+            "本人軽減99%・味方軽減90%以上と硬い",
+            "4ターン目以降は66ヒットの大火力",
+            "追撃が継続し中長期戦にかなり良い",
+            "面白い性能のキャラ"
+          ],
+          "negative_points": [
+            "秘めたる武財を貯める特殊な運用が必要",
+            "3ターン目まではいまいち",
+            "好きな井戸には刺さらない"
+          ]
+        },
+        {
+          "video_id": "rz-FMaJmkwk",
+          "title": "【ロマサガrs】メタルアルカイザーの井戸✨1ターンクリア✨〜最新100位編成〜※かなりTOP編成の立ち回りに近い※",
+          "published_at": "2026-12-15T13:30:50Z",
+          "url": "https://www.youtube.com/watch?v=rz-FMaJmkwk",
+          "summary_3lines": "メタルアルカイザーの井戸1ターン100位編成を紹介\nエロール・ターミ・コヨミ等17手の立ち回り\n15日時点で約96位とギリギリ圏内",
+          "key_topics": [
+            "メタルアルカイザー井戸",
+            "1ターンクリア",
+            "100位編成",
+            "17手立ち回り",
+            "千武陣"
+          ],
+          "positive_points": [
+            "そんなに難しくない編成",
+            "キャラ入れ替えでチャレンジ可能"
+          ],
+          "negative_points": [
+            "前回の100位編成が圏外に落ちた",
+            "自分の順位は14手19位で停滞中"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "もんでる",
+      "n_videos": 1,
+      "videos": [
+        {
+          "video_id": "TaZ4ZRv8se8",
+          "title": "【ロマサガRS】祝！「アンリミテッド：サガ発売日記念」ガチャです",
+          "published_at": "2026-12-17T16:48:04Z",
+          "url": "https://www.youtube.com/watch?v=TaZ4ZRv8se8",
+          "summary_3lines": "アンサガ記念ガチャを生配信で考察・実引き\nゴージュは排水前提なら最強クラスと絶賛\nジュディは熱付与要員・系統の取捨は必要",
+          "key_topics": [
+            "ガチャ",
+            "ゴージュ",
+            "ジュディ",
+            "ヌアージ",
+            "排水"
+          ],
+          "positive_points": [
+            "ゴージュは秘めたる武才10個で50ヒット4S追撃",
+            "排水を持てばゴージュは最強クラス",
+            "貴重な斧スタイルなのは評価できる",
+            "ジュディは熱付与と怪獣でライ屈に強そう"
+          ],
+          "negative_points": [
+            "ゴージュは排水前提で運用しづらい",
+            "ゴージュはエクホ残熱で狙える敵が限られる",
+            "ヌアージは強いが突き抜けず微妙",
+            "ジュディは技がEで弱くサポーター寄り",
+            "課金者以外はアンサガ系統を捨てるしかない"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "RS 周回チャンネル",
+      "n_videos": 1,
+      "videos": [
+        {
+          "video_id": "xq8eFyk7piM",
+          "title": "【ロマサガRS】早まるな!!新イベントの詳細解説とオススメの立ち回りを解説!!【ロマンシング サガ  リ・ユニバース】",
+          "published_at": "2026-12-17T06:42:38Z",
+          "url": "https://www.youtube.com/watch?v=xq8eFyk7piM",
+          "summary_3lines": "新イベント「金種の魔導番再び」の詳細解説\n交換所式で順次解放・取得上限に注意\n焦らず制圧戦優先の立ち回りを提案",
+          "key_topics": [
+            "イベント",
+            "金種の魔導番再び",
+            "交換所",
+            "立ち回り",
+            "制圧戦"
+          ],
+          "positive_points": [
+            "そこまで焦るイベントではない",
+            "ジュディ家族用装飾品(EF50%・ダメブロ)は必獲得",
+            "技道場はBP20スタートで技ランク上げに有効"
+          ],
+          "negative_points": [
+            "各クエストの取得上限と順次解放に注意",
+            "制圧戦は18日朝4時までで締切に注意"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "ジュラのサガちゃんねる",
+      "n_videos": 1,
+      "videos": [
+        {
+          "video_id": "k5eyjCSFsww",
+          "title": "【ロマサガRS】超強敵カタラズを味見する配信【生配信】",
+          "published_at": "2026-12-16T14:05:54Z",
+          "url": "https://www.youtube.com/watch?v=k5eyjCSFsww",
+          "summary_3lines": "超強敵カタラズを生配信で味見・攻略検証\nスタン・消費BP増加・OD減少など厄介なギミック\n8時間超でもクリアできず調整を継続",
+          "key_topics": [
+            "超強敵",
+            "カタラズ",
+            "スタン",
+            "消費BP",
+            "攻略検証"
+          ],
+          "positive_points": [
+            "ボルカノのバートソングがスタン要員で必須",
+            "セルマが消費BP減少で仕事をする"
+          ],
+          "negative_points": [
+            "カタラズは非常に難しくクリアできず",
+            "スタン・消費BP増加・OD減少ギミックが厄介",
+            "1ターンごとに考える事が多くプレミ多発",
+            "ジュディの軽減率が高く敵を削りきれない"
+          ]
+        }
+      ]
+    },
+    {
+      "channel": "あんずもん",
+      "n_videos": 1,
+      "videos": [
+        {
+          "video_id": "kOKYdJNFiAo",
+          "title": "【信長の野望出陣】プレイ開始440日目記録　勢力戦南部家　果たして進捗は！？",
+          "published_at": "2026-12-16T15:49:26Z",
+          "url": "https://www.youtube.com/watch?v=kOKYdJNFiAo",
+          "summary_3lines": "信長の野望出陣440日目の進捗報告。制覇率7.9%。\n入手キャラ295体、全国は北陸を攻略中。\n勢力戦は現地参戦を試すも苦戦し366位。",
+          "key_topics": [
+            "440日目記録",
+            "勢力戦南部家",
+            "全国制覇率7.9%",
+            "北陸攻略",
+            "ご当地エキスポ"
+          ],
+          "positive_points": [
+            "京東10倍ライブは感動の体験",
+            "レイを3凸できた",
+            "現地参戦でポイントは稼げた",
+            "エキスポのクリアファイルがかっこいい"
+          ],
+          "negative_points": [
+            "勢力戦の現地参戦は挑戦失敗",
+            "富山の制圧がきつい",
+            "遠征時間が長く拠点数が取れない",
+            "斉藤家は武将が少なく使いづらい"
+          ]
+        }
+      ]
+    }
+  ],
+  "top_topics": [
+    {
+      "topic": "ゴージュ",
+      "count": 5,
+      "video_ids": [
+        "2W-7Pz_TiTE",
+        "TaZ4ZRv8se8",
+        "7JndUk2zWR8",
+        "FGbmVKfQZTw",
+        "7BJ6k7oWCvU"
+      ]
+    },
+    {
+      "topic": "ジュディ",
+      "count": 4,
+      "video_ids": [
+        "2W-7Pz_TiTE",
+        "TaZ4ZRv8se8",
+        "6ypdJVYIDM4",
+        "7BJ6k7oWCvU"
+      ]
+    },
+    {
+      "topic": "ヌアージ",
+      "count": 4,
+      "video_ids": [
+        "2W-7Pz_TiTE",
+        "TaZ4ZRv8se8",
+        "FGbmVKfQZTw",
+        "7BJ6k7oWCvU"
+      ]
+    },
+    {
+      "topic": "GジェネET",
+      "count": 2,
+      "video_ids": [
+        "QkhUsfj6of4",
+        "1h0jjX2yA7k"
+      ]
+    },
+    {
+      "topic": "制圧戦",
+      "count": 2,
+      "video_ids": [
+        "QkhUsfj6of4",
+        "xq8eFyk7piM"
+      ]
+    },
+    {
+      "topic": "家族編成",
+      "count": 2,
+      "video_ids": [
+        "2W-7Pz_TiTE",
+        "C2V6lWe9MnY"
+      ]
+    },
+    {
+      "topic": "ガチャ",
+      "count": 2,
+      "video_ids": [
+        "TaZ4ZRv8se8",
+        "FGbmVKfQZTw"
+      ]
+    },
+    {
+      "topic": "イベント",
+      "count": 2,
+      "video_ids": [
+        "xq8eFyk7piM",
+        "C2V6lWe9MnY"
+      ]
+    },
+    {
+      "topic": "8周年第4弾",
+      "count": 2,
+      "video_ids": [
+        "MaXLSUUKvG8",
+        "lG3voYo1qUg"
+      ]
+    },
+    {
+      "topic": "カタラズ討伐",
+      "count": 2,
+      "video_ids": [
+        "AuSRp2_Euz4",
+        "zgUoHkRmvfI"
+      ]
+    },
+    {
+      "topic": "武装アニメ",
+      "count": 2,
+      "video_ids": [
+        "t_PyLpXaNhw",
+        "1h0jjX2yA7k"
+      ]
+    },
+    {
+      "topic": "Shorts",
+      "count": 2,
+      "video_ids": [
+        "t_PyLpXaNhw",
+        "1h0jjX2yA7k"
+      ]
+    },
+    {
+      "topic": "予告",
+      "count": 1,
+      "video_ids": [
+        "QkhUsfj6of4"
+      ]
+    },
+    {
+      "topic": "報酬",
+      "count": 1,
+      "video_ids": [
+        "QkhUsfj6of4"
+      ]
+    },
+    {
+      "topic": "出撃制限",
+      "count": 1,
+      "video_ids": [
+        "QkhUsfj6of4"
+      ]
+    },
+    {
+      "topic": "性能チェック",
+      "count": 1,
+      "video_ids": [
+        "2W-7Pz_TiTE"
+      ]
+    },
+    {
+      "topic": "木の神霊",
+      "count": 1,
+      "video_ids": [
+        "d8IoBPrh1bI"
+      ]
+    },
+    {
+      "topic": "力デバフ",
+      "count": 1,
+      "video_ids": [
+        "d8IoBPrh1bI"
+      ]
+    },
+    {
+      "topic": "追憶の幻闘場",
+      "count": 1,
+      "video_ids": [
+        "d8IoBPrh1bI"
+      ]
+    },
+    {
+      "topic": "ギミック対処",
+      "count": 1,
+      "video_ids": [
+        "d8IoBPrh1bI"
+      ]
+    }
+  ],
+  "positive_points": [
+    {
+      "point": "クリアでダイヤ最大13000と報酬が豪華",
+      "video_id": "QkhUsfj6of4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "期間外ユニットが出る専用ガチャチケが嬉しい",
+      "video_id": "QkhUsfj6of4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "CP上限が高く溢れにくく長期で遊べる",
+      "video_id": "QkhUsfj6of4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "オート挙動を制御できる新要素",
+      "video_id": "QkhUsfj6of4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "ジュディは魔力覚醒が強力で家族を大強化",
+      "video_id": "2W-7Pz_TiTE",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "家族編成は配布の域を超える強さになりそう",
+      "video_id": "2W-7Pz_TiTE",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "ゴージュは最大100ヒット追撃で尖って面白い",
+      "video_id": "2W-7Pz_TiTE",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "ヌアージは汎用性が高く様々なことができる",
+      "video_id": "2W-7Pz_TiTE",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "力デバフだけで楽に勝てる",
+      "video_id": "d8IoBPrh1bI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "リバイバルやぶん殴りで短期決戦に持ち込める",
+      "video_id": "d8IoBPrh1bI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "OD満タン前提で先制体質に対抗できる",
+      "video_id": "d8IoBPrh1bI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ゴージュは秘めたる武才10個で50ヒット4S追撃",
+      "video_id": "TaZ4ZRv8se8",
+      "channel": "もんでる"
+    },
+    {
+      "point": "排水を持てばゴージュは最強クラス",
+      "video_id": "TaZ4ZRv8se8",
+      "channel": "もんでる"
+    },
+    {
+      "point": "貴重な斧スタイルなのは評価できる",
+      "video_id": "TaZ4ZRv8se8",
+      "channel": "もんでる"
+    },
+    {
+      "point": "ジュディは熱付与と怪獣でライ屈に強そう",
+      "video_id": "TaZ4ZRv8se8",
+      "channel": "もんでる"
+    },
+    {
+      "point": "そこまで焦るイベントではない",
+      "video_id": "xq8eFyk7piM",
+      "channel": "RS 周回チャンネル"
+    },
+    {
+      "point": "ジュディ家族用装飾品(EF50%・ダメブロ)は必獲得",
+      "video_id": "xq8eFyk7piM",
+      "channel": "RS 周回チャンネル"
+    },
+    {
+      "point": "技道場はBP20スタートで技ランク上げに有効",
+      "video_id": "xq8eFyk7piM",
+      "channel": "RS 周回チャンネル"
+    },
+    {
+      "point": "本人軽減99%・味方軽減90%以上と硬い",
+      "video_id": "7JndUk2zWR8",
+      "channel": "tyamu"
+    },
+    {
+      "point": "4ターン目以降は66ヒットの大火力",
+      "video_id": "7JndUk2zWR8",
+      "channel": "tyamu"
+    },
+    {
+      "point": "追撃が継続し中長期戦にかなり良い",
+      "video_id": "7JndUk2zWR8",
+      "channel": "tyamu"
+    },
+    {
+      "point": "面白い性能のキャラ",
+      "video_id": "7JndUk2zWR8",
+      "channel": "tyamu"
+    },
+    {
+      "point": "サガスカ10周年を盛大に祝うと期待",
+      "video_id": "MaXLSUUKvG8",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "未実装の主人公陣の登場に期待大",
+      "video_id": "MaXLSUUKvG8",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "シングルガチャは優しくスタイルパワー高め傾向",
+      "video_id": "lG3voYo1qUg",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "超強敵語らずはやりがいがあり嬉しい",
+      "video_id": "lG3voYo1qUg",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "複数層まとめクリアは嬉しい改善",
+      "video_id": "lG3voYo1qUg",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "アンサガファンにおめでとう",
+      "video_id": "lG3voYo1qUg",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "ジュディは過去スタイルが強く世話になった",
+      "video_id": "AuSRp2_Euz4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "小町はぶっ壊れでコヨマールと相性良い",
+      "video_id": "AuSRp2_Euz4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "ヴィンセントも強い",
+      "video_id": "AuSRp2_Euz4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "イベントでSSスタイルが結構もらえる",
+      "video_id": "AuSRp2_Euz4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "アンサガ系強化は貴重で回す価値あり",
+      "video_id": "AuSRp2_Euz4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "そんなに難しくない編成",
+      "video_id": "rz-FMaJmkwk",
+      "channel": "tyamu"
+    },
+    {
+      "point": "キャラ入れ替えでチャレンジ可能",
+      "video_id": "rz-FMaJmkwk",
+      "channel": "tyamu"
+    },
+    {
+      "point": "ネティクスが攻撃特化で使いやすい",
+      "video_id": "ozl5SfJzIOo",
+      "channel": "明星ch"
+    },
+    {
+      "point": "刹那やセイラでチャンスステップを稼げる",
+      "video_id": "ozl5SfJzIOo",
+      "channel": "明星ch"
+    },
+    {
+      "point": "限定無し・初期URで報酬全獲得できた",
+      "video_id": "ozl5SfJzIOo",
+      "channel": "明星ch"
+    },
+    {
+      "point": "発売日記念を全配布で願いが届いた",
+      "video_id": "zgUoHkRmvfI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ライ屈のハードルが下がった",
+      "video_id": "zgUoHkRmvfI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "1人クリアで1500ジュエル全員配布",
+      "video_id": "zgUoHkRmvfI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "螺旋のように毎月更新は集めがいがある",
+      "video_id": "zgUoHkRmvfI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "熱陰パーティを強化する汎用性が高い",
+      "video_id": "6ypdJVYIDM4",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ピック時点で良くヌアージを確保できた",
+      "video_id": "FGbmVKfQZTw",
+      "channel": "明星ch"
+    },
+    {
+      "point": "ウンカの来窟の階層追加も良い",
+      "video_id": "FGbmVKfQZTw",
+      "channel": "明星ch"
+    },
+    {
+      "point": "最終的にゴージュもステップ6で確保",
+      "video_id": "FGbmVKfQZTw",
+      "channel": "明星ch"
+    },
+    {
+      "point": "ジュディは全体に熱特大を撒き優秀",
+      "video_id": "7BJ6k7oWCvU",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "ヌアージは軽減が高く硬くて強い",
+      "video_id": "7BJ6k7oWCvU",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "ゴージュは無人島で使えそう",
+      "video_id": "7BJ6k7oWCvU",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "ボルカノのバートソングがスタン要員で必須",
+      "video_id": "k5eyjCSFsww",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "セルマが消費BP減少で仕事をする",
+      "video_id": "k5eyjCSFsww",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "ジュディは毎回優遇で強く極闇化も",
+      "video_id": "Oiof5uNz3QE",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "熱・闇で暦やボルカノと相性◎",
+      "video_id": "Oiof5uNz3QE",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "カタラズは強くて嬉しい",
+      "video_id": "Oiof5uNz3QE",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "まとめクリアで周回が楽に",
+      "video_id": "Oiof5uNz3QE",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "ゴージュも斧で強そう",
+      "video_id": "Oiof5uNz3QE",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "京東10倍ライブは感動の体験",
+      "video_id": "kOKYdJNFiAo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "レイを3凸できた",
+      "video_id": "kOKYdJNFiAo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "現地参戦でポイントは稼げた",
+      "video_id": "kOKYdJNFiAo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "エキスポのクリアファイルがかっこいい",
+      "video_id": "kOKYdJNFiAo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "家族編成は配布の域を超える強さで面白い",
+      "video_id": "C2V6lWe9MnY",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "魔法一家の懐中時計が強力な装飾品",
+      "video_id": "C2V6lWe9MnY",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "3秒周回が可能でかなり美味しい",
+      "video_id": "C2V6lWe9MnY",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "ロマンシング祭ガチャチケやライクス許可証が貴重",
+      "video_id": "C2V6lWe9MnY",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "まとめてクリア可能でやる気が出る",
+      "video_id": "I0Y0eJVlQ78",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "50回以降も10回ずつで相当楽になる",
+      "video_id": "I0Y0eJVlQ78",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "エクストラフォース1.5倍なら絶対欲しい",
+      "video_id": "I0Y0eJVlQ78",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    }
+  ],
+  "negative_points": [
+    {
+      "point": "ヘル難易度は相当難しそう",
+      "video_id": "QkhUsfj6of4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "ユニット使い回し不可の出撃制限が大変",
+      "video_id": "QkhUsfj6of4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "本拠地戦は非常に時間がかかりそう",
+      "video_id": "QkhUsfj6of4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "CP回復は1回12時間と遅い",
+      "video_id": "QkhUsfj6of4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "ゴージュは敵デバフ無しで独壇場は分が悪い",
+      "video_id": "2W-7Pz_TiTE",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "ゴージュは待機晩成型",
+      "video_id": "2W-7Pz_TiTE",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "ヌアージは器用貧乏で尖っていない",
+      "video_id": "2W-7Pz_TiTE",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "ジュディは家族が揃わないと真価が不明",
+      "video_id": "2W-7Pz_TiTE",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "デバフ理不尽な作りのギミック",
+      "video_id": "d8IoBPrh1bI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "敵が自己強化しながら殴ってきて対応しづらい",
+      "video_id": "d8IoBPrh1bI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "殴るたびに敵へのデバフが解除される",
+      "video_id": "d8IoBPrh1bI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "ゴージュは排水前提で運用しづらい",
+      "video_id": "TaZ4ZRv8se8",
+      "channel": "もんでる"
+    },
+    {
+      "point": "ゴージュはエクホ残熱で狙える敵が限られる",
+      "video_id": "TaZ4ZRv8se8",
+      "channel": "もんでる"
+    },
+    {
+      "point": "ヌアージは強いが突き抜けず微妙",
+      "video_id": "TaZ4ZRv8se8",
+      "channel": "もんでる"
+    },
+    {
+      "point": "ジュディは技がEで弱くサポーター寄り",
+      "video_id": "TaZ4ZRv8se8",
+      "channel": "もんでる"
+    },
+    {
+      "point": "課金者以外はアンサガ系統を捨てるしかない",
+      "video_id": "TaZ4ZRv8se8",
+      "channel": "もんでる"
+    },
+    {
+      "point": "各クエストの取得上限と順次解放に注意",
+      "video_id": "xq8eFyk7piM",
+      "channel": "RS 周回チャンネル"
+    },
+    {
+      "point": "制圧戦は18日朝4時までで締切に注意",
+      "video_id": "xq8eFyk7piM",
+      "channel": "RS 周回チャンネル"
+    },
+    {
+      "point": "秘めたる武財を貯める特殊な運用が必要",
+      "video_id": "7JndUk2zWR8",
+      "channel": "tyamu"
+    },
+    {
+      "point": "3ターン目まではいまいち",
+      "video_id": "7JndUk2zWR8",
+      "channel": "tyamu"
+    },
+    {
+      "point": "好きな井戸には刺さらない",
+      "video_id": "7JndUk2zWR8",
+      "channel": "tyamu"
+    },
+    {
+      "point": "カタラズはストーリー的にまだ早いと見る",
+      "video_id": "MaXLSUUKvG8",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "リバイバルは全て63連対象で狙う必要が薄い",
+      "video_id": "lG3voYo1qUg",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "語らず一発クリアは相当難しそう",
+      "video_id": "lG3voYo1qUg",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "予想はサガスカ全振りで全不正解の大敗北",
+      "video_id": "lG3voYo1qUg",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "配布のマリーはいらなさそう",
+      "video_id": "AuSRp2_Euz4",
+      "channel": "明星ch"
+    },
+    {
+      "point": "前回の100位編成が圏外に落ちた",
+      "video_id": "rz-FMaJmkwk",
+      "channel": "tyamu"
+    },
+    {
+      "point": "自分の順位は14手19位で停滞中",
+      "video_id": "rz-FMaJmkwk",
+      "channel": "tyamu"
+    },
+    {
+      "point": "Zシリーズ攻撃型がZしかおらず編成難",
+      "video_id": "ozl5SfJzIOo",
+      "channel": "明星ch"
+    },
+    {
+      "point": "フリーダムは射程が短く一歩届かない",
+      "video_id": "ozl5SfJzIOo",
+      "channel": "明星ch"
+    },
+    {
+      "point": "キュベレイが近づかず立ち位置をミス",
+      "video_id": "ozl5SfJzIOo",
+      "channel": "明星ch"
+    },
+    {
+      "point": "300ジュエルは少なすぎる",
+      "video_id": "zgUoHkRmvfI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "配布スタイルはいらなさそう",
+      "video_id": "zgUoHkRmvfI",
+      "channel": "タマゴローRS"
+    },
+    {
+      "point": "引きが悪く狙いのジュディが出なかった",
+      "video_id": "FGbmVKfQZTw",
+      "channel": "明星ch"
+    },
+    {
+      "point": "鬼滅相場も震えず演出が弱い",
+      "video_id": "FGbmVKfQZTw",
+      "channel": "明星ch"
+    },
+    {
+      "point": "ピックが偏り被りが多かった",
+      "video_id": "FGbmVKfQZTw",
+      "channel": "明星ch"
+    },
+    {
+      "point": "ジュディは魔法一家前提で趣味編成寄り",
+      "video_id": "7BJ6k7oWCvU",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "ゴージュは複雑で初見では理解できない",
+      "video_id": "7BJ6k7oWCvU",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "全体に汎用性が高いとは思えず控えめ評価",
+      "video_id": "7BJ6k7oWCvU",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "今回のガチャは回さない結論",
+      "video_id": "7BJ6k7oWCvU",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "カタラズは非常に難しくクリアできず",
+      "video_id": "k5eyjCSFsww",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "スタン・消費BP増加・OD減少ギミックが厄介",
+      "video_id": "k5eyjCSFsww",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "1ターンごとに考える事が多くプレミ多発",
+      "video_id": "k5eyjCSFsww",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "ジュディの軽減率が高く敵を削りきれない",
+      "video_id": "k5eyjCSFsww",
+      "channel": "ジュラのサガちゃんねる"
+    },
+    {
+      "point": "リバイバル勢(コヨミ/ヴィンセント/ボルカノ)は今はいらない",
+      "video_id": "Oiof5uNz3QE",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "勢力戦の現地参戦は挑戦失敗",
+      "video_id": "kOKYdJNFiAo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "富山の制圧がきつい",
+      "video_id": "kOKYdJNFiAo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "遠征時間が長く拠点数が取れない",
+      "video_id": "kOKYdJNFiAo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "斉藤家は武将が少なく使いづらい",
+      "video_id": "kOKYdJNFiAo",
+      "channel": "あんずもん"
+    },
+    {
+      "point": "ガチャと絡む重要度の高さは怖い面もある",
+      "video_id": "C2V6lWe9MnY",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "取り逃すとショップ追加時期が不明",
+      "video_id": "C2V6lWe9MnY",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "クエストが順次解放で手間",
+      "video_id": "C2V6lWe9MnY",
+      "channel": "サンゾーGAMES"
+    },
+    {
+      "point": "1回ずつ戦うのが面倒で放置していた",
+      "video_id": "I0Y0eJVlQ78",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "まとめて戦争はやめた方がいい",
+      "video_id": "I0Y0eJVlQ78",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    },
+    {
+      "point": "ステータス上昇の恩恵が薄かった",
+      "video_id": "I0Y0eJVlQ78",
+      "channel": "つむつむちゃんねる●ゲーム考察専門"
+    }
+  ],
+  "pick_candidates": [
+    {
+      "video_id": "TaZ4ZRv8se8",
+      "title": "【ロマサガRS】祝！「アンリミテッド：サガ発売日記念」ガチャです",
+      "channel": "もんでる",
+      "published_at": "2026-12-17T16:48:04Z",
+      "url": "https://www.youtube.com/watch?v=TaZ4ZRv8se8",
+      "summary_3lines": "アンサガ記念ガチャを生配信で考察・実引き\nゴージュは排水前提なら最強クラスと絶賛\nジュディは熱付与要員・系統の取捨は必要",
+      "key_topics": [
+        "ガチャ",
+        "ゴージュ",
+        "ジュディ",
+        "ヌアージ",
+        "排水"
+      ],
+      "n_pos": 4,
+      "n_neg": 5,
+      "positive_points": [
+        "ゴージュは秘めたる武才10個で50ヒット4S追撃",
+        "排水を持てばゴージュは最強クラス",
+        "貴重な斧スタイルなのは評価できる",
+        "ジュディは熱付与と怪獣でライ屈に強そう"
+      ],
+      "negative_points": [
+        "ゴージュは排水前提で運用しづらい",
+        "ゴージュはエクホ残熱で狙える敵が限られる",
+        "ヌアージは強いが突き抜けず微妙",
+        "ジュディは技がEで弱くサポーター寄り",
+        "課金者以外はアンサガ系統を捨てるしかない"
+      ]
+    },
+    {
+      "video_id": "QkhUsfj6of4",
+      "title": "【GジェネET】制圧戦の開催予告が来たから確認しよう 『SDガンダムGジェネレーションエターナル』",
+      "channel": "明星ch",
+      "published_at": "2026-12-17T05:49:39Z",
+      "url": "https://www.youtube.com/watch?v=QkhUsfj6of4",
+      "summary_3lines": "新常設コンテンツ「制圧戦」の予告を解説\n12/23開始・報酬ダイヤは最大1.3万など\n出撃制限ありの長期・高難度コンテンツ",
+      "key_topics": [
+        "GジェネET",
+        "制圧戦",
+        "予告",
+        "報酬",
+        "出撃制限"
+      ],
+      "n_pos": 4,
+      "n_neg": 4,
+      "positive_points": [
+        "クリアでダイヤ最大13000と報酬が豪華",
+        "期間外ユニットが出る専用ガチャチケが嬉しい",
+        "CP上限が高く溢れにくく長期で遊べる",
+        "オート挙動を制御できる新要素"
+      ],
+      "negative_points": [
+        "ヘル難易度は相当難しそう",
+        "ユニット使い回し不可の出撃制限が大変",
+        "本拠地戦は非常に時間がかかりそう",
+        "CP回復は1回12時間と遅い"
+      ]
+    },
+    {
+      "video_id": "2W-7Pz_TiTE",
+      "title": "【ロマサガRS】衝撃！こんな性能のキャラ今までマジで見たことないぞ！ジュディ編ガチャ性能チェック",
+      "channel": "サンゾーGAMES",
+      "published_at": "2026-12-17T10:30:01Z",
+      "url": "https://www.youtube.com/watch?v=2W-7Pz_TiTE",
+      "summary_3lines": "ジュディ・ゴージュ・ヌアージの性能チェック\nジュディはサポ激高の熱陰アタッカーで主役\n家族編成で配布が化ける新機軸に注目",
+      "key_topics": [
+        "性能チェック",
+        "ジュディ",
+        "ゴージュ",
+        "ヌアージ",
+        "家族編成"
+      ],
+      "n_pos": 4,
+      "n_neg": 4,
+      "positive_points": [
+        "ジュディは魔力覚醒が強力で家族を大強化",
+        "家族編成は配布の域を超える強さになりそう",
+        "ゴージュは最大100ヒット追撃で尖って面白い",
+        "ヌアージは汎用性が高く様々なことができる"
+      ],
+      "negative_points": [
+        "ゴージュは敵デバフ無しで独壇場は分が悪い",
+        "ゴージュは待機晩成型",
+        "ヌアージは器用貧乏で尖っていない",
+        "ジュディは家族が揃わないと真価が不明"
+      ]
+    },
+    {
+      "video_id": "kOKYdJNFiAo",
+      "title": "【信長の野望出陣】プレイ開始440日目記録　勢力戦南部家　果たして進捗は！？",
+      "channel": "あんずもん",
+      "published_at": "2026-12-16T15:49:26Z",
+      "url": "https://www.youtube.com/watch?v=kOKYdJNFiAo",
+      "summary_3lines": "信長の野望出陣440日目の進捗報告。制覇率7.9%。\n入手キャラ295体、全国は北陸を攻略中。\n勢力戦は現地参戦を試すも苦戦し366位。",
+      "key_topics": [
+        "440日目記録",
+        "勢力戦南部家",
+        "全国制覇率7.9%",
+        "北陸攻略",
+        "ご当地エキスポ"
+      ],
+      "n_pos": 4,
+      "n_neg": 4,
+      "positive_points": [
+        "京東10倍ライブは感動の体験",
+        "レイを3凸できた",
+        "現地参戦でポイントは稼げた",
+        "エキスポのクリアファイルがかっこいい"
+      ],
+      "negative_points": [
+        "勢力戦の現地参戦は挑戦失敗",
+        "富山の制圧がきつい",
+        "遠征時間が長く拠点数が取れない",
+        "斉藤家は武将が少なく使いづらい"
+      ]
+    },
+    {
+      "video_id": "7JndUk2zWR8",
+      "title": "【ロマサガrs】ゴージュ能力値早見表〜軽減98%・ダメブロ3T・最大威力SSSS66ヒット‼️…エグい！(◎_◎;)",
+      "channel": "tyamu",
+      "published_at": "2026-12-17T03:59:49Z",
+      "url": "https://www.youtube.com/watch?v=7JndUk2zWR8",
+      "summary_3lines": "アンサガ記念の目玉ゴージュを早見表で考察\n軽減99%・ダメブロ・4ターン目以降66ヒット\n中長期戦向けの特殊で面白い性能",
+      "key_topics": [
+        "ゴージュ",
+        "能力値早見表",
+        "秘めたる武財",
+        "軽減99%",
+        "中長期戦"
+      ],
+      "n_pos": 4,
+      "n_neg": 3,
+      "positive_points": [
+        "本人軽減99%・味方軽減90%以上と硬い",
+        "4ターン目以降は66ヒットの大火力",
+        "追撃が継続し中長期戦にかなり良い",
+        "面白い性能のキャラ"
+      ],
+      "negative_points": [
+        "秘めたる武財を貯める特殊な運用が必要",
+        "3ターン目まではいまいち",
+        "好きな井戸には刺さらない"
+      ]
+    },
+    {
+      "video_id": "lG3voYo1qUg",
+      "title": "【ロマサガRS】8周年第4弾情報解禁！雷窟に超高難易度と注目の情報をチェック！",
+      "channel": "サンゾーGAMES",
+      "published_at": "2026-12-16T09:04:51Z",
+      "url": "https://www.youtube.com/watch?v=lG3voYo1qUg",
+      "summary_3lines": "8周年第4弾はまさかのアンサガ1本で解禁。\nジュディ編シングルガチャと超強敵「語らず」が登場。\n雷窟150層追加や複数層まとめクリアも実装。",
+      "key_topics": [
+        "8周年第4弾",
+        "ジュディ編シングル",
+        "超強敵語らず",
+        "雷窟150層追加",
+        "予想大会"
+      ],
+      "n_pos": 4,
+      "n_neg": 3,
+      "positive_points": [
+        "シングルガチャは優しくスタイルパワー高め傾向",
+        "超強敵語らずはやりがいがあり嬉しい",
+        "複数層まとめクリアは嬉しい改善",
+        "アンサガファンにおめでとう"
+      ],
+      "negative_points": [
+        "リバイバルは全て63連対象で狙う必要が薄い",
+        "語らず一発クリアは相当難しそう",
+        "予想はサガスカ全振りで全不正解の大敗北"
+      ]
+    },
+    {
+      "video_id": "7BJ6k7oWCvU",
+      "title": "【ロマサガRS】激遅アンサガ性能確認！【ロマンシングサガリユニバース】",
+      "channel": "つむつむちゃんねる●ゲーム考察専門",
+      "published_at": "2026-12-17T12:15:32Z",
+      "url": "https://www.youtube.com/watch?v=7BJ6k7oWCvU",
+      "summary_3lines": "ジュディ・ゴージュ・ヌアージの性能確認配信\nジュディは全体に熱特大を撒き優秀と評価\nゴージュは複雑で総評は控えめ・ガチャ見送り",
+      "key_topics": [
+        "性能確認",
+        "ジュディ",
+        "ゴージュ",
+        "ヌアージ",
+        "アンサガ"
+      ],
+      "n_pos": 3,
+      "n_neg": 4,
+      "positive_points": [
+        "ジュディは全体に熱特大を撒き優秀",
+        "ヌアージは軽減が高く硬くて強い",
+        "ゴージュは無人島で使えそう"
+      ],
+      "negative_points": [
+        "ジュディは魔法一家前提で趣味編成寄り",
+        "ゴージュは複雑で初見では理解できない",
+        "全体に汎用性が高いとは思えず控えめ評価",
+        "今回のガチャは回さない結論"
+      ]
+    },
+    {
+      "video_id": "C2V6lWe9MnY",
+      "title": "【ロマサガRS】新要素多数で8周年イベントは一味違う！？内容確認と周回！",
+      "channel": "サンゾーGAMES",
+      "published_at": "2026-12-17T13:07:11Z",
+      "url": "https://www.youtube.com/watch?v=C2V6lWe9MnY",
+      "summary_3lines": "新イベント「禁呪の魔道士再び」の内容確認\n家族編成で配布が域を超える初の試み\n3秒周回で報酬回収・ガチャチケも貴重",
+      "key_topics": [
+        "イベント",
+        "禁呪の魔道士再び",
+        "家族編成",
+        "周回",
+        "配布スタイル"
+      ],
+      "n_pos": 4,
+      "n_neg": 3,
+      "positive_points": [
+        "家族編成は配布の域を超える強さで面白い",
+        "魔法一家の懐中時計が強力な装飾品",
+        "3秒周回が可能でかなり美味しい",
+        "ロマンシング祭ガチャチケやライクス許可証が貴重"
+      ],
+      "negative_points": [
+        "ガチャと絡む重要度の高さは怖い面もある",
+        "取り逃すとショップ追加時期が不明",
+        "クエストが順次解放で手間"
+      ]
+    },
+    {
+      "video_id": "d8IoBPrh1bI",
+      "title": "【ロマサガRS】後編→木の神霊「槍/小剣/弓」「体術/銃/杖」ギミックおさらいとそれぞれの対処法はパワー!?→追憶の幻闘場　#ロマサガRS",
+      "channel": "タマゴローRS",
+      "published_at": "2026-12-15T22:53:18Z",
+      "url": "https://www.youtube.com/watch?v=d8IoBPrh1bI",
+      "summary_3lines": "木の神霊6種ギミックのおさらいと対処法を解説\n奇数ターンは力デバフ主体で状態異常を回避\nデバフしつつ殴り短期決戦に持ち込むのが結論",
+      "key_topics": [
+        "木の神霊",
+        "力デバフ",
+        "追憶の幻闘場",
+        "ギミック対処",
+        "OD満タン"
+      ],
+      "n_pos": 3,
+      "n_neg": 3,
+      "positive_points": [
+        "力デバフだけで楽に勝てる",
+        "リバイバルやぶん殴りで短期決戦に持ち込める",
+        "OD満タン前提で先制体質に対抗できる"
+      ],
+      "negative_points": [
+        "デバフ理不尽な作りのギミック",
+        "敵が自己強化しながら殴ってきて対応しづらい",
+        "殴るたびに敵へのデバフが解除される"
+      ]
+    },
+    {
+      "video_id": "AuSRp2_Euz4",
+      "title": "【ロマサガRS】周年は終わり！12月17日更新情報まとめ 【ロマンシング サガ リ・ユニバース】",
+      "channel": "明星ch",
+      "published_at": "2026-12-16T03:51:56Z",
+      "url": "https://www.youtube.com/watch?v=AuSRp2_Euz4",
+      "summary_3lines": "12/17開始、アンサガ発売記念の更新情報まとめ。\nジュディ編シングルと小町編リバイバルが開催。\nカタラズ討伐や雲海来窟150層追加も実装。",
+      "key_topics": [
+        "アンサガ発売記念",
+        "ジュディ編ガチャ",
+        "小町編リバイバル",
+        "カタラズ討伐",
+        "雲海来窟150層"
+      ],
+      "n_pos": 5,
+      "n_neg": 1,
+      "positive_points": [
+        "ジュディは過去スタイルが強く世話になった",
+        "小町はぶっ壊れでコヨマールと相性良い",
+        "ヴィンセントも強い",
+        "イベントでSSスタイルが結構もらえる",
+        "アンサガ系強化は貴重で回す価値あり"
+      ],
+      "negative_points": [
+        "配布のマリーはいらなさそう"
+      ]
+    }
+  ]
+}
